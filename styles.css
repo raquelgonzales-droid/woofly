@@ -139,9 +139,8 @@ body {
         margin-top: 5px;
     }
 }
-
 /* =================================
-   FILA DE BENEFICIOS (W3 + ESPACIO + W5)
+   FILA DE BENEFICIOS (W3 + W4 + W5)
 ================================= */
 .beneficios-seccion {
     width: 100%;
@@ -165,6 +164,7 @@ body {
 }
 
 #w3 .w3-tarjeta,
+#w4.w4-tarjeta,
 #w5.w5-tarjeta {
     width: 100%;
     max-width: 100%;
@@ -178,6 +178,25 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#w3 .w3-tarjeta:hover,
+#w4.w4-tarjeta:hover,
+#w5.w5-tarjeta:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 16px 34px rgba(23, 45, 80, 0.14);
+}
+
+#w4 .w4-icono {
+    width: 56px;
+    height: 56px;
+    background-color: #e8f1fc;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
 }
 
 #w5 .w5-icono {
@@ -191,6 +210,8 @@ body {
     margin-bottom: 20px;
 }
 
+#w3 .w3-tarjeta h2,
+#w4.w4-tarjeta h3,
 #w5.w5-tarjeta h3 {
     color: #172d50;
     font-size: 16px;
@@ -200,6 +221,8 @@ body {
     margin: 0 0 12px 0;
 }
 
+#w3 .w3-tarjeta p,
+#w4.w4-tarjeta p,
 #w5.w5-tarjeta p {
     color: #5f6f85;
     font-size: 14.5px;
@@ -212,11 +235,7 @@ body {
     .beneficios-grid {
         grid-template-columns: 1fr;
     }
-    .beneficio-espacio {
-        display: none;
-    }
 }
-
 /* =================================
    W6 - TÍTULO DE SERVICIOS
 ================================= */
