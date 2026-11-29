@@ -223,7 +223,50 @@ body {
     }
 }
 
+/* ========================================
+   W10 - ENCABEZADO
+======================================== */
 
+/* Variables de colores de W10 */
+:root {
+  --azul: #233a6b;
+  --azul-suave: #5a6a85;
+  --fondo: #f3f0e9;
+}
+
+/* Estilos propios de W10 */
+.encabezado {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 64px 20px 40px;
+  text-align: center;
+}
+
+/* Título principal */
+.encabezado__titulo {
+  font-family: "Inter", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--azul);
+  margin-bottom: 12px;
+}
+
+/* Subtítulo */
+.encabezado__subtitulo {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--azul-suave);
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 480px) {
+  .encabezado {
+    padding: 40px 16px 28px;
+  }
+}
 
 
 
