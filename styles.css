@@ -236,6 +236,39 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* =================================
+   TIPOGRAFÍA UNIFICADA W3 + W5
+================================= */
+
+#w3 .w3-tarjeta,
+#w5 .w5-tarjeta {
+    font-family: Inter, "Segoe UI", system-ui, -apple-system,
+        Roboto, Arial, sans-serif;
+}
+
+/* Títulos */
+#w3 .w3-tarjeta h3,
+#w5 .w5-tarjeta h3 {
+    color: #172d50;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+}
+
+/* Descripciones */
+#w3 .w3-tarjeta p,
+#w5 .w5-tarjeta p {
+    color: #5f6f85;
+    font-size: 14.5px;
+    line-height: 1.55;
+    max-width: 280px;
+    margin: 0;
+}
+
 /* =================================
    W6 - TÍTULO DE SERVICIOS
 ================================= */
