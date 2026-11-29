@@ -6,6 +6,7 @@
     <title>Woofly</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cuidado.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -41,11 +42,11 @@
 
     <main>
 
-        <!-- FRANJA DE BENEFICIOS: W3 (CONFIANZA) + ESPACIO + W5 (BIENESTAR) -->
+        <!-- FRANJA DE BENEFICIOS: W3 (CONFIANZA) + W4 (TRANQUILIDAD) + W5 (BIENESTAR) -->
         <section class="beneficios-seccion">
             <div class="beneficios-grid">
 
-                <!-- W3: BENEFICIO CONFIANZA (COMPAÑERA) -->
+                <!-- W3: BENEFICIO CONFIANZA -->
                 <section id="w3">
                     <article class="w3-tarjeta">
                         <div class="w3-icono" aria-hidden="true">
@@ -63,19 +64,18 @@
                     </article>
                 </section>
 
-            <!-- W4: Beneficio: Tranquilidad -->
-<article id="w4" class="w4-tarjeta">
-    <div class="w4-icono" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="12" cy="12" r="10" fill="#4A90E2"/>
-            <path d="M12 7V12L15.5 13.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-    </div>
-    <h3>TRANQUILIDAD</h3>
-    <p>Organiza el cuidado de tu mascota de forma rápida y sencilla.</p>
-</article>
+                <!-- W4: Beneficio: Tranquilidad -->
+                <article id="w4" class="w4-tarjeta">
+                    <div class="w4-icono" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" fill="#4A90E2"/>
+                            <path d="M12 7V12L15.5 13.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>TRANQUILIDAD</h3>
+                    <p>Organiza el cuidado de tu mascota de forma rápida y sencilla.</p>
+                </article>
 
-               <!-- W5: Beneficio Bienestar -->
                 <!-- W5: Beneficio Bienestar -->
                 <article id="w5" class="w5-tarjeta">
                     <div class="w5-icono">
@@ -96,7 +96,7 @@
             <p>Elige el servicio ideal según lo que tu mascota necesita en este momento.</p>
         </section>
 
-        <!-- FILA DE SERVICIOS: W7 (PASEO) + ESPACIO + W9 (VISITA) -->
+        <!-- FILA DE SERVICIOS: W7 (PASEO) + W8 (CUIDADO) + W9 (VISITA) -->
         <section class="servicios-fila-seccion">
             <div class="servicios-fila-grid">
 
@@ -112,36 +112,17 @@
                     </div>
                 </section>
 
-                <!-- Espacio reservado para Servicio 2 (Cuidado) -->
-                <div class="servicio-espacio"></div>
-<!--W8 Servicio: Cuidado -->
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cuidado | Woofly</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/cuidado.css">
-<script src="js/cuidado.js" defer></script>
-</head>
-<body>
+                <!-- W8: Servicio: Cuidado -->
+                <article id="w8" class="card">
+                    <img class="card__img" src="cuidado.jpg" alt="Cachorro mirando a la cámara, listo para ser cuidado">
+                    <div class="card__body">
+                        <h2 class="card__title">Cuidado</h2>
+                        <p class="card__text">Alguien de confianza cuando no puedes estar.</p>
+                        <a href="encontrar.html" class="card__btn">Buscar cuidador</a>
+                    </div>
+                </article>
 
-<article class="card">
-  <img class="card__img" src="cuidado.jpg" alt="Cachorro mirando a la cámara, listo para ser cuidado">
-  <div class="card__body">
-    <h2 class="card__title">Cuidado</h2>
-    <p class="card__text">Alguien de confianza cuando no puedes estar.</p>
-    <a href="encontrar.html" class="card__btn">Buscar cuidador</a>
-  </div>
-</article>
-
-</body>
-</html>
-
-
-                <!-- W9: SERVICIO DE VISITA (COMPAÑERA) -->
+                <!-- W9: SERVICIO DE VISITA -->
                 <section id="w9">
                     <article class="w9-tarjeta">
                         <img src="visita.jpg" alt="Una mano extendida saluda a un cachorro que mira hacia arriba">
@@ -174,7 +155,7 @@
                     <img src="lucia-fernandez.png" alt="Foto de perfil de Lucía Fernández" class="cuidador-foto">
                     <h3 class="cuidador-nombre">Lucía Fernández</h3>
                     <p class="cuidador-servicio">Paseos y cuidado</p>
-                    <p class="cuidador-ubicacion">Cochabamba,Bolivia</p>
+                    <p class="cuidador-ubicacion">Cochabamba, Bolivia</p>
                     <div class="cuidador-calificacion">
                         <span class="cuidador-estrella" aria-hidden="true">★</span>
                         <span class="cuidador-puntaje">4.9</span>
@@ -189,7 +170,7 @@
                     <img src="carlos-ramirez.png" alt="Foto de perfil de Carlos Ramírez" class="cuidador-foto">
                     <h3 class="cuidador-nombre">Carlos Ramírez</h3>
                     <p class="cuidador-servicio">Cuidado en casa</p>
-                    <p class="cuidador-ubicacion">La paz,Bolivia</p>
+                    <p class="cuidador-ubicacion">La Paz, Bolivia</p>
                     <div class="cuidador-calificacion">
                         <span class="cuidador-estrella" aria-hidden="true">★</span>
                         <span class="cuidador-puntaje">4.8</span>
@@ -202,7 +183,7 @@
                 <!-- Espacio reservado para Cuidador 3 (Marta Gómez) -->
                 <div class="cuidador-espacio"></div>
 
-                <!-- W15: PERFIL DE CUIDADOR 4 (DIEGO TORRES - COMPAÑERA) -->
+                <!-- W15: PERFIL DE CUIDADOR 4 (DIEGO TORRES) -->
                 <section id="w15">
                     <article class="w15-tarjeta">
                         <img class="w15-foto" src="diego-torres.jpg" alt="Foto de perfil de Diego Torres con su perro">
@@ -225,6 +206,7 @@
     </main>
 
     <script src="js/script.js"></script>
+    <script src="js/cuidado.js" defer></script>
     <script>
         const filtrosW11 = document.querySelectorAll('#w11 .w11-pill');
         filtrosW11.forEach((boton) => {

@@ -16,6 +16,22 @@ body {
     background-color: #faf6f0;
     color: #252b36;
 }
+html, body {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    overflow-x: hidden;
+}
+
+main {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    display: block !important;
+}
 
 /* ENCABEZADO */
 .header {
@@ -139,6 +155,7 @@ body {
         margin-top: 5px;
     }
 }
+
 /* =================================
    FILA DE BENEFICIOS (W3 + W4 + W5)
 ================================= */
@@ -236,6 +253,7 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
 /* =================================
    W6 - TÍTULO DE SERVICIOS
 ================================= */
@@ -273,7 +291,7 @@ body {
 }
 
 /* =================================
-   FILA DE SERVICIOS (W7 + ESPACIO + W9)
+   FILA DE SERVICIOS (W7 + W8 + W9)
 ================================= */
 .servicios-fila-seccion {
     width: 100%;
@@ -300,6 +318,7 @@ body {
 }
 
 #w7 .tarjeta-paseo,
+#w8.card,
 #w9 .w9-tarjeta {
     width: 100%;
     max-width: 100%;
@@ -315,6 +334,7 @@ body {
 }
 
 #w7 .tarjeta-paseo img,
+#w8.card .card__img,
 #w9 .w9-tarjeta img {
     width: 100%;
     height: 175px;
