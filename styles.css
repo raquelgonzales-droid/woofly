@@ -851,6 +851,68 @@ body {
     line-height: 1.65;
     margin: 0;
 }
+/* =================================
+   TARJETA W20 - EXPERIENCIA
+================================= */
+#w20.w20-tarjeta {
+    width: 100%;
+    margin: 0;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 28px 32px;
+    box-shadow: 0 8px 24px rgba(23, 45, 80, 0.06);
+}
+
+#w20.w20-tarjeta h2 {
+    color: #172d50;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 18px 0;
+}
+
+.w20-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.w20-item {
+    background-color: #fbf7f0;
+    border-radius: 16px;
+    padding: 22px 14px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.w20-item:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(23, 45, 80, 0.08);
+}
+
+.w20-numero {
+    color: #f39c12;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.w20-texto {
+    color: #68768c;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+@media (max-width: 600px) {
+    .w20-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
 /* TARJETA W21 - SERVICIOS OFRECIDOS (ALINEADA CON W19 Y W25) */
 #w21 {
