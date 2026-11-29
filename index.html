@@ -96,65 +96,40 @@
             <p>Elige el servicio ideal según lo que tu mascota necesita en este momento.</p>
         </section>
 
-        <!-- FILA DE SERVICIOS: W7 (PASEO) + ESPACIO + W9 (VISITA) -->
-        <section class="servicios-fila-seccion">
-            <div class="servicios-fila-grid">
+      
+<!-- FILA DE SERVICIOS: W7 (PASEO) + W8 (CUIDADO) + W9 (VISITA) -->
+<section class="servicios-fila-seccion">
 
-                <!-- W7: Servicio de Paseo -->
-                <section id="w7" class="servicio-paseo">
-                    <div class="tarjeta-paseo">
-                        <img src="perro-paseo.png" alt="Perro disfrutando de un paseo">
-                        <div class="contenido-paseo">
-                            <h2>Paseo</h2>
-                            <p>Un paseo para mantenerlo activo y feliz.</p>
-                            <a href="#w11" class="btn-paseador">Buscar paseador</a>
-                        </div>
-                    </div>
-                </section>
+    <div class="servicios-fila-grid">
 
-                <!-- Espacio reservado para Servicio 2 (Cuidado) -->
-                <div class="servicio-espacio"></div>
-<!--W8 Servicio: Cuidado -->
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cuidado | Woofly</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/cuidado.css">
-<script src="js/cuidado.js" defer></script>
-</head>
-<body>
+        <!-- W7: SERVICIO DE PASEO -->
+        <section id="w7" class="servicio-paseo">
 
-<article class="card">
-  <img class="card__img" src="cuidado.jpg" alt="Cachorro mirando a la cámara, listo para ser cuidado">
-  <div class="card__body">
-    <h2 class="card__title">Cuidado</h2>
-    <p class="card__text">Alguien de confianza cuando no puedes estar.</p>
-    <a href="encontrar.html" class="card__btn">Buscar cuidador</a>
-  </div>
-</article>
+            <div class="tarjeta-paseo">
 
-</body>
-</html>
+                <img
+                    src="perro-paseo.png"
+                    alt="Perro disfrutando de un paseo"
+                >
 
+                <div class="contenido-paseo">
 
-                <!-- W9: SERVICIO DE VISITA (COMPAÑERA) -->
-                <section id="w9">
-                    <article class="w9-tarjeta">
-                        <img src="visita.jpg" alt="Una mano extendida saluda a un cachorro que mira hacia arriba">
-                        <div class="w9-contenido">
-                            <h2>Visita</h2>
-                            <p>Atención y compañía en casa.</p>
-                            <a class="w9-boton" href="encontrar.html">Buscar cuidador</a>
-                        </div>
-                    </article>
-                </section>
+                    <h2>Paseo</h2>
+
+                    <p>
+                        Un paseo para mantenerlo activo y feliz.
+                    </p>
+
+                    <a href="#w11" class="btn-paseador">
+                        Buscar paseador
+                    </a>
+
+                </div>
 
             </div>
+
         </section>
+
 
 <!-- W10: Encabezado para encontrar cuidadores -->
 <section id="w10" class="w10-encabezado">
@@ -169,6 +144,85 @@
     </p>
 
   </div>
+</section>
+
+
+
+        <!-- W8: SERVICIO DE CUIDADO -->
+        <section id="w8" class="w8-seccion">
+
+            <article class="w8-card">
+
+                <!-- Imagen del servicio -->
+                <div class="w8-card__imagen">
+
+                    <img
+                        src="cuidado.jpg"
+                        alt="Cachorro mirando a la cámara, listo para ser cuidado"
+                        class="w8-card__img"
+                    >
+
+                </div>
+
+                <!-- Contenido de la tarjeta -->
+                <div class="w8-card__contenido">
+
+
+                    <h2 class="w8-card__titulo">
+                        Cuidado
+                    </h2>
+
+                    <p class="w8-card__descripcion">
+                        Alguien de confianza cuando no puedes estar.
+                    </p>
+
+                    <a
+                        href="encontrar.html"
+                        class="w8-card__boton"
+                    >
+                        Buscar cuidador
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- W9: SERVICIO DE VISITA -->
+        <section id="w9">
+
+            <article class="w9-tarjeta">
+
+                <img
+                    src="visita.jpg"
+                    alt="Una mano extendida saluda a un cachorro que mira hacia arriba"
+                >
+
+                <div class="w9-contenido">
+
+                    <h2>Visita</h2>
+
+                    <p>
+                        Atención y compañía en casa.
+                    </p>
+
+                    <a
+                        class="w9-boton"
+                        href="encontrar.html"
+                    >
+                        Buscar cuidador
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </div>
+
 </section>
 
         <!-- W11: Filtros de búsqueda -->
