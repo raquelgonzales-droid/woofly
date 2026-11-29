@@ -513,7 +513,56 @@ body {
         margin: 0 auto;
     }
 }
+/* ========================================
+   W10 - ENCABEZADO
+======================================== */
 
+#w10.w10-encabezado {
+  background: #f3f0e9;
+  width: 100%;
+  padding: 64px 20px 40px;
+}
+
+/* Contenido del encabezado */
+.w10-encabezado__contenido {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Título principal */
+.w10-encabezado__titulo {
+  font-family: "Inter", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #233a6b;
+  margin-bottom: 12px;
+}
+
+/* Subtítulo */
+.w10-encabezado__subtitulo {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #5a6a85;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 480px) {
+  #w10.w10-encabezado {
+    padding: 40px 16px 28px;
+  }
+
+  .w10-encabezado__titulo {
+    font-size: 30px;
+  }
+
+  .w10-encabezado__subtitulo {
+    font-size: 15px;
+  }
+}
 /* =================================
    CELULARES
 ================================= */
