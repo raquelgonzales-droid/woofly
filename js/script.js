@@ -297,6 +297,166 @@
 
 })();
 
+// =========================================
+// W23 - DISPONIBILIDAD DEL CUIDADOR
+// =========================================
+
+// Datos iniciales del cuidador
+const w23Disponibilidad = {
+
+    // 1 = lunes, 2 = martes ... 6 = sábado, 0 = domingo
+    dias: [1, 2, 3, 4, 5, 0],
+
+    horario: "Mañanas y tardes",
+
+    respuesta: "Respuesta en menos de 1 hora."
+
+};
+
+// Orden de los días: lunes a domingo
+const w23Semana = [
+
+    { letra: "L", numero: 1, nombre: "Lunes" },
+    { letra: "M", numero: 2, nombre: "Martes" },
+    { letra: "X", numero: 3, nombre: "Miércoles" },
+    { letra: "J", numero: 4, nombre: "Jueves" },
+    { letra: "V", numero: 5, nombre: "Viernes" },
+    { letra: "S", numero: 6, nombre: "Sábado" },
+    { letra: "D", numero: 0, nombre: "Domingo" }
+
+];
+
+// Elementos de la sección W23
+const w23ListaDias = document.getElementById("w23-dias");
+const w23Resumen = document.getElementById("w23-resumen");
+const w23Info = document.getElementById("w23-info");
+
+// Días que están seleccionados
+const w23Seleccionados = new Set(w23Disponibilidad.dias);
+
+
+// =========================================
+// GENERAR LOS BOTONES DE LOS DÍAS
+// =========================================
+
+if (w23ListaDias) {
+
+    w23ListaDias.innerHTML = w23Semana.map((dia) => {
+
+        const w23Activo = w23Seleccionados.has(dia.numero);
+
+        return `
+            <li>
+
+                <button
+                    type="button"
+                    class="w23-dia ${w23Activo ? "w23-dia--si" : "w23-dia--no"}"
+                    data-dia="${dia.numero}"
+                    aria-pressed="${w23Activo}"
+                    aria-label="${dia.nombre}"
+                    title="${dia.nombre}"
+                >
+                    ${dia.letra}
+                </button>
+
+            </li>
+        `;
+
+    }).join("");
+
+}
+
+
+// =========================================
+// ACTUALIZAR EL RESUMEN DE DÍAS
+// =========================================
+
+function w23ActualizarResumen() {
+
+    const w23Nombres = w23Semana
+
+        .filter((dia) => w23Seleccionados.has(dia.numero))
+
+        .map((dia) => dia.nombre);
+
+    w23Resumen.textContent = w23Nombres.length
+
+        ? "Días disponibles: " + w23Nombres.join(", ")
+
+        : "Ningún día seleccionado";
+
+}
+
+
+// =========================================
+// SELECCIONAR O DESELECCIONAR DÍAS
+// =========================================
+
+if (w23ListaDias) {
+
+    w23ListaDias.addEventListener("click", (evento) => {
+
+        const w23Boton = evento.target.closest(".w23-dia");
+
+        if (!w23Boton) {
+            return;
+        }
+
+        const w23Numero = Number(w23Boton.dataset.dia);
+
+        const w23AhoraActivo = !w23Seleccionados.has(w23Numero);
+
+        if (w23AhoraActivo) {
+
+            w23Seleccionados.add(w23Numero);
+
+        } else {
+
+            w23Seleccionados.delete(w23Numero);
+
+        }
+
+        // Cambiar el color del botón
+        w23Boton.classList.toggle(
+            "w23-dia--si",
+            w23AhoraActivo
+        );
+
+        w23Boton.classList.toggle(
+            "w23-dia--no",
+            !w23AhoraActivo
+        );
+
+        // Actualizar accesibilidad
+        w23Boton.setAttribute(
+            "aria-pressed",
+            w23AhoraActivo
+        );
+
+        // Actualizar texto
+        w23ActualizarResumen();
+
+    });
+
+}
+
+
+// =========================================
+// MOSTRAR INFORMACIÓN DEL CUIDADOR
+// =========================================
+
+if (w23Resumen && w23Info) {
+
+    w23ActualizarResumen();
+
+    w23Info.textContent =
+        w23Disponibilidad.horario +
+        " · " +
+        w23Disponibilidad.respuesta;
+
+}
+
+
 /* =================================
    W27 - BUSCADOR DE CUIDADORES
 ================================= */

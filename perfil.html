@@ -167,6 +167,66 @@
         </dialog>
 
     </section>
+    
+<!-- W23: Disponibilidad del cuidador -->
+<section id="w23" class="w23-seccion">
+
+    <main class="w23-contenedor">
+
+        <!-- Tarjeta de disponibilidad -->
+        <article
+            class="w23-disponibilidad"
+            aria-labelledby="w23-titulo"
+        >
+
+            <h2
+                class="w23-disponibilidad__titulo"
+                id="w23-titulo"
+            >
+                Disponibilidad
+            </h2>
+
+            <!-- Los días se generan con JavaScript -->
+            <ul
+                class="w23-dias"
+                id="w23-dias"
+                aria-label="Días de la semana"
+            ></ul>
+
+            <!-- Leyenda -->
+            <ul class="w23-leyenda" aria-hidden="true">
+
+                <li>
+                    <span class="w23-leyenda__punto w23-leyenda__punto--si"></span>
+                    Disponible
+                </li>
+
+                <li>
+                    <span class="w23-leyenda__punto w23-leyenda__punto--no"></span>
+                    No disponible
+                </li>
+
+            </ul>
+
+            <!-- Resumen de los días seleccionados -->
+            <p
+                class="w23-resumen"
+                id="w23-resumen"
+                aria-live="polite"
+            ></p>
+
+            <!-- Horario y tiempo de respuesta -->
+            <p
+                class="w23-disponibilidad__info"
+                id="w23-info"
+            ></p>
+
+        </article>
+
+    </main>
+
+</section>
+
 <!-- SECCIÓN 24: SOLICITAR SERVICIO -->
     <aside id="w24" class="w24-wrapper" aria-labelledby="w24-title">
       <div class="w24-card">
