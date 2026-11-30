@@ -758,3 +758,47 @@
         });
     }
 })();
+
+/* =========================================
+   W28 - CANTIDAD DE CUIDADORES DISPONIBLES
+   Funcionalidades exclusivas de la sección W28
+========================================= */
+
+(function () {
+    const seccionW28 = document.getElementById("w28");
+    const numeroEl = document.getElementById("w28-numero");
+    const etiquetaEl = document.getElementById("w28-etiqueta");
+    const contadorW27 = document.getElementById("w27-contador");
+    const resultadosW27 = document.getElementById("w27-resultados");
+    const formW27 = document.getElementById("w27-form-filtros");
+
+    if (!seccionW28 || !numeroEl || !etiquetaEl) return;
+
+    function actualizarCantidadW28() {
+        const tarjetas = resultadosW27
+            ? resultadosW27.querySelectorAll(".w27-tarjeta").length
+            : 0;
+
+        numeroEl.textContent = tarjetas;
+        etiquetaEl.textContent =
+            tarjetas === 1
+                ? "cuidador disponible cerca de ti"
+                : "cuidadores disponibles cerca de ti";
+    }
+
+    // Mostrar todos los cuidadores disponibles al cargar la página
+    if (formW27) {
+        formW27.dispatchEvent(new Event("submit", { cancelable: true }));
+        actualizarCantidadW28();
+    }
+
+    // Actualizar automáticamente cada vez que cambien los resultados de búsqueda
+    if (contadorW27) {
+        const observador = new MutationObserver(actualizarCantidadW28);
+        observador.observe(contadorW27, {
+            childList: true,
+            characterData: true,
+            subtree: true
+        });
+    }
+})();
