@@ -742,3 +742,19 @@
     });
 
 })();
+/* =========================================
+   W16 - CTA: ELLOS LO NECESITAN
+   Funcionalidades exclusivas de la sección W16
+========================================= */
+
+(function () {
+    const seccionW16 = document.getElementById("w16");
+    if (!seccionW16) return;
+
+    const botonCta = seccionW16.querySelector(".w16-boton");
+    if (botonCta) {
+        botonCta.addEventListener("click", () => {
+            sessionStorage.setItem("woofly-origen-cta", "w16");
+        });
+    }
+})();
