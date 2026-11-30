@@ -962,3 +962,42 @@ if (w23Resumen && w23Info) {
         });
     }
 })();
+// =================================
+// W31 - MAPA DE UBICACIÓN INTERACTIVO
+// =================================
+document.addEventListener('DOMContentLoaded', () => {
+    const mapa = document.getElementById('w31');
+    if (!mapa) return;
+
+    const deptos = mapa.querySelectorAll('.w31-depto');
+    const selectZona = document.getElementById('w27-zona');
+    const formFiltros = document.getElementById('w27-form-filtros');
+
+    function seleccionarZonaMapa(zona) {
+        deptos.forEach((depto) => {
+            depto.classList.toggle('is-selected', depto.dataset.zona === zona);
+        });
+    }
+
+    deptos.forEach((depto) => {
+        depto.addEventListener('click', () => {
+            const zonaClic = depto.dataset.zona;
+            const nuevaZona = (selectZona && selectZona.value === zonaClic) ? '' : zonaClic;
+
+            if (selectZona) {
+                selectZona.value = nuevaZona;
+            }
+            seleccionarZonaMapa(nuevaZona);
+
+            if (formFiltros) {
+                formFiltros.dispatchEvent(new Event('submit', { cancelable: true }));
+            }
+        });
+    });
+
+    if (selectZona) {
+        selectZona.addEventListener('change', () => {
+            seleccionarZonaMapa(selectZona.value);
+        });
+    }
+});

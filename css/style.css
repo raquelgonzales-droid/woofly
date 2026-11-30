@@ -2987,4 +2987,80 @@ body {
     font-size: 15px;
   }
 }
+/* =================================
+   W31 - MAPA DE UBICACIÓN Y LAYOUT
+================================= */
+.encontrar-grid-resultados {
+    max-width: 1180px;
+    margin: 24px auto 48px;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 28px;
+    align-items: start;
+}
 
+.encontrar-grid-resultados .w29-caregivers-list {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+#w31.w31-mapa-card {
+    background-color: #eaf5f3;
+    border-radius: 20px;
+    padding: 28px 16px;
+    box-shadow: 0 8px 24px rgba(23, 45, 80, 0.06);
+    position: sticky;
+    top: 24px;
+}
+
+.w31-svg-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.w31-svg {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+}
+
+.w31-depto {
+    stroke: #2c3e50;
+    stroke-width: 0.55;
+    stroke-linejoin: round;
+    cursor: pointer;
+    transition: opacity 0.2s ease, stroke-width 0.2s ease, filter 0.2s ease;
+}
+
+.w31-depto:hover {
+    opacity: 0.9;
+    stroke: #172d50;
+    stroke-width: 1.5;
+}
+
+.w31-depto.is-selected {
+    stroke: #172d50;
+    stroke-width: 2.2;
+    filter: brightness(1.06);
+}
+
+.w31-labels text {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    fill: #1a202c;
+    text-anchor: middle;
+    pointer-events: none;
+}
+
+@media (max-width: 900px) {
+    .encontrar-grid-resultados {
+        grid-template-columns: 1fr;
+    }
+    #w31.w31-mapa-card {
+        position: static;
+    }
+}
