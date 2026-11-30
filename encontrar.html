@@ -87,6 +87,12 @@
               <option value="Cochabamba">Cochabamba</option>
               <option value="Santa Cruz">Santa Cruz</option>
               <option value="La Paz">La Paz</option>
+              <option value="Pando">Pando</option>
+              <option value="El Beni">El Beni</option>
+              <option value="Oruro">Oruro</option>
+              <option value="Potosí">Potosí</option>
+              <option value="Chuquisaca">Chuquisaca</option>
+              <option value="Tarija">Tarija</option>
             </select>
           </div>
 
@@ -136,99 +142,182 @@
     </section>
     <!-- FIN W27 -->
 
-    <!-- W29: Lista de cuidadores -->
-    <section class="w29-caregivers-list" aria-label="Lista de cuidadores disponibles">
-      <h2 class="w29-caregivers-list__title">24 cuidadores disponibles cerca de ti</h2>
+    <!-- CONTENEDOR DIVIDIDO: LISTA (IZQ) + MAPA W31 (DER) -->
+    <div class="encontrar-grid-resultados">
 
-      <div class="w29-caregivers-list__items">
-        <article class="w29-caregiver-card">
-          <div class="w29-caregiver-card__left">
-            <img src="lucia-fernandez.png" alt="Foto de perfil de Lucía Fernández" class="w29-caregiver-card__avatar">
-            <div>
-              <h3 class="w29-caregiver-card__name">Lucía Fernández</h3>
-              <div class="w29-caregiver-card__rating">
-                <span class="w29-caregiver-card__stars">★ 4.9</span>
-                <span>· 128 reseñas</span>
-              </div>
-              <div class="w29-caregiver-card__services">
-                <span class="w29-caregiver-card__badge">Paseo</span>
-                <span class="w29-caregiver-card__badge">Cuidado</span>
-              </div>
-              <div class="w29-caregiver-card__meta">
-                <span class="w29-caregiver-card__availability">Disponible hoy</span>
-                <span>A 1,2 km</span>
-              </div>
-            </div>
-          </div>
-          <div class="w29-caregiver-card__right">
-            <div>
-              <span class="w29-caregiver-card__price-label">paseo</span>
-              <span class="w29-caregiver-card__price-amount">50 BS</span>
-            </div>
-            <!-- W32: Acción "Ver perfil" -->
-            <a href="perfil-cuidador.html?cuidador=lucia-fernandez" class="w29-caregiver-card__btn" aria-label="Ver perfil de Lucía Fernández">Ver<br>perfil</a>
-          </div>
-        </article>
+      <!-- W29: Lista de cuidadores -->
+      <section class="w29-caregivers-list" aria-label="Lista de cuidadores disponibles">
+        <h2 class="w29-caregivers-list__title">24 cuidadores disponibles cerca de ti</h2>
 
-        <article class="w29-caregiver-card">
-          <div class="w29-caregiver-card__left">
-            <img src="carlos-ramirez.png" alt="Foto de perfil de Carlos Ramírez" class="w29-caregiver-card__avatar">
-            <div>
-              <h3 class="w29-caregiver-card__name">Carlos Ramírez</h3>
-              <div class="w29-caregiver-card__rating">
-                <span class="w29-caregiver-card__stars">★ 4.8</span>
-                <span>· 96 reseñas</span>
-              </div>
-              <div class="w29-caregiver-card__services">
-                <span class="w29-caregiver-card__badge">Cuidado</span>
-                <span class="w29-caregiver-card__badge">Visita</span>
-              </div>
-              <div class="w29-caregiver-card__meta">
-                <span class="w29-caregiver-card__availability">Disponible mañana</span>
-                <span>A 2,4 km</span>
+        <div class="w29-caregivers-list__items">
+          <article class="w29-caregiver-card">
+            <div class="w29-caregiver-card__left">
+              <img src="lucia-fernandez.png" alt="Foto de perfil de Lucía Fernández" class="w29-caregiver-card__avatar">
+              <div>
+                <h3 class="w29-caregiver-card__name">Lucía Fernández</h3>
+                <div class="w29-caregiver-card__rating">
+                  <span class="w29-caregiver-card__stars">★ 4.9</span>
+                  <span>· 128 reseñas</span>
+                </div>
+                <div class="w29-caregiver-card__services">
+                  <span class="w29-caregiver-card__badge">Paseo</span>
+                  <span class="w29-caregiver-card__badge">Cuidado</span>
+                </div>
+                <div class="w29-caregiver-card__meta">
+                  <span class="w29-caregiver-card__availability">Disponible hoy</span>
+                  <span>A 1,2 km</span>
+                </div>
               </div>
             </div>
-          </div>
-          <div class="w29-caregiver-card__right">
-            <div>
-              <span class="w29-caregiver-card__price-label">día</span>
-              <span class="w29-caregiver-card__price-amount">180 BS</span>
+            <div class="w29-caregiver-card__right">
+              <div>
+                <span class="w29-caregiver-card__price-label">paseo</span>
+                <span class="w29-caregiver-card__price-amount">50 BS</span>
+              </div>
+              <!-- W32: Acción "Ver perfil" -->
+              <a href="perfil-cuidador.html?cuidador=lucia-fernandez" class="w29-caregiver-card__btn" aria-label="Ver perfil de Lucía Fernández">Ver<br>perfil</a>
             </div>
-            <!-- W32: Acción "Ver perfil" -->
-            <a href="perfil-cuidador.html?cuidador=carlos-ramirez" class="w29-caregiver-card__btn" aria-label="Ver perfil de Carlos Ramírez">Ver<br>perfil</a>
-          </div>
-        </article>
+          </article>
 
-        <article class="w29-caregiver-card">
-          <div class="w29-caregiver-card__left">
-            <img src="diego-torres.jpg" alt="Foto de perfil de Diego Torres" class="w29-caregiver-card__avatar">
-            <div>
-              <h3 class="w29-caregiver-card__name">Diego Torres</h3>
-              <div class="w29-caregiver-card__rating">
-                <span class="w29-caregiver-card__stars">★ 4.7</span>
-                <span>· 63 reseñas</span>
-              </div>
-              <div class="w29-caregiver-card__services">
-                <span class="w29-caregiver-card__badge">Cuidado</span>
-                <span class="w29-caregiver-card__badge">Visita</span>
-              </div>
-              <div class="w29-caregiver-card__meta">
-                <span class="w29-caregiver-card__availability">Disponible hoy</span>
-                <span>A 3,1 km</span>
+          <article class="w29-caregiver-card">
+            <div class="w29-caregiver-card__left">
+              <img src="carlos-ramirez.png" alt="Foto de perfil de Carlos Ramírez" class="w29-caregiver-card__avatar">
+              <div>
+                <h3 class="w29-caregiver-card__name">Carlos Ramírez</h3>
+                <div class="w29-caregiver-card__rating">
+                  <span class="w29-caregiver-card__stars">★ 4.8</span>
+                  <span>· 96 reseñas</span>
+                </div>
+                <div class="w29-caregiver-card__services">
+                  <span class="w29-caregiver-card__badge">Cuidado</span>
+                  <span class="w29-caregiver-card__badge">Visita</span>
+                </div>
+                <div class="w29-caregiver-card__meta">
+                  <span class="w29-caregiver-card__availability">Disponible mañana</span>
+                  <span>A 2,4 km</span>
+                </div>
               </div>
             </div>
-          </div>
-          <div class="w29-caregiver-card__right">
-            <div>
-              <span class="w29-caregiver-card__price-label">día</span>
-              <span class="w29-caregiver-card__price-amount">90 BS</span>
+            <div class="w29-caregiver-card__right">
+              <div>
+                <span class="w29-caregiver-card__price-label">día</span>
+                <span class="w29-caregiver-card__price-amount">180 BS</span>
+              </div>
+              <!-- W32: Acción "Ver perfil" -->
+              <a href="perfil-cuidador.html?cuidador=carlos-ramirez" class="w29-caregiver-card__btn" aria-label="Ver perfil de Carlos Ramírez">Ver<br>perfil</a>
             </div>
-            <!-- W32: Acción "Ver perfil" -->
-            <a href="perfil-cuidador.html?cuidador=diego-torres" class="w29-caregiver-card__btn" aria-label="Ver perfil de Diego Torres">Ver<br>perfil</a>
-          </div>
-        </article>
-      </div>
-    </section>
+          </article>
+
+          <article class="w29-caregiver-card">
+            <div class="w29-caregiver-card__left">
+              <img src="diego-torres.jpg" alt="Foto de perfil de Diego Torres" class="w29-caregiver-card__avatar">
+              <div>
+                <h3 class="w29-caregiver-card__name">Diego Torres</h3>
+                <div class="w29-caregiver-card__rating">
+                  <span class="w29-caregiver-card__stars">★ 4.7</span>
+                  <span>· 63 reseñas</span>
+                </div>
+                <div class="w29-caregiver-card__services">
+                  <span class="w29-caregiver-card__badge">Cuidado</span>
+                  <span class="w29-caregiver-card__badge">Visita</span>
+                </div>
+                <div class="w29-caregiver-card__meta">
+                  <span class="w29-caregiver-card__availability">Disponible hoy</span>
+                  <span>A 3,1 km</span>
+                </div>
+              </div>
+            </div>
+            <div class="w29-caregiver-card__right">
+              <div>
+                <span class="w29-caregiver-card__price-label">día</span>
+                <span class="w29-caregiver-card__price-amount">90 BS</span>
+              </div>
+              <!-- W32: Acción "Ver perfil" -->
+              <a href="perfil-cuidador.html?cuidador=diego-torres" class="w29-caregiver-card__btn" aria-label="Ver perfil de Diego Torres">Ver<br>perfil</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- W31: Mapa de ubicación -->
+      <aside id="w31" class="w31-mapa-card" aria-labelledby="w31-titulo">
+        <div class="w31-cabecera">
+          <h2 id="w31-titulo" class="w31-titulo">Mapa de ubicación</h2>
+          <span id="w31-zona-badge" class="w31-badge">Todas las zonas (24)</span>
+        </div>
+
+        <div class="w31-svg-wrapper">
+          <svg viewBox="0 0 420 460" class="w31-svg" role="img" aria-label="Mapa interactivo de departamentos de Bolivia">
+            <defs>
+              <filter id="w31-shadow" x="-10%" y="-10%" width="125%" height="125%">
+                <feDropShadow dx="4" dy="6" stdDeviation="4" flood-color="#172d50" flood-opacity="0.22"/>
+              </filter>
+            </defs>
+
+            <g filter="url(#w31-shadow)">
+              <!-- Pando -->
+              <path class="w31-depto" data-zona="Pando" data-cuidadores="2" fill="#e91e63"
+                d="M42,95 L82,98 L108,82 L138,76 L158,64 L172,72 L166,88 L134,112 L114,132 L92,118 L72,135 L58,118 Z"/>
+              <!-- El Beni -->
+              <path class="w31-depto" data-zona="El Beni" data-cuidadores="3" fill="#f3a6b8"
+                d="M166,88 L184,114 L205,124 L235,148 L268,162 L240,182 L205,196 L184,218 L162,216 L146,232 L124,226 L108,210 L102,174 L114,132 L134,112 Z"/>
+              <!-- La Paz -->
+              <path class="w31-depto" data-zona="La Paz" data-cuidadores="6" fill="#ab68c8"
+                d="M72,135 L92,118 L114,132 L102,174 L108,210 L124,226 L118,248 L96,254 L78,268 L62,262 L58,242 L70,224 L60,204 L74,176 Z"/>
+              <!-- Cochabamba -->
+              <path class="w31-depto" data-zona="Cochabamba" data-cuidadores="8" fill="#279b48"
+                d="M124,226 L146,232 L162,216 L184,218 L188,248 L196,272 L174,284 L154,274 L132,276 L118,248 Z"/>
+              <!-- Santa Cruz -->
+              <path class="w31-depto" data-zona="Santa Cruz" data-cuidadores="7" fill="#ec40d6"
+                d="M184,218 L205,196 L240,182 L268,162 L292,164 L310,188 L352,202 L364,234 L388,256 L396,288 L382,312 L344,306 L310,318 L260,314 L256,336 L236,334 L228,312 L202,294 L196,272 L188,248 Z"/>
+              <!-- Oruro -->
+              <path class="w31-depto" data-zona="Oruro" data-cuidadores="2" fill="#9bd3ae"
+                d="M62,262 L78,268 L96,254 L118,248 L132,276 L144,294 L118,308 L82,306 L64,288 Z"/>
+              <!-- Potosí -->
+              <path class="w31-depto" data-zona="Potosí" data-cuidadores="3" fill="#c6e42b"
+                d="M82,306 L118,308 L144,294 L154,274 L174,284 L166,314 L182,334 L172,368 L162,388 L138,386 L124,404 L106,396 L108,368 L92,344 Z"/>
+              <!-- Chuquisaca -->
+              <path class="w31-depto" data-zona="Chuquisaca" data-cuidadores="2" fill="#d4ee7c"
+                d="M174,284 L196,272 L202,294 L228,312 L236,334 L256,336 L254,352 L184,352 L172,368 L182,334 L166,314 Z"/>
+              <!-- Tarija -->
+              <path class="w31-depto" data-zona="Tarija" data-cuidadores="2" fill="#3ab78d"
+                d="M184,352 L254,352 L248,378 L224,386 L216,404 L204,386 L178,384 L172,368 Z"/>
+            </g>
+
+            <!-- Nombres de departamentos -->
+            <g class="w31-labels">
+              <text x="104" y="103">Pando</text>
+              <text x="166" y="166">El Beni</text>
+              <text x="88" y="204">La Paz</text>
+              <text x="155" y="256">Cochabamba</text>
+              <text x="286" y="258">Santa Cruz</text>
+              <text x="98" y="286">Oruro</text>
+              <text x="132" y="352">Potosí</text>
+              <text x="208" y="338">Chuquisaca</text>
+              <text x="212" y="372">Tarija</text>
+            </g>
+
+            <!-- Pines visuales de cuidadores disponibles -->
+            <g class="w31-pins">
+              <circle class="w31-pin" data-zona="Cochabamba" cx="155" cy="240" r="6"/>
+              <circle class="w31-pin" data-zona="Santa Cruz" cx="286" cy="242" r="6"/>
+              <circle class="w31-pin" data-zona="La Paz" cx="88" cy="188" r="6"/>
+              <circle class="w31-pin" data-zona="Tarija" cx="212" cy="358" r="5"/>
+              <circle class="w31-pin" data-zona="Chuquisaca" cx="208" cy="322" r="5"/>
+              <circle class="w31-pin" data-zona="Potosí" cx="132" cy="336" r="5"/>
+              <circle class="w31-pin" data-zona="Oruro" cx="98" cy="272" r="5"/>
+              <circle class="w31-pin" data-zona="El Beni" cx="166" cy="150" r="5"/>
+              <circle class="w31-pin" data-zona="Pando" cx="104" cy="89" r="5"/>
+            </g>
+          </svg>
+        </div>
+
+        <p id="w31-info" class="w31-info">
+          Haz clic en un departamento para filtrar cuidadores por zona.
+        </p>
+      </aside>
+
+    </div>
 
   </main>
 
