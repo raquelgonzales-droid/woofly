@@ -16,6 +16,7 @@
   <!-- Estilos generales de Woofly -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="tarjeta-cuidador.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
@@ -110,12 +111,25 @@
 
         </form>
 
-        <!-- Resultados de búsqueda -->
+       <!-- Resultados de búsqueda -->
         <div class="w27-resultados-contenedor" aria-live="polite">
 
-          <p class="w27-contador" id="w27-contador">
-            Selecciona tus filtros y presiona "Buscar".
-          </p>
+          <!-- W28: Cantidad de cuidadores disponibles -->
+          <section id="w28" class="w28-disponibles" aria-label="Cantidad de cuidadores disponibles">
+            <p class="w28-texto">
+              <span id="w28-numero" class="w28-numero">5</span>
+              <span id="w28-etiqueta">cuidadores disponibles cerca de ti</span>
+            </p>
+          </section>
+
+          <p class="w27-contador" id="w27-contador" hidden></p>
+
+          <div
+            class="w27-resultados"
+            id="w27-resultados"
+          ></div>
+
+        </div>
 
           <div
             class="w27-resultados"
