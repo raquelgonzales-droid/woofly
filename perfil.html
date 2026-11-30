@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,8 +6,8 @@
     <title>Servicios ofrecidos</title>
 
    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="perfil-cuidador.css">
-    <link rel="stylesheet" href="solicitar-servicio.css">
+    
+    
 </head>
 <!-- W1: Menú de navegación -->
     <header id="w1" class="header">
@@ -194,64 +193,88 @@
 
     </section>
     
-<!-- W23: Disponibilidad del cuidador -->
-<section id="w23" class="w23-seccion">
+<!-- Contenedor de W22 y W23 -->
+<div class="perfil-w22-w23">
 
-    <main class="w23-contenedor">
+    <!-- W22: Mascotas que acepta -->
+    <section class="mascotas-card" aria-labelledby="mascotas-titulo">
 
-        <!-- Tarjeta de disponibilidad -->
-        <article
-            class="w23-disponibilidad"
-            aria-labelledby="w23-titulo"
-        >
+        <h3 class="mascotas-card__title" id="mascotas-titulo">
+            Mascotas que acepta
+        </h3>
 
-            <h2
-                class="w23-disponibilidad__titulo"
-                id="w23-titulo"
+        <ul class="mascotas-card__list">
+
+            <li class="mascotas-card__tag">Perros pequeños</li>
+            <li class="mascotas-card__tag">Perros medianos</li>
+            <li class="mascotas-card__tag">Perros grandes</li>
+            <li class="mascotas-card__tag">Gatos</li>
+
+        </ul>
+
+    </section>
+
+    <!-- W23: Disponibilidad del cuidador -->
+    <section id="w23" class="w23-seccion">
+
+        <main class="w23-contenedor">
+
+            <!-- Tarjeta de disponibilidad -->
+            <article
+                class="w23-disponibilidad"
+                aria-labelledby="w23-titulo"
             >
-                Disponibilidad
-            </h2>
 
-            <!-- Los días se generan con JavaScript -->
-            <ul
-                class="w23-dias"
-                id="w23-dias"
-                aria-label="Días de la semana"
-            ></ul>
+                <h2
+                    class="w23-disponibilidad__titulo"
+                    id="w23-titulo"
+                >
+                    Disponibilidad
+                </h2>
 
-            <!-- Leyenda -->
-            <ul class="w23-leyenda" aria-hidden="true">
+                <!-- Días generados con JavaScript -->
+                <ul
+                    class="w23-dias"
+                    id="w23-dias"
+                    aria-label="Días de la semana"
+                ></ul>
 
-                <li>
-                    <span class="w23-leyenda__punto w23-leyenda__punto--si"></span>
-                    Disponible
-                </li>
+                <!-- Leyenda -->
+                <ul class="w23-leyenda" aria-hidden="true">
 
-                <li>
-                    <span class="w23-leyenda__punto w23-leyenda__punto--no"></span>
-                    No disponible
-                </li>
+                    <li>
+                        <span class="w23-leyenda__punto w23-leyenda__punto--si"></span>
+                        Disponible
+                    </li>
 
-            </ul>
+                    <li>
+                        <span class="w23-leyenda__punto w23-leyenda__punto--no"></span>
+                        No disponible
+                    </li>
 
-            <!-- Resumen de los días seleccionados -->
-            <p
-                class="w23-resumen"
-                id="w23-resumen"
-                aria-live="polite"
-            ></p>
+                </ul>
 
-            <!-- Horario y tiempo de respuesta -->
-            <p
-                class="w23-disponibilidad__info"
-                id="w23-info"
-            ></p>
+                <!-- Resumen de días -->
+                <p
+                    class="w23-resumen"
+                    id="w23-resumen"
+                    aria-live="polite"
+                ></p>
 
-        </article>
+                <!-- Horario y tiempo de respuesta -->
+                <p
+                    class="w23-disponibilidad__info"
+                    id="w23-info"
+                ></p>
 
-    </main>
+            </article>
 
-</section>
+        </main>
+
+    </section>
+
+</div>
+
 
 <!-- SECCIÓN 24: SOLICITAR SERVICIO -->
     <aside id="w24" class="w24-wrapper" aria-labelledby="w24-title">
@@ -397,3 +420,5 @@
 
 </body>
 </html>
+
+

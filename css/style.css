@@ -871,47 +871,8 @@ body {
     }
 }
 
-/* =====W22: Tarjeta Mascotas que acepta ===== */
 
-.mascotas-card {
-  width: 100%;
-  max-width: 368px;
-  box-sizing: border-box;
-  padding: 28px;
-  background: #FFFFFF;
-  border-radius: 24px;
-  box-shadow: 0 8px 24px rgba(27, 58, 107, 0.08);
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  font-family: "Inter", system-ui, sans-serif;
-}
 
-.mascotas-card__title {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 700;
-  color: #1B3A6B;
-}
-
-.mascotas-card__list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.mascotas-card__tag {
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: #FBF7F0;
-  color: #1B3A6B;
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.4;
-}
 
 #w27 {
   --w27-azul: #1f3a6e;
@@ -2055,15 +2016,117 @@ body {
     }
 }
 
+
+/* =========================================
+   W22 + W23 - PERFIL DEL CUIDADOR
+   Mascotas que acepta + Disponibilidad
+========================================= */
+
+
+/* =========================================
+   CONTENEDOR GENERAL W22 + W23
+========================================= */
+
+.perfil-w22-w23 {
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+    gap: 36px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   W22 - MASCOTAS QUE ACEPTA
+========================================= */
+
+/* Tarjeta */
+
+.perfil-w22-w23 .mascotas-card {
+    width: 100%;
+    max-width: none;
+
+    flex: 1 1 0;
+    min-width: 0;
+
+    box-sizing: border-box;
+
+    padding: 28px;
+
+    background: #FFFFFF;
+    border-radius: 24px;
+
+    box-shadow: 0 8px 24px rgba(27, 58, 107, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+
+/* Título */
+
+.perfil-w22-w23 .mascotas-card__title {
+    margin: 0;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    color: #1F3D70;
+}
+
+
+/* Lista de mascotas */
+
+.perfil-w22-w23 .mascotas-card__list {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+
+/* Etiquetas de mascotas */
+
+.perfil-w22-w23 .mascotas-card__tag {
+    padding: 8px 16px;
+
+    border-radius: 999px;
+
+    background: #F8F5EE;
+    color: #1F3D70;
+
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4;
+
+    white-space: nowrap;
+}
+
+
 /* =========================================
    W23 - DISPONIBILIDAD DEL CUIDADOR
 ========================================= */
 
 /* Variables de W23 */
 
-#w23 {
+.perfil-w22-w23 #w23 {
     --w23-azul: #1F3D70;
-    --w23-azul-hover: #2F5195;
 
     --w23-turquesa: #269F98;
     --w23-turquesa-claro: #E7F5F3;
@@ -2071,41 +2134,49 @@ body {
 
     --w23-gris: #8A9AAF;
     --w23-gris-texto: #5D718D;
-    --w23-gris-claro: #F4F0E9;
-    --w23-gris-hover: #EAE4DA;
 
-    --w23-fondo: #F8F5EE;
+    --w23-beige: #F4F0E9;
+    --w23-beige-hover: #EAE4DA;
+
     --w23-blanco: #FFFFFF;
+
+    width: 100%;
+    flex: 1 1 0;
+    min-width: 0;
+
+    margin: 0;
 
     font-family: "Inter", system-ui, sans-serif;
 }
 
+
 /* Ajustes internos de W23 */
 
-#w23 *,
-#w23 *::before,
-#w23 *::after {
+.perfil-w22-w23 #w23 *,
+.perfil-w22-w23 #w23 *::before,
+.perfil-w22-w23 #w23 *::after {
     box-sizing: border-box;
 }
 
-/* Contenedor */
 
-#w23 .w23-contenedor {
+/* Contenedor de W23 */
+
+.perfil-w22-w23 #w23 .w23-contenedor {
     width: 100%;
-    max-width: 900px;
+    max-width: none;
 
-    margin: 0 auto;
-    padding: 40px 20px;
+    margin: 0;
+    padding: 0;
 
-    display: flex;
-    justify-content: center;
+    display: block;
 }
 
-/* Tarjeta */
 
-#w23 .w23-disponibilidad {
+/* Tarjeta de disponibilidad */
+
+.perfil-w22-w23 #w23 .w23-disponibilidad {
     width: 100%;
-    max-width: 420px;
+    max-width: none;
 
     padding: 32px 30px 34px;
 
@@ -2115,9 +2186,10 @@ body {
     box-shadow: 0 18px 40px rgba(31, 61, 112, 0.12);
 }
 
+
 /* Título */
 
-#w23 .w23-disponibilidad__titulo {
+.perfil-w22-w23 #w23 .w23-disponibilidad__titulo {
     margin: 0 0 20px;
 
     color: var(--w23-azul);
@@ -2126,33 +2198,38 @@ body {
     font-weight: 700;
 }
 
-/* Días de la semana */
 
-#w23 .w23-dias {
+/* =========================================
+   DÍAS DE LA SEMANA
+========================================= */
+
+.perfil-w22-w23 #w23 .w23-dias {
     list-style: none;
 
     display: flex;
     flex-wrap: wrap;
+
     gap: 8px;
 
     margin: 0 0 16px;
     padding: 0;
 }
 
+
 /* Botones de los días */
 
-#w23 .w23-dia {
-    width: 40px;
-    height: 40px;
+.perfil-w22-w23 #w23 .w23-dia {
+    width: 52px;
+    height: 52px;
 
     border: none;
-    border-radius: 12px;
+    border-radius: 18px;
 
     display: grid;
     place-items: center;
 
     font-family: inherit;
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 700;
 
     cursor: pointer;
@@ -2163,50 +2240,57 @@ body {
         transform 0.15s ease;
 }
 
-/* Efectos de interacción */
 
-#w23 .w23-dia:hover {
+/* Efectos */
+
+.perfil-w22-w23 #w23 .w23-dia:hover {
     transform: translateY(-2px);
 }
 
-#w23 .w23-dia:active {
+.perfil-w22-w23 #w23 .w23-dia:active {
     transform: scale(0.94);
 }
 
-#w23 .w23-dia:focus-visible {
+.perfil-w22-w23 #w23 .w23-dia:focus-visible {
     outline: 3px solid var(--w23-turquesa);
     outline-offset: 2px;
 }
 
+
 /* Día disponible */
 
-#w23 .w23-dia--si {
+.perfil-w22-w23 #w23 .w23-dia--si {
     background: var(--w23-turquesa-claro);
     color: var(--w23-turquesa);
 }
 
-#w23 .w23-dia--si:hover {
+.perfil-w22-w23 #w23 .w23-dia--si:hover {
     background: var(--w23-turquesa-hover);
 }
 
+
 /* Día no disponible */
 
-#w23 .w23-dia--no {
-    background: var(--w23-gris-claro);
+.perfil-w22-w23 #w23 .w23-dia--no {
+    background: var(--w23-beige);
     color: var(--w23-gris);
 }
 
-#w23 .w23-dia--no:hover {
-    background: var(--w23-gris-hover);
+.perfil-w22-w23 #w23 .w23-dia--no:hover {
+    background: var(--w23-beige-hover);
 }
 
-/* Leyenda */
 
-#w23 .w23-leyenda {
+/* =========================================
+   LEYENDA
+========================================= */
+
+.perfil-w22-w23 #w23 .w23-leyenda {
     list-style: none;
 
     display: flex;
     flex-wrap: wrap;
+
     gap: 18px;
 
     margin: 0 0 14px;
@@ -2216,15 +2300,17 @@ body {
     font-size: 13px;
 }
 
-#w23 .w23-leyenda li {
+
+.perfil-w22-w23 #w23 .w23-leyenda li {
     display: flex;
     align-items: center;
     gap: 6px;
 }
 
+
 /* Puntos de la leyenda */
 
-#w23 .w23-leyenda__punto {
+.perfil-w22-w23 #w23 .w23-leyenda__punto {
     width: 12px;
     height: 12px;
 
@@ -2233,112 +2319,609 @@ body {
     border-radius: 4px;
 }
 
+
 /* Punto disponible */
 
-#w23 .w23-leyenda__punto--si {
+.perfil-w22-w23 #w23 .w23-leyenda__punto--si {
     background: var(--w23-turquesa-claro);
     border: 1px solid var(--w23-turquesa);
 }
 
+
 /* Punto no disponible */
 
-#w23 .w23-leyenda__punto--no {
-    background: var(--w23-gris-claro);
+.perfil-w22-w23 #w23 .w23-leyenda__punto--no {
+    background: var(--w23-beige);
     border: 1px solid var(--w23-gris);
-}
-
-/* Resumen de días */
-
-#w23 .w23-resumen {
-    margin: 0 0 14px;
-
-    color: var(--w23-azul);
-
-    font-size: 14px;
-    font-weight: 500;
-}
-
-/* Horario y tiempo de respuesta */
-
-#w23 .w23-disponibilidad__info {
-    margin: 0;
-
-    color: var(--w23-gris-texto);
-
-    font-size: 16px;
-    line-height: 1.7;
-}
-
-/* Responsive */
-
-@media (max-width: 380px) {
-
-    #w23 .w23-disponibilidad {
-        padding: 26px 20px 28px;
-    }
-
-    #w23 .w23-dia {
-        width: 36px;
-        height: 36px;
-    }
-
-    #w23 .w23-dias {
-        gap: 6px;
-    }
-
 }
 
 
 /* =========================================
-   W28 - CANTIDAD DE CUIDADORES DISPONIBLES
-   Estilos exclusivos de la sección W28
+   RESUMEN DE DÍAS
 ========================================= */
 
-#w28 {
-    margin: 26px 0 18px;
-    font-family: 'Inter', Arial, sans-serif;
+.perfil-w22-w23 #w23 .w23-resumen {
+    margin: 0 0 14px;
+
+    color: var(--w23-azul);
+
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
 }
 
-#w28 .w28-texto {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
+
+/* =========================================
+   HORARIO Y TIEMPO DE RESPUESTA
+========================================= */
+
+.perfil-w22-w23 #w23 .w23-disponibilidad__info {
     margin: 0;
-    padding: 12px 22px;
-    background-color: #ffffff;
-    border: 1px solid #e4dfd5;
-    border-radius: 16px;
-    color: #172d50;
-    font-size: 1rem;
-    font-weight: 600;
-    box-shadow: 0 6px 18px rgba(23, 45, 80, 0.07);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    color: var(--w23-gris-texto);
+
+    font-size: 18px;
+    line-height: 1.7;
 }
 
-#w28 .w28-texto:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 24px rgba(23, 45, 80, 0.12);
-}
 
-#w28 .w28-numero {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 34px;
-    height: 34px;
-    padding: 0 10px;
-    background-color: #39bdb3;
-    color: #ffffff;
-    font-size: 1.15rem;
-    font-weight: 800;
-    border-radius: 999px;
-}
+/* =========================================
+   RESPONSIVE
+========================================= */
 
-@media (max-width: 600px) {
-    #w28 .w28-texto {
-        width: 100%;
-        justify-content: center;
-        font-size: 0.95rem;
-        padding: 12px 16px;
+/* Tablets y pantallas medianas */
+
+@media (max-width: 900px) {
+
+    .perfil-w22-w23 {
+        gap: 24px;
+        padding: 30px;
     }
+
+    .perfil-w22-w23 .mascotas-card {
+        padding: 24px;
+    }
+
+    .perfil-w22-w23 #w23 .w23-disponibilidad {
+        padding: 28px 24px;
+    }
+
+    .perfil-w22-w23 #w23 .w23-dia {
+        width: 44px;
+        height: 44px;
+        border-radius: 14px;
+        font-size: 17px;
+    }
+
+}
+
+
+/* Celulares */
+
+@media (max-width: 650px) {
+
+    .perfil-w22-w23 {
+        flex-direction: column;
+        gap: 24px;
+
+        padding: 24px 20px;
+    }
+
+    .perfil-w22-w23 .mascotas-card,
+    .perfil-w22-w23 #w23 {
+        width: 100%;
+        max-width: none;
+        flex: none;
+    }
+
+    .perfil-w22-w23 .mascotas-card {
+        padding: 24px;
+    }
+
+    .perfil-w22-w23 #w23 .w23-disponibilidad {
+        padding: 26px 22px;
+    }
+
+    .perfil-w22-w23 #w23 .w23-dia {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        font-size: 16px;
+    }
+
+}
+/* =========================================
+   W24 - SOLICITAR SERVICIO
+========================================= */
+
+/* Contenedor principal de W24 */
+
+#w24 {
+  width: 100%;
+  max-width: 400px;
+  margin: 0;
+  padding: 0;
+
+  font-family: "Plus Jakarta Sans", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  box-sizing: border-box;
+}
+
+#w24 *,
+#w24 *::before,
+#w24 *::after {
+  box-sizing: border-box;
+}
+
+/* Tarjeta del formulario */
+
+#w24 .w24-card {
+  width: 100%;
+
+  background-color: #ffffff;
+  border-radius: 26px;
+
+  padding: 28px 26px 24px;
+
+  box-shadow: 0 10px 30px rgba(24, 54, 97, 0.06);
+}
+
+/* Precio */
+
+#w24 .w24-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+
+  margin-bottom: 10px;
+}
+
+#w24 .w24-price {
+  font-size: 30px;
+  font-weight: 800;
+  color: #183661;
+  letter-spacing: -0.02em;
+}
+
+#w24 .w24-price-unit {
+  font-size: 14px;
+  font-weight: 400;
+  color: #949ca8;
+}
+
+/* Título */
+
+#w24 .w24-title {
+  margin: 0 0 18px;
+
+  font-size: 19px;
+  font-weight: 700;
+  color: #183661;
+}
+
+/* Formulario */
+
+#w24 .w24-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#w24 .w24-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Etiquetas */
+
+#w24 .w24-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #5d6b82;
+}
+
+/* Select y campos con iconos */
+
+#w24 .w24-select-box,
+#w24 .w24-input-box {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  background-color: #f4f0e8;
+  border: 1px solid #e8e2d5;
+  border-radius: 14px;
+
+  padding: 0 14px;
+  height: 46px;
+
+  transition: border-color 0.2s ease;
+}
+
+/* Foco */
+
+#w24 .w24-select-box:focus-within,
+#w24 .w24-input-box:focus-within,
+#w24 .w24-text-input:focus,
+#w24 .w24-textarea:focus {
+  border-color: #183661;
+  outline: none;
+}
+
+/* Iconos */
+
+#w24 .w24-field-icon {
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+/* Selector de servicio */
+
+#w24 .w24-select {
+  width: 100%;
+  height: 100%;
+
+  border: none;
+  background: transparent;
+
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #183661;
+
+  text-align: right;
+  text-align-last: right;
+
+  appearance: none;
+  -webkit-appearance: none;
+
+  cursor: pointer;
+  outline: none;
+}
+
+/* Fecha y hora en dos columnas */
+
+#w24 .w24-row-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Inputs de fecha y hora */
+
+#w24 .w24-input {
+  width: 100%;
+  height: 100%;
+
+  border: none;
+  background: transparent;
+
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #183661;
+
+  outline: none;
+  cursor: pointer;
+}
+
+#w24 .w24-input--right {
+  text-align: right;
+}
+
+/* Información de la mascota y comentarios */
+
+#w24 .w24-text-input,
+#w24 .w24-textarea {
+  width: 100%;
+
+  background-color: #f4f0e8;
+  border: 1px solid #e8e2d5;
+  border-radius: 14px;
+
+  padding: 13px 15px;
+
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #183661;
+
+  transition: border-color 0.2s ease;
+}
+
+/* Placeholder */
+
+#w24 .w24-text-input::placeholder,
+#w24 .w24-textarea::placeholder {
+  color: #a09b93;
+  font-weight: 400;
+}
+
+/* Textarea */
+
+#w24 .w24-textarea {
+  resize: vertical;
+  min-height: 82px;
+  line-height: 1.45;
+}
+
+/* Botón continuar */
+
+#w24 .w24-submit-btn {
+  margin-top: 4px;
+
+  width: 100%;
+  height: 50px;
+
+  border: none;
+  border-radius: 9999px;
+
+  background-color: #f3a11a;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 15.5px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+#w24 .w24-submit-btn:hover {
+  background-color: #e09110;
+}
+
+#w24 .w24-submit-btn:active {
+  transform: scale(0.99);
+}
+
+/* Aviso de pago */
+
+#w24 .w24-disclaimer {
+  margin: -2px 0 0;
+
+  text-align: center;
+  font-size: 11.5px;
+  color: #949ca8;
+}
+
+/* Tarjeta de confianza */
+
+#w24 .w24-trust-card {
+  margin-top: 16px;
+
+  background-color: #e6f7f4;
+  border-radius: 18px;
+
+  padding: 15px 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#w24 .w24-trust-icon {
+  flex-shrink: 0;
+}
+
+#w24 .w24-trust-text {
+  margin: 0;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  color: #35a795;
+}
+
+/* Responsive */
+
+@media (max-width: 420px) {
+  #w24 .w24-row-2col {
+    grid-template-columns: 1fr;
+  }
+
+  #w24 .w24-card {
+    padding: 24px 20px;
+  }
+}
+/* =========================================
+   W18 - Perfil cuidador
+========================================= */
+:root {
+  --woofly-bg: #faf6ee;
+  --woofly-navy: #183661;
+  --woofly-text-secondary: #5d6b82;
+  --woofly-text-muted: #949ca8;
+  --woofly-mint-bg: #e6f7f4;
+  --woofly-mint-text: #35a795;
+  --woofly-pill-bg: #ffffff;
+  --woofly-pill-border: #e5e2dc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--woofly-bg);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--woofly-navy);
+  -webkit-font-smoothing: antialiased;
+}
+
+.woofly-profile-wrapper {
+  background-color: var(--woofly-bg);
+  padding: 28px 24px 40px;
+}
+
+.woofly-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Breadcrumb */
+.woofly-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #8f8a82;
+  margin-bottom: 24px;
+}
+
+.woofly-breadcrumb__link {
+  color: #8f8a82;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.woofly-breadcrumb__link:hover {
+  color: var(--woofly-navy);
+  text-decoration: underline;
+}
+
+.woofly-breadcrumb__current {
+  color: #78736b;
+  font-weight: 500;
+}
+
+/* Sección principal del encabezado del perfil */
+.caregiver-header {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+/* Foto con bordes redondeados estilo squircle */
+.caregiver-header__avatar-box {
+  flex-shrink: 0;
+  width: 136px;
+  height: 136px;
+  border-radius: 34px;
+  overflow: hidden;
+  background-color: #ebe5d8;
+}
+
+.caregiver-header__avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Información derecha */
+.caregiver-header__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.caregiver-header__name {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--woofly-navy);
+}
+
+.caregiver-header__subtitle {
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--woofly-text-secondary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Calificación + Reseñas + Verificada */
+.caregiver-header__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.caregiver-header__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.caregiver-header__score {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--woofly-navy);
+}
+
+.caregiver-header__reviews {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--woofly-text-muted);
+}
+
+.caregiver-header__verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--woofly-mint-bg);
+  color: var(--woofly-mint-text);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 9999px;
+}
+
+/* Etiquetas de servicios */
+.caregiver-header__services {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.caregiver-header__service-tag {
+  background-color: var(--woofly-pill-bg);
+  border: 1px solid var(--woofly-pill-border);
+  color: var(--woofly-text-secondary);
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 6px 18px;
+  border-radius: 9999px;
+}
+
+/* Adaptación móvil */
+@media (max-width: 640px) {
+  .caregiver-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .caregiver-header__avatar-box {
+    width: 112px;
+    height: 112px;
+    border-radius: 28px;
+  }
+
+  .caregiver-header__name {
+    font-size: 28px;
+  }
+
+  .caregiver-header__subtitle {
+    font-size: 15px;
+  }
 }
