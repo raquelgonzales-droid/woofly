@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -19,9 +18,8 @@
 
     <!-- CSS general -->
     <link rel="stylesheet" href="css/style.css">
-     <link rel="stylesheet" href="styles.css">
-
-
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="servicio-paseo.css">
 </head>
 
 <body>
@@ -58,6 +56,88 @@
 
 
     <main>
+
+        <!-- W41: Servicio de Paseo -->
+        <section
+            class="w41-paseo-section"
+            aria-labelledby="servicio-paseo-titulo"
+        >
+
+            <article class="w41-paseo-card">
+
+                <div class="w41-paseo-card__media">
+                    <img
+                        src="perro-paseo.png"
+                        alt="Perro paseando acompañado al aire libre"
+                        class="w41-paseo-card__img"
+                    />
+                </div>
+
+                <div class="w41-paseo-card__content">
+
+                    <span class="w41-paseo-card__badge">
+                        PASEOS
+                    </span>
+
+                    <h2
+                        id="servicio-paseo-titulo"
+                        class="w41-paseo-card__title"
+                    >
+                        Paseos que llenan de energía
+                    </h2>
+
+                    <p class="w41-paseo-card__desc">
+                        Dale a tu mascota el ejercicio y la compañía que necesita,
+                        de la mano de paseadores de confianza.
+                    </p>
+
+                    <ul class="w41-paseo-card__list">
+
+                        <li class="w41-paseo-card__item">
+                            <span
+                                class="w41-paseo-card__check"
+                                aria-hidden="true"
+                            >
+                                ✓
+                            </span>
+                            <span>Paseos personalizados según su energía</span>
+                        </li>
+
+                        <li class="w41-paseo-card__item">
+                            <span
+                                class="w41-paseo-card__check"
+                                aria-hidden="true"
+                            >
+                                ✓
+                            </span>
+                            <span>Rutas seguras y supervisadas</span>
+                        </li>
+
+                        <li class="w41-paseo-card__item">
+                            <span
+                                class="w41-paseo-card__check"
+                                aria-hidden="true"
+                            >
+                                ✓
+                            </span>
+                            <span>Reporte con fotos al finalizar</span>
+                        </li>
+
+                    </ul>
+
+                    <a
+                        href="encontrar.html?servicio=Paseo"
+                        class="w41-paseo-card__btn"
+                    >
+                        Buscar cuidador
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
 
         <!-- SERVICIO: CUIDADO DE MASCOTAS -->
         <section
@@ -168,7 +248,7 @@
 
                     <div class="care-service-media">
                         <img
-                            src="cuidadoconcariño.jpg"
+                            src="cuidadoconcariño.jpg"
                             alt="Cuidador compartiendo y jugando con una mascota en casa"
                             class="care-service-img"
                         />
@@ -194,7 +274,7 @@
                     <!-- IMAGEN -->
                     <div class="visits-service-media">
                         <img
-                            src="compañiahogar.jpg"
+                            src="compañiahogar.jpg"
                             alt="Mascota descansando y recibiendo cariño en su propio hogar"
                             class="visits-service-img"
                         />
