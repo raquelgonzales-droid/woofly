@@ -2016,6 +2016,240 @@ body {
 }
 
 /* =========================================
+   W23 - DISPONIBILIDAD DEL CUIDADOR
+========================================= */
+
+/* Variables de W23 */
+
+#w23 {
+    --w23-azul: #1F3D70;
+    --w23-azul-hover: #2F5195;
+
+    --w23-turquesa: #269F98;
+    --w23-turquesa-claro: #E7F5F3;
+    --w23-turquesa-hover: #D5ECE8;
+
+    --w23-gris: #8A9AAF;
+    --w23-gris-texto: #5D718D;
+    --w23-gris-claro: #F4F0E9;
+    --w23-gris-hover: #EAE4DA;
+
+    --w23-fondo: #F8F5EE;
+    --w23-blanco: #FFFFFF;
+
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Ajustes internos de W23 */
+
+#w23 *,
+#w23 *::before,
+#w23 *::after {
+    box-sizing: border-box;
+}
+
+/* Contenedor */
+
+#w23 .w23-contenedor {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+    padding: 40px 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+/* Tarjeta */
+
+#w23 .w23-disponibilidad {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 32px 30px 34px;
+
+    background: var(--w23-blanco);
+    border-radius: 28px;
+
+    box-shadow: 0 18px 40px rgba(31, 61, 112, 0.12);
+}
+
+/* Título */
+
+#w23 .w23-disponibilidad__titulo {
+    margin: 0 0 20px;
+
+    color: var(--w23-azul);
+
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Días de la semana */
+
+#w23 .w23-dias {
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 0 0 16px;
+    padding: 0;
+}
+
+/* Botones de los días */
+
+#w23 .w23-dia {
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 12px;
+
+    display: grid;
+    place-items: center;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        color 0.15s ease,
+        transform 0.15s ease;
+}
+
+/* Efectos de interacción */
+
+#w23 .w23-dia:hover {
+    transform: translateY(-2px);
+}
+
+#w23 .w23-dia:active {
+    transform: scale(0.94);
+}
+
+#w23 .w23-dia:focus-visible {
+    outline: 3px solid var(--w23-turquesa);
+    outline-offset: 2px;
+}
+
+/* Día disponible */
+
+#w23 .w23-dia--si {
+    background: var(--w23-turquesa-claro);
+    color: var(--w23-turquesa);
+}
+
+#w23 .w23-dia--si:hover {
+    background: var(--w23-turquesa-hover);
+}
+
+/* Día no disponible */
+
+#w23 .w23-dia--no {
+    background: var(--w23-gris-claro);
+    color: var(--w23-gris);
+}
+
+#w23 .w23-dia--no:hover {
+    background: var(--w23-gris-hover);
+}
+
+/* Leyenda */
+
+#w23 .w23-leyenda {
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    margin: 0 0 14px;
+    padding: 0;
+
+    color: var(--w23-gris);
+    font-size: 13px;
+}
+
+#w23 .w23-leyenda li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Puntos de la leyenda */
+
+#w23 .w23-leyenda__punto {
+    width: 12px;
+    height: 12px;
+
+    display: inline-block;
+
+    border-radius: 4px;
+}
+
+/* Punto disponible */
+
+#w23 .w23-leyenda__punto--si {
+    background: var(--w23-turquesa-claro);
+    border: 1px solid var(--w23-turquesa);
+}
+
+/* Punto no disponible */
+
+#w23 .w23-leyenda__punto--no {
+    background: var(--w23-gris-claro);
+    border: 1px solid var(--w23-gris);
+}
+
+/* Resumen de días */
+
+#w23 .w23-resumen {
+    margin: 0 0 14px;
+
+    color: var(--w23-azul);
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Horario y tiempo de respuesta */
+
+#w23 .w23-disponibilidad__info {
+    margin: 0;
+
+    color: var(--w23-gris-texto);
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 380px) {
+
+    #w23 .w23-disponibilidad {
+        padding: 26px 20px 28px;
+    }
+
+    #w23 .w23-dia {
+        width: 36px;
+        height: 36px;
+    }
+
+    #w23 .w23-dias {
+        gap: 6px;
+    }
+
+}
+
+
+/* =========================================
    W28 - CANTIDAD DE CUIDADORES DISPONIBLES
    Estilos exclusivos de la sección W28
 ========================================= */
