@@ -142,7 +142,6 @@
     </section>
     <!-- FIN W27 -->
 
-    <!-- CONTENEDOR DIVIDIDO: LISTA (IZQ) + MAPA W31 (DER) -->
     <div class="encontrar-grid-resultados">
 
       <!-- W29: Lista de cuidadores -->
@@ -240,81 +239,67 @@
       </section>
 
       <!-- W31: Mapa de ubicación -->
-      <aside id="w31" class="w31-mapa-card" aria-labelledby="w31-titulo">
-        <div class="w31-cabecera">
-          <h2 id="w31-titulo" class="w31-titulo">Mapa de ubicación</h2>
-          <span id="w31-zona-badge" class="w31-badge">Todas las zonas (24)</span>
-        </div>
-
+      <aside id="w31" class="w31-mapa-card" aria-label="Mapa de ubicación de Bolivia">
         <div class="w31-svg-wrapper">
-          <svg viewBox="0 0 420 460" class="w31-svg" role="img" aria-label="Mapa interactivo de departamentos de Bolivia">
+          <svg viewBox="0 0 380 460" class="w31-svg" role="img" aria-label="Mapa de Bolivia por departamentos">
             <defs>
-              <filter id="w31-shadow" x="-10%" y="-10%" width="125%" height="125%">
-                <feDropShadow dx="4" dy="6" stdDeviation="4" flood-color="#172d50" flood-opacity="0.22"/>
+              <filter id="w31-shadow" x="-15%" y="-15%" width="135%" height="135%">
+                <feDropShadow dx="5" dy="8" stdDeviation="5" flood-color="#1a2536" flood-opacity="0.28"/>
               </filter>
             </defs>
 
             <g filter="url(#w31-shadow)">
               <!-- Pando -->
-              <path class="w31-depto" data-zona="Pando" data-cuidadores="2" fill="#e91e63"
-                d="M42,95 L82,98 L108,82 L138,76 L158,64 L172,72 L166,88 L134,112 L114,132 L92,118 L72,135 L58,118 Z"/>
+              <path class="w31-depto" data-zona="Pando" fill="#e61c66"
+                d="M28,96 C46,98 62,102 76,94 C90,86 106,80 124,74 C136,70 148,66 156,74 C162,80 152,92 142,100 C128,110 116,122 106,136 C96,128 84,120 74,116 C64,122 58,132 52,140 C42,126 34,110 28,96 Z"/>
+
               <!-- El Beni -->
-              <path class="w31-depto" data-zona="El Beni" data-cuidadores="3" fill="#f3a6b8"
-                d="M166,88 L184,114 L205,124 L235,148 L268,162 L240,182 L205,196 L184,218 L162,216 L146,232 L124,226 L108,210 L102,174 L114,132 L134,112 Z"/>
+              <path class="w31-depto" data-zona="El Beni" fill="#f2a2b4"
+                d="M142,100 C150,112 158,124 168,130 C184,140 202,152 222,162 C236,168 248,174 256,180 C236,192 214,202 194,214 C184,220 176,228 168,236 C158,232 150,234 144,244 C134,252 122,254 112,246 C104,238 104,224 98,214 C90,204 88,188 92,172 C96,158 100,146 106,136 C116,122 128,110 142,100 Z"/>
+
               <!-- La Paz -->
-              <path class="w31-depto" data-zona="La Paz" data-cuidadores="6" fill="#ab68c8"
-                d="M72,135 L92,118 L114,132 L102,174 L108,210 L124,226 L118,248 L96,254 L78,268 L62,262 L58,242 L70,224 L60,204 L74,176 Z"/>
+              <path class="w31-depto" data-zona="La Paz" fill="#a864c4"
+                d="M52,140 C58,132 64,122 74,116 C84,120 96,128 106,136 C100,146 96,158 92,172 C88,188 90,204 98,214 C104,224 104,238 112,246 C110,256 104,264 98,268 C88,266 78,274 70,282 C60,288 48,292 40,284 C34,276 34,264 42,256 C50,248 52,236 44,226 C38,218 40,206 46,196 C52,186 52,172 48,160 C46,152 48,146 52,140 Z"/>
+
               <!-- Cochabamba -->
-              <path class="w31-depto" data-zona="Cochabamba" data-cuidadores="8" fill="#279b48"
-                d="M124,226 L146,232 L162,216 L184,218 L188,248 L196,272 L174,284 L154,274 L132,276 L118,248 Z"/>
+              <path class="w31-depto" data-zona="Cochabamba" fill="#259947"
+                d="M112,246 C122,254 134,252 144,244 C150,234 158,232 168,236 C170,250 174,264 178,278 C182,288 184,296 178,302 C168,304 160,296 150,292 C140,290 130,298 122,298 C114,292 108,280 98,268 C104,264 110,256 112,246 Z"/>
+
               <!-- Santa Cruz -->
-              <path class="w31-depto" data-zona="Santa Cruz" data-cuidadores="7" fill="#ec40d6"
-                d="M184,218 L205,196 L240,182 L268,162 L292,164 L310,188 L352,202 L364,234 L388,256 L396,288 L382,312 L344,306 L310,318 L260,314 L256,336 L236,334 L228,312 L202,294 L196,272 L188,248 Z"/>
+              <path class="w31-depto" data-zona="Santa Cruz" fill="#ea3ed4"
+                d="M168,236 C176,228 184,220 194,214 C214,202 236,192 256,180 C268,176 280,178 288,188 C294,196 302,202 314,206 C328,210 340,214 344,228 C348,242 356,254 368,262 C376,268 380,280 378,294 C376,306 368,318 362,328 C344,324 326,322 308,328 C292,334 274,332 258,328 C254,336 254,344 252,350 C242,350 234,348 228,342 C226,332 220,324 210,320 C198,316 188,308 178,302 C184,296 182,288 178,278 C174,264 170,250 168,236 Z"/>
+
               <!-- Oruro -->
-              <path class="w31-depto" data-zona="Oruro" data-cuidadores="2" fill="#9bd3ae"
-                d="M62,262 L78,268 L96,254 L118,248 L132,276 L144,294 L118,308 L82,306 L64,288 Z"/>
+              <path class="w31-depto" data-zona="Oruro" fill="#98d1ac"
+                d="M40,284 C48,292 60,288 70,282 C78,274 88,266 98,268 C108,280 114,292 122,298 C128,306 132,314 126,320 C114,324 102,328 88,328 C74,328 60,324 50,314 C44,306 42,294 40,284 Z"/>
+
               <!-- Potosí -->
-              <path class="w31-depto" data-zona="Potosí" data-cuidadores="3" fill="#c6e42b"
-                d="M82,306 L118,308 L144,294 L154,274 L174,284 L166,314 L182,334 L172,368 L162,388 L138,386 L124,404 L106,396 L108,368 L92,344 Z"/>
+              <path class="w31-depto" data-zona="Potosí" fill="#c4e229"
+                d="M50,314 C60,324 74,328 88,328 C102,328 114,324 126,320 C132,314 128,306 122,298 C130,298 140,290 150,292 C152,302 146,314 148,324 C152,334 162,342 162,354 C162,366 156,378 154,390 C152,400 146,408 136,406 C126,404 118,412 112,420 C104,424 94,420 90,410 C86,400 92,388 86,378 C80,368 70,360 66,348 C62,336 54,324 50,314 Z"/>
+
               <!-- Chuquisaca -->
-              <path class="w31-depto" data-zona="Chuquisaca" data-cuidadores="2" fill="#d4ee7c"
-                d="M174,284 L196,272 L202,294 L228,312 L236,334 L256,336 L254,352 L184,352 L172,368 L182,334 L166,314 Z"/>
+              <path class="w31-depto" data-zona="Chuquisaca" fill="#d2ec78"
+                d="M150,292 C160,296 168,304 178,302 C188,308 198,316 210,320 C220,324 226,332 228,342 C234,348 242,350 252,350 C252,356 250,362 248,366 C224,366 198,366 174,366 C168,374 162,382 154,390 C156,378 162,366 162,354 C162,342 152,334 148,324 C146,314 152,302 150,292 Z"/>
+
               <!-- Tarija -->
-              <path class="w31-depto" data-zona="Tarija" data-cuidadores="2" fill="#3ab78d"
-                d="M184,352 L254,352 L248,378 L224,386 L216,404 L204,386 L178,384 L172,368 Z"/>
+              <path class="w31-depto" data-zona="Tarija" fill="#38b58b"
+                d="M174,366 C198,366 224,366 248,366 C244,378 240,390 232,396 C222,400 212,402 206,412 C202,418 196,414 192,406 C188,398 178,398 168,396 C160,394 156,392 154,390 C162,382 168,374 174,366 Z"/>
             </g>
 
             <!-- Nombres de departamentos -->
             <g class="w31-labels">
-              <text x="104" y="103">Pando</text>
-              <text x="166" y="166">El Beni</text>
-              <text x="88" y="204">La Paz</text>
-              <text x="155" y="256">Cochabamba</text>
-              <text x="286" y="258">Santa Cruz</text>
-              <text x="98" y="286">Oruro</text>
-              <text x="132" y="352">Potosí</text>
-              <text x="208" y="338">Chuquisaca</text>
-              <text x="212" y="372">Tarija</text>
-            </g>
-
-            <!-- Pines visuales de cuidadores disponibles -->
-            <g class="w31-pins">
-              <circle class="w31-pin" data-zona="Cochabamba" cx="155" cy="240" r="6"/>
-              <circle class="w31-pin" data-zona="Santa Cruz" cx="286" cy="242" r="6"/>
-              <circle class="w31-pin" data-zona="La Paz" cx="88" cy="188" r="6"/>
-              <circle class="w31-pin" data-zona="Tarija" cx="212" cy="358" r="5"/>
-              <circle class="w31-pin" data-zona="Chuquisaca" cx="208" cy="322" r="5"/>
-              <circle class="w31-pin" data-zona="Potosí" cx="132" cy="336" r="5"/>
-              <circle class="w31-pin" data-zona="Oruro" cx="98" cy="272" r="5"/>
-              <circle class="w31-pin" data-zona="El Beni" cx="166" cy="150" r="5"/>
-              <circle class="w31-pin" data-zona="Pando" cx="104" cy="89" r="5"/>
+              <text x="90" y="106">Pando</text>
+              <text x="156" y="176">El Beni</text>
+              <text x="72" y="218">La Paz</text>
+              <text x="142" y="274">Cochabamba</text>
+              <text x="272" y="274">Santa Cruz</text>
+              <text x="84" y="306">Oruro</text>
+              <text x="114" y="370">Potosí</text>
+              <text x="198" y="356">Chuquisaca</text>
+              <text x="200" y="388">Tarija</text>
             </g>
           </svg>
         </div>
-
-        <p id="w31-info" class="w31-info">
-          Haz clic en un departamento para filtrar cuidadores por zona.
-        </p>
       </aside>
 
     </div>

@@ -970,34 +970,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!mapa) return;
 
     const deptos = mapa.querySelectorAll('.w31-depto');
-    const pins = mapa.querySelectorAll('.w31-pin');
     const selectZona = document.getElementById('w27-zona');
     const formFiltros = document.getElementById('w27-form-filtros');
-    const badge = document.getElementById('w31-zona-badge');
-    const info = document.getElementById('w31-info');
 
     function seleccionarZonaMapa(zona) {
-        let encontrados = 24;
-
         deptos.forEach((depto) => {
-            const esMisma = depto.dataset.zona === zona;
-            depto.classList.toggle('is-selected', esMisma);
-            if (esMisma) {
-                encontrados = depto.dataset.cuidadores || 0;
-            }
+            depto.classList.toggle('is-selected', depto.dataset.zona === zona);
         });
-
-        pins.forEach((pin) => {
-            pin.classList.toggle('is-selected', pin.dataset.zona === zona);
-        });
-
-        if (zona) {
-            badge.textContent = `${zona} (${encontrados} cuidadores)`;
-            info.textContent = `Mostrando cuidadores disponibles en ${zona}. Haz clic de nuevo para ver todas.`;
-        } else {
-            badge.textContent = 'Todas las zonas (24)';
-            info.textContent = 'Haz clic en un departamento para filtrar cuidadores por zona.';
-        }
     }
 
     deptos.forEach((depto) => {

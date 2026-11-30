@@ -3009,35 +3009,10 @@ body {
 #w31.w31-mapa-card {
     background-color: #eaf5f3;
     border-radius: 20px;
-    padding: 20px;
+    padding: 28px 16px;
     box-shadow: 0 8px 24px rgba(23, 45, 80, 0.06);
     position: sticky;
     top: 24px;
-}
-
-.w31-cabecera {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-}
-
-.w31-titulo {
-    font-size: 16px;
-    font-weight: 700;
-    color: #172d50;
-    margin: 0;
-}
-
-.w31-badge {
-    background-color: #ffffff;
-    color: #2f9e8f;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 5px 12px;
-    border-radius: 999px;
-    box-shadow: 0 2px 6px rgba(23, 45, 80, 0.06);
 }
 
 .w31-svg-wrapper {
@@ -3048,55 +3023,37 @@ body {
 
 .w31-svg {
     width: 100%;
-    max-width: 390px;
+    max-width: 360px;
     height: auto;
 }
 
 .w31-depto {
     stroke: #2c3e50;
-    stroke-width: 0.8;
+    stroke-width: 0.55;
+    stroke-linejoin: round;
     cursor: pointer;
-    transition: opacity 0.2s ease, transform 0.2s ease, stroke-width 0.2s ease;
+    transition: opacity 0.2s ease, stroke-width 0.2s ease, filter 0.2s ease;
 }
 
 .w31-depto:hover {
-    opacity: 0.88;
+    opacity: 0.9;
     stroke: #172d50;
-    stroke-width: 1.8;
+    stroke-width: 1.5;
 }
 
 .w31-depto.is-selected {
     stroke: #172d50;
-    stroke-width: 2.5;
+    stroke-width: 2.2;
     filter: brightness(1.06);
 }
 
 .w31-labels text {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', Arial, sans-serif;
     font-size: 11px;
-    font-weight: 600;
-    fill: #172d50;
+    font-weight: 500;
+    fill: #1a202c;
     text-anchor: middle;
     pointer-events: none;
-}
-
-.w31-pin {
-    fill: #172d50;
-    stroke: #ffffff;
-    stroke-width: 2;
-    pointer-events: none;
-    transition: transform 0.2s ease, fill 0.2s ease;
-}
-
-.w31-pin.is-selected {
-    fill: #f39c12;
-}
-
-.w31-info {
-    margin: 10px 0 0;
-    text-align: center;
-    font-size: 13px;
-    color: #52627a;
 }
 
 @media (max-width: 900px) {
@@ -3107,4 +3064,3 @@ body {
         position: static;
     }
 }
-
