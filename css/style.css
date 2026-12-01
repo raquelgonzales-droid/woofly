@@ -1418,7 +1418,41 @@ body {
     }
 }
 
+/* ===== W46S ===== */
 
+.beneficios-head {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 40px 48px 24px;
+  background: #FBF7F0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.beneficios-head__title {
+  margin: 0;
+  font-size: clamp(1.75rem, 3.5vw, 2.125rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1B3A6B;
+}
+
+.beneficios-head__text {
+  margin: 0;
+  max-width: 760px;
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #5A6B82;
+}
+
+@media (max-width: 600px) {
+  .beneficios-head { padding: 32px 20px 16px; }
+}
 
 
 
