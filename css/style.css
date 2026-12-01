@@ -1163,7 +1163,41 @@ body {
 }
 
 
+/* ===== W34 ===== */
 
+.como-hero {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 64px 48px;
+  background: #FBF7F0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.como-hero__title {
+  margin: 0;
+  font-size: clamp(2rem, 4.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1B3A6B;
+}
+
+.como-hero__text {
+  margin: 0;
+  max-width: 1240px;
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #5A6B82;
+}
+
+@media (max-width: 600px) {
+  .como-hero { padding: 40px 20px; }
+}
 
 #w39 {
   --w39-azul: #1f3a6e;
