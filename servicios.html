@@ -7,29 +7,36 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/servicios.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand">Woofly</a>
+<!-- W1: MENÚ DE NAVEGACIÓN -->
+    <header id="w1" class="header">
+        <nav class="navbar">
 
-      <nav class="main-nav" aria-label="Navegación principal">
-        <a href="index.html">Inicio</a>
-        <a href="encontrar.html">Encontrar cuidador</a>
-        <a href="servicios.html" class="active">Servicios</a>
-        <a href="como-funciona.html">Cómo funciona</a>
-        <a href="ser-cuidador.html">Ser cuidador</a>
-        <a href="ayuda.html">Ayuda</a>
-      </nav>
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="logo-woofly.png" alt="Logo Woofly">
+            </div>
 
-      <div class="header-actions">
-        <a href="iniciar-sesion.html" class="btn-link">Iniciar sesión</a>
-        <a href="registrarse.html" class="btn-primary-sm">Registrarme</a>
-      </div>
-    </div>
-  </header>
+            <!-- MENÚ -->
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="encontrar.html">Encontrar cuidador</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="comofunciona.html">Cómo funciona</a></li>
+                <li><a href="sercuidador.html">Ser cuidador</a></li>
+                <li><a href="#">Ayuda</a></li>
+            </ul>
+
+            <!-- BOTONES -->
+            <div class="nav-buttons">
+                <a href="#" class="btn-login">Iniciar sesión</a>
+                <a href="#" class="btn-register">Registrarme</a>
+            </div>
+
+        </nav>
+    </header>
 
   <main>
    <!-- W40: Encabezado "Cuidado a la medida" -->
@@ -44,70 +51,202 @@
       </div>
     </section>
 
-    <!-- Listado de Servicios -->
-    <section class="servicios-lista" aria-label="Servicios disponibles">
-      <div class="container">
-        <!-- Servicio 1: Paseos -->
-        <article class="servicio-card">
-          <div class="servicio-card__media">
-            <img src="img/servicio-paseos.jpg" alt="Paseador caminando con un perro blanco en el parque" />
-          </div>
-          <div class="servicio-card__body">
-            <span class="servicio-tag">PASEOS</span>
-            <h2>Paseos que llenan de energía</h2>
-            <p>
-              Dale a tu mascota el ejercicio y la compañía que necesita, de la mano de paseadores de confianza.
-            </p>
-            <ul class="servicio-beneficios">
-              <li>Paseos personalizados según su energía</li>
-              <li>Rutas seguras y supervisadas</li>
-              <li>Reporte con fotos al finalizar</li>
-            </ul>
-            <a href="encontrar.html" class="btn-servicio">Buscar cuidador</a>
-          </div>
-        </article>
+    
 
-        <!-- Servicio 2: Cuidado de mascotas -->
-        <article class="servicio-card servicio-card--invertida">
-          <div class="servicio-card__media">
-            <img src="img/servicio-cuidado.jpg" alt="Cuidador jugando con un perro en casa" />
-          </div>
-          <div class="servicio-card__body">
-            <span class="servicio-tag">CUIDADO DE MASCOTAS</span>
-            <h2>Cuidado con todo el cariño</h2>
-            <p>
-              Una persona de confianza para cuidar de ella cuando tú no puedas, con la atención que se merece.
-            </p>
-            <ul class="servicio-beneficios">
-              <li>Cuidado en casa del cuidador</li>
-              <li>Actualizaciones constantes</li>
-              <li>Atención personalizada y cariñosa</li>
-            </ul>
-            <a href="encontrar.html" class="btn-servicio">Buscar cuidador</a>
-          </div>
-        </article>
+<!DOCTYPE html>
+<html lang="es">
 
-        <!-- Servicio 3: Visitas a domicilio -->
-        <article class="servicio-card">
-          <div class="servicio-card__media">
-            <img src="img/servicio-visitas.jpg" alt="Persona acariciando a un perro en su hogar" />
-          </div>
-          <div class="servicio-card__body">
-            <span class="servicio-tag">VISITAS</span>
-            <h2>Compañía en su propio hogar</h2>
-            <p>
-              Compañía, alimentación y atención en casa, sin sacar a tu mascota de su entorno familiar.
-            </p>
-            <ul class="servicio-beneficios">
-              <li>Alimentación en su horario habitual</li>
-              <li>Juego y compañía a domicilio</li>
-              <li>Sin sacar a tu mascota de casa</li>
-            </ul>
-            <a href="encontrar.html" class="btn-servicio">Buscar cuidador</a>
-          </div>
-        </article>
-      </div>
-    </section>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestros servicios | Woofly</title>
+
+    <!-- Fuente Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS de la página -->
+    <link rel="stylesheet" href="servicios.css">
+</head>
+
+<body>
+
+    <main class="servicios">
+
+        <!-- =====================================
+             W41: SERVICIO DE PASEOS
+        ====================================== -->
+
+        <section
+            class="servicio servicio--paseos"
+            aria-labelledby="titulo-paseos"
+        >
+
+            <!-- Imagen -->
+            <img
+                class="servicio__imagen"
+                src="paseos.jpg"
+                alt="Perro blanco paseando con su paseador en el pasto"
+                loading="lazy"
+            >
+
+            <!-- Contenido -->
+            <div class="servicio__contenido">
+
+                <span class="servicio__etiqueta">
+                    Paseos
+                </span>
+
+                <h2
+                    class="servicio__titulo"
+                    id="titulo-paseos"
+                >
+                    Paseos que llenan de energía
+                </h2>
+
+                <p class="servicio__texto">
+                    Dale a tu mascota el ejercicio y la compañía que necesita,
+                    de la mano de paseadores de confianza.
+                </p>
+
+                <!-- Beneficios -->
+                <ul class="servicio__lista">
+                    <li>Paseos personalizados según su energía</li>
+                    <li>Rutas seguras y supervisadas</li>
+                    <li>Reporte con fotos al finalizar</li>
+                </ul>
+
+                <!-- Botón -->
+                <a
+                    class="servicio__boton"
+                    href="encontrar.html"
+                >
+                    Buscar cuidador
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             W42: CUIDADO DE MASCOTAS
+        ====================================== -->
+
+        <section
+            class="servicio servicio--cuidado servicio--invertido"
+            aria-labelledby="titulo-cuidado"
+        >
+
+            <!-- Imagen -->
+            <img
+                class="servicio__imagen"
+                src="cuidado servicio.jpg"
+                alt="Perro jugando con su cuidador en casa"
+                loading="lazy"
+            >
+
+            <!-- Contenido -->
+            <div class="servicio__contenido">
+
+                <span class="servicio__etiqueta">
+                    Cuidado de mascotas
+                </span>
+
+                <h2
+                    class="servicio__titulo"
+                    id="titulo-cuidado"
+                >
+                    Cuidado con todo el cariño
+                </h2>
+
+                <p class="servicio__texto">
+                    Una persona de confianza para cuidar de ella cuando tú
+                    no puedas, con la atención que se merece.
+                </p>
+
+                <!-- Beneficios -->
+                <ul class="servicio__lista">
+                    <li>Cuidado en casa del cuidador</li>
+                    <li>Actualizaciones constantes</li>
+                    <li>Atención personalizada y cariñosa</li>
+                </ul>
+
+                <!-- Botón -->
+                <a
+                    class="servicio__boton"
+                    href="encontrar.html"
+                >
+                    Buscar cuidador
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             W43: VISITAS A DOMICILIO
+        ====================================== -->
+
+        <section
+            class="servicio servicio--visitas"
+            aria-labelledby="titulo-visitas"
+        >
+
+            <!-- Imagen -->
+            <img
+                class="servicio__imagen"
+                src="compañiahogar.jpg"
+                alt="Perro recibiendo caricias de una persona en su hogar"
+                loading="lazy"
+            >
+
+            <!-- Contenido -->
+            <div class="servicio__contenido">
+
+                <span class="servicio__etiqueta">
+                    Visitas
+                </span>
+
+                <h2
+                    class="servicio__titulo"
+                    id="titulo-visitas"
+                >
+                    Compañía en su propio hogar
+                </h2>
+
+                <p class="servicio__texto">
+                    Compañía, alimentación y atención en casa, sin sacar
+                    a tu mascota de su entorno familiar.
+                </p>
+
+                <!-- Beneficios -->
+                <ul class="servicio__lista">
+                    <li>Alimentación en su horario habitual</li>
+                    <li>Juego y compañía a domicilio</li>
+                    <li>Sin sacar a tu mascota de casa</li>
+                </ul>
+
+                <!-- Botón -->
+                <a
+                    class="servicio__boton"
+                    href="encontrar.html"
+                >
+                    Buscar cuidador
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
+
+
 
     <!-- W44: Llamado a la acción final para encontrar cuidador -->
     <section id="w44" class="w44-cta" aria-labelledby="w44-titulo">
