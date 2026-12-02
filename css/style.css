@@ -3198,3 +3198,63 @@ body {
     font-size: 0.96rem;
   }
 }
+/* =========================================
+   W50 - BENEFICIO: GENERA INGRESOS
+   Estilos exclusivos de la sección W50
+========================================= */
+
+#w50.w50-ingresos {
+  display: flex;
+  justify-content: center;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+#w50 .w50-ingresos__tarjeta {
+  width: 100%;
+  max-width: 300px;
+  min-height: 230px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 28px 26px 32px;
+  box-shadow: 0 14px 34px rgba(23, 45, 80, 0.08);
+  border: 1px solid rgba(23, 45, 80, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#w50 .w50-ingresos__tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(23, 45, 80, 0.12);
+}
+
+#w50 .w50-ingresos__icono {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background-color: #f5a623;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  flex-shrink: 0;
+}
+
+#w50 .w50-ingresos__titulo {
+  margin: 0 0 10px;
+  color: #172d50;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+#w50 .w50-ingresos__texto {
+  margin: 0;
+  color: #5a687d;
+  font-size: 0.96rem;
+  font-weight: 400;
+  line-height: 1.55;
+}
