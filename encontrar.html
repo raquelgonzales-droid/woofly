@@ -120,13 +120,7 @@
         <!-- Resultados de búsqueda -->
         <div class="w27-resultados-contenedor" aria-live="polite">
 
-          <!-- W28: Cantidad de cuidadores disponibles -->
-          <section id="w28" class="w28-disponibles" aria-label="Cantidad de cuidadores disponibles">
-            <p class="w28-texto">
-              <span id="w28-numero" class="w28-numero">5</span>
-              <span id="w28-etiqueta">cuidadores disponibles cerca de ti</span>
-            </p>
-          </section>
+          
 
           <p class="w27-contador" id="w27-contador" hidden></p>
 
@@ -144,100 +138,178 @@
 
     <div class="encontrar-grid-resultados">
 
-      <!-- W29: Lista de cuidadores -->
-      <section class="w29-caregivers-list" aria-label="Lista de cuidadores disponibles">
-        <h2 class="w29-caregivers-list__title">24 cuidadores disponibles cerca de ti</h2>
+   <!-- W29: Lista de cuidadores -->
+<section class="w29-caregivers-list" aria-label="Lista de cuidadores disponibles">
 
-        <div class="w29-caregivers-list__items">
-          <article class="w29-caregiver-card">
+    
+    <div class="w29-caregivers-list__items">
+
+        <!-- Lucía Fernández -->
+        <article
+            class="w29-caregiver-card"
+            data-servicios="Paseo,Cuidado"
+            data-zona="Cochabamba"
+            data-precio="50"
+            data-dias="0,1,2,3,4,5,6"
+        >
             <div class="w29-caregiver-card__left">
-              <img src="Img/lucia-fernandez.png" alt="Foto de perfil de Lucía Fernández" class="w29-caregiver-card__avatar">
-              <div>
-                <h3 class="w29-caregiver-card__name">Lucía Fernández</h3>
-                <div class="w29-caregiver-card__rating">
-                  <span class="w29-caregiver-card__stars">★ 4.9</span>
-                  <span>· 128 reseñas</span>
-                </div>
-                <div class="w29-caregiver-card__services">
-                  <span class="w29-caregiver-card__badge">Paseo</span>
-                  <span class="w29-caregiver-card__badge">Cuidado</span>
-                </div>
-                <div class="w29-caregiver-card__meta">
-                  <span class="w29-caregiver-card__availability">Disponible hoy</span>
-                  <span>A 1,2 km</span>
-                </div>
-              </div>
-            </div>
-            <div class="w29-caregiver-card__right">
-              <div>
-                <span class="w29-caregiver-card__price-label">paseo</span>
-                <span class="w29-caregiver-card__price-amount">50 BS</span>
-              </div>
-              <!-- W32: Acción "Ver perfil" -->
-              <a href="perfil-cuidador.html?cuidador=lucia-fernandez" class="w29-caregiver-card__btn" aria-label="Ver perfil de Lucía Fernández">Ver<br>perfil</a>
-            </div>
-          </article>
 
-          <article class="w29-caregiver-card">
+                <img
+                    src="Img/lucia-fernandez.png"
+                    alt="Foto de perfil de Lucía Fernández"
+                    class="w29-caregiver-card__avatar"
+                >
+
+                <div>
+                    <h3 class="w29-caregiver-card__name">Lucía Fernández</h3>
+
+                    <div class="w29-caregiver-card__rating">
+                        <span class="w29-caregiver-card__stars">★ 4.9</span>
+                        <span>· 128 reseñas</span>
+                    </div>
+
+                    <div class="w29-caregiver-card__services">
+                        <span class="w29-caregiver-card__badge">Paseo</span>
+                        <span class="w29-caregiver-card__badge">Cuidado</span>
+                    </div>
+
+                    <div class="w29-caregiver-card__meta">
+                        <span class="w29-caregiver-card__availability">Disponible hoy</span>
+                        <span>A 1,2 km</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="w29-caregiver-card__right">
+                <div>
+                    <span class="w29-caregiver-card__price-label">paseo</span>
+                    <span class="w29-caregiver-card__price-amount">50 BS</span>
+                </div>
+
+                <!-- W32: Acción Ver perfil -->
+                <a
+                    href="perfil-cuidador.html?cuidador=lucia-fernandez"
+                    class="w29-caregiver-card__btn"
+                    aria-label="Ver perfil de Lucía Fernández"
+                >
+                    Ver<br>perfil
+                </a>
+            </div>
+        </article>
+
+
+        <!-- Carlos Ramírez -->
+        <article
+            class="w29-caregiver-card"
+            data-servicios="Cuidado,Visita"
+            data-zona="Cochabamba"
+            data-precio="180"
+            data-dias="0,1,2,3,4,5,6"
+        >
             <div class="w29-caregiver-card__left">
-              <img src="Img/carlos-ramirez.png" alt="Foto de perfil de Carlos Ramírez" class="w29-caregiver-card__avatar">
-              <div>
-                <h3 class="w29-caregiver-card__name">Carlos Ramírez</h3>
-                <div class="w29-caregiver-card__rating">
-                  <span class="w29-caregiver-card__stars">★ 4.8</span>
-                  <span>· 96 reseñas</span>
-                </div>
-                <div class="w29-caregiver-card__services">
-                  <span class="w29-caregiver-card__badge">Cuidado</span>
-                  <span class="w29-caregiver-card__badge">Visita</span>
-                </div>
-                <div class="w29-caregiver-card__meta">
-                  <span class="w29-caregiver-card__availability">Disponible mañana</span>
-                  <span>A 2,4 km</span>
-                </div>
-              </div>
-            </div>
-            <div class="w29-caregiver-card__right">
-              <div>
-                <span class="w29-caregiver-card__price-label">día</span>
-                <span class="w29-caregiver-card__price-amount">180 BS</span>
-              </div>
-              <!-- W32: Acción "Ver perfil" -->
-              <a href="perfil-cuidador.html?cuidador=carlos-ramirez" class="w29-caregiver-card__btn" aria-label="Ver perfil de Carlos Ramírez">Ver<br>perfil</a>
-            </div>
-          </article>
 
-          <article class="w29-caregiver-card">
+                <img
+                    src="Img/carlos-ramirez.png"
+                    alt="Foto de perfil de Carlos Ramírez"
+                    class="w29-caregiver-card__avatar"
+                >
+
+                <div>
+                    <h3 class="w29-caregiver-card__name">Carlos Ramírez</h3>
+
+                    <div class="w29-caregiver-card__rating">
+                        <span class="w29-caregiver-card__stars">★ 4.8</span>
+                        <span>· 96 reseñas</span>
+                    </div>
+
+                    <div class="w29-caregiver-card__services">
+                        <span class="w29-caregiver-card__badge">Cuidado</span>
+                        <span class="w29-caregiver-card__badge">Visita</span>
+                    </div>
+
+                    <div class="w29-caregiver-card__meta">
+                        <span class="w29-caregiver-card__availability">Disponible mañana</span>
+                        <span>A 2,4 km</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="w29-caregiver-card__right">
+                <div>
+                    <span class="w29-caregiver-card__price-label">día</span>
+                    <span class="w29-caregiver-card__price-amount">180 BS</span>
+                </div>
+
+                <!-- W32: Acción Ver perfil -->
+                <a
+                    href="perfil-cuidador.html?cuidador=carlos-ramirez"
+                    class="w29-caregiver-card__btn"
+                    aria-label="Ver perfil de Carlos Ramírez"
+                >
+                    Ver<br>perfil
+                </a>
+            </div>
+        </article>
+
+
+        <!-- Diego Torres -->
+        <article
+            class="w29-caregiver-card"
+            data-servicios="Cuidado,Visita"
+            data-zona="Cochabamba"
+            data-precio="90"
+            data-dias="0,1,2,3,4,5,6"
+        >
             <div class="w29-caregiver-card__left">
-              <img src="Img/diego-torres.jpg" alt="Foto de perfil de Diego Torres" class="w29-caregiver-card__avatar">
-              <div>
-                <h3 class="w29-caregiver-card__name">Diego Torres</h3>
-                <div class="w29-caregiver-card__rating">
-                  <span class="w29-caregiver-card__stars">★ 4.7</span>
-                  <span>· 63 reseñas</span>
-                </div>
-                <div class="w29-caregiver-card__services">
-                  <span class="w29-caregiver-card__badge">Cuidado</span>
-                  <span class="w29-caregiver-card__badge">Visita</span>
-                </div>
-                <div class="w29-caregiver-card__meta">
-                  <span class="w29-caregiver-card__availability">Disponible hoy</span>
-                  <span>A 3,1 km</span>
-                </div>
-              </div>
-            </div>
-            <div class="w29-caregiver-card__right">
-              <div>
-                <span class="w29-caregiver-card__price-label">día</span>
-                <span class="w29-caregiver-card__price-amount">90 BS</span>
-              </div>
-              <!-- W32: Acción "Ver perfil" -->
-              <a href="perfil-cuidador.html?cuidador=diego-torres" class="w29-caregiver-card__btn" aria-label="Ver perfil de Diego Torres">Ver<br>perfil</a>
-            </div>
-          </article>
-        </div>
-      </section>
 
+                <img
+                    src="Img/diego-torres.jpg"
+                    alt="Foto de perfil de Diego Torres"
+                    class="w29-caregiver-card__avatar"
+                >
+
+                <div>
+                    <h3 class="w29-caregiver-card__name">Diego Torres</h3>
+
+                    <div class="w29-caregiver-card__rating">
+                        <span class="w29-caregiver-card__stars">★ 4.7</span>
+                        <span>· 63 reseñas</span>
+                    </div>
+
+                    <div class="w29-caregiver-card__services">
+                        <span class="w29-caregiver-card__badge">Cuidado</span>
+                        <span class="w29-caregiver-card__badge">Visita</span>
+                    </div>
+
+                    <div class="w29-caregiver-card__meta">
+                        <span class="w29-caregiver-card__availability">Disponible hoy</span>
+                        <span>A 3,1 km</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="w29-caregiver-card__right">
+                <div>
+                    <span class="w29-caregiver-card__price-label">día</span>
+                    <span class="w29-caregiver-card__price-amount">90 BS</span>
+                </div>
+
+                <!-- W32: Acción Ver perfil -->
+                <a
+                    href="perfil-cuidador.html?cuidador=diego-torres"
+                    class="w29-caregiver-card__btn"
+                    aria-label="Ver perfil de Diego Torres"
+                >
+                    Ver<br>perfil
+                </a>
+            </div>
+        </article>
+
+    </div>
+</section>
       <!-- W31: Mapa de ubicación -->
       <aside id="w31" class="w31-mapa-card" aria-label="Mapa de ubicación de Bolivia">
         <div class="w31-svg-wrapper">

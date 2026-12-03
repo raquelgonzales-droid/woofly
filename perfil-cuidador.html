@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Lucía Fernández - Woofly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- W1: MENÚ DE NAVEGACIÓN -->
+    <header id="w1" class="header">
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Img/logo-woofly.png" alt="Logo Woofly">
+                </a>
+            </div>
+
+            <!-- MENÚ DE NAVEGACIÓN -->
+           <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="encontrar.html">Encontrar cuidador</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="comofunciona.html">Cómo funciona</a></li>
+                <li><a href="sercuidador.html">Ser cuidador</a></li>
+                <li><a href="#">Ayuda</a></li>
+            </ul>
+            <!-- BOTONES -->
+            <div class="nav-buttons">
+                <a href="#" class="btn-login">Iniciar sesión</a>
+                <a href="#" class="btn-register">Registrarme</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="perfil-contenedor">
+
+        <!-- RUTA DE NAVEGACIÓN -->
+        <nav class="perfil-ruta" aria-label="Ruta de navegación">
+            <a href="index.html">Encontrar cuidador</a>
+            <span>›</span>
+            <span>Perfil de Lucía Fernández</span>
+        </nav>
+
+        <!-- DISEÑO EN DOS COLUMNAS SEGÚN FIGMA -->
+        <div class="perfil-grid">
+
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="perfil-columna-izq">
+
+                <!-- ESPACIO RESERVADO: CABECERA DE LUCÍA FERNÁNDEZ -->
+                <div class="perfil-espacio-cabecera"></div>
+
+                <!-- W19: Presentación -->
+                <section id="w19" class="w19-tarjeta">
+                    <h2>Presentación</h2>
+                    <p>
+                        ¡Hola! Soy Lucía, amante de los animales desde siempre. Disfruto acompañando a las mascotas en sus paseos y cuidándolas como si fueran mías. Ofrezco paseos activos, mucho cariño y comunicación constante con fotos y actualizaciones durante cada servicio.
+                    </p>
+                </section>
+
+                <!-- W20: Experiencia -->
+<section id="w20" class="w20-tarjeta">
+    <h2>Experiencia</h2>
+    <div class="w20-grid">
+        <div class="w20-item">
+            <span class="w20-numero">5 años</span>
+            <span class="w20-texto">cuidando mascotas</span>
+        </div>
+        <div class="w20-item">
+            <span class="w20-numero">+300</span>
+            <span class="w20-texto">servicios completados</span>
+        </div>
+        <div class="w20-item">
+            <span class="w20-numero">98%</span>
+            <span class="w20-texto">reservas repetidas</span>
+        </div>
+    </div>
+</section>
+
+                <!-- W21: SERVICIOS OFRECIDOS (COMPAÑERA) -->
+                <section id="w21">
+                    <div class="w21-card">
+                        <div class="w21-cabecera">
+                            <h1>Servicios ofrecidos</h1>
+                            <button class="w21-btn w21-btn-sec" type="button" id="w21-abrir">
+                                ✏️ Editar
+                            </button>
+                        </div>
+                        <ul class="w21-servicios" id="w21-servicios"></ul>
+                    </div>
+
+                    <dialog id="w21-ventana" aria-labelledby="w21-titulo-ventana">
+                        <div class="w21-modal">
+                            <div class="w21-modal-cab">
+                                <h2 id="w21-titulo-ventana">Editar servicios</h2>
+                                <button class="w21-btn w21-btn-sec w21-cerrar" type="button" id="w21-cerrar" aria-label="Cerrar">✕</button>
+                            </div>
+
+                            <form class="w21-formulario" id="w21-formulario" novalidate>
+                                <label class="w21-campo">
+                                    Icono
+                                    <select id="w21-icono">
+                                        <option>🐾</option>
+                                        <option>🏠</option>
+                                        <option>❤️</option>
+                                        <option>🦮</option>
+                                        <option>🐕</option>
+                                        <option>🐈</option>
+                                        <option>🛁</option>
+                                        <option>✂️</option>
+                                        <option>🚗</option>
+                                        <option>🩺</option>
+                                    </select>
+                                </label>
+
+                                <label class="w21-campo w21-nombre-campo">
+                                    Nombre del servicio
+                                    <input id="w21-nombre" type="text" maxlength="40" placeholder="Ej.: Baño y corte">
+                                </label>
+
+                                <label class="w21-campo">
+                                    Precio (Bs)
+                                    <input id="w21-precio" type="number" min="0" step="any" placeholder="0">
+                                </label>
+
+                                <label class="w21-campo">
+                                    Cobro
+                                    <select id="w21-unidad">
+                                        <option value="">Por servicio</option>
+                                        <option value="/día">Por día</option>
+                                        <option value="/hora">Por hora</option>
+                                    </select>
+                                </label>
+
+                                <p class="w21-error" id="w21-error" role="alert"></p>
+
+                                <div class="w21-acciones">
+                                    <button class="w21-btn" type="submit" id="w21-guardar">Añadir servicio</button>
+                                    <button class="w21-btn w21-btn-sec" type="button" id="w21-cancelar" hidden>Cancelar edición</button>
+                                </div>
+                            </form>
+
+                            <ul class="w21-lista" id="w21-lista"></ul>
+
+                            <div class="w21-modal-pie">
+                                <button class="w21-btn w21-btn-sec w21-pequeno" type="button" id="w21-restaurar">Restaurar servicios iniciales</button>
+                                <button class="w21-btn" type="button" id="w21-listo">Listo</button>
+                            </div>
+                        </div>
+                    </dialog>
+                </section>
+
+<!-- W22: mascotas que acepta -->
+<section class="mascotas-card" aria-labelledby="mascotas-titulo">
+  <h3 class="mascotas-card__title" id="mascotas-titulo">Mascotas que acepta</h3>
+  <ul class="mascotas-card__list">
+    <li class="mascotas-card__tag">Perros pequeños</li>
+    <li class="mascotas-card__tag">Perros medianos</li>
+    <li class="mascotas-card__tag">Perros grandes</li>
+    <li class="mascotas-card__tag">Otros</li>
+  </ul>
+</section>
+
+                <!-- W25: Reseñas de otras familias -->
+                <section id="w25" class="w25-tarjeta">
+                    <h2>Reseñas de otras familias</h2>
+
+                    <div class="w25-lista">
+                        <article class="w25-item">
+                            <img src="Img/resena-elena.png" alt="Foto de Elena R." class="w25-avatar">
+                            <div class="w25-contenido">
+                                <div class="w25-cabecera">
+                                    <h3>Elena R.</h3>
+                                    <span class="w25-estrellas" aria-label="5 de 5 estrellas">★★★★★</span>
+                                </div>
+                                <p>
+                                    Lucía cuidó a Toby durante una semana y todo fue perfecto. Nos enviaba fotos cada día y se notaba que Toby estaba feliz. ¡Totalmente recomendada!
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="w25-item">
+                            <img src="Img/resena-javier.png" alt="Foto de Javier M." class="w25-avatar">
+                            <div class="w25-contenido">
+                                <div class="w25-cabecera">
+                                    <h3>Javier M.</h3>
+                                    <span class="w25-estrellas" aria-label="5 de 5 estrellas">★★★★★</span>
+                                </div>
+                                <p>
+                                    Muy puntual y cariñosa con Luna. Los paseos son largos y siempre vuelve contenta y cansada. Repetiremos seguro.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="w25-item">
+                            <img src="Img/resena-carmen.png" alt="Foto de Carmen L." class="w25-avatar">
+                            <div class="w25-contenido">
+                                <div class="w25-cabecera">
+                                    <h3>Carmen L.</h3>
+                                    <span class="w25-estrellas" aria-label="5 de 5 estrellas">★★★★★</span>
+                                </div>
+                                <p>
+                                    Confié en ella para cuidar a mis dos gatos y quedé encantada. Muy responsable y atenta a cada detalle. Da mucha tranquilidad.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- COLUMNA DERECHA (ESPACIO RESERVADO PARA SOLICITAR SERVICIO) -->
+            <aside class="perfil-columna-der">
+                <div class="perfil-espacio-reserva"></div>
+            </aside>
+
+        </div>
+    </main>
+<!-- W17-Footer: Información adicional y enlaces importantes -->
+  <footer class="woofly-footer" aria-label="Pie de página de Woofly">
+    <div class="woofly-footer__container">
+      <div>
+        <div class="woofly-footer__brand">WOOFLY</div>
+        <p class="woofly-footer__tagline">Tu mascota, en buenas manos.</p>
+        <div class="woofly-footer__socials" aria-label="Redes sociales de Woofly">
+          <a href="#" class="woofly-footer__social-link">Instagram</a>
+          <a href="#" class="woofly-footer__social-link">Facebook</a>
+          <a href="#" class="woofly-footer__social-link">Twitter</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="woofly-footer__heading">Plataforma</h3>
+        <ul class="woofly-footer__list">
+          <li><a href="encontrar.html">Encontrar cuidador</a></li>
+          <li><a href="#">Servicios</a></li>
+          <li><a href="comofunciona.html">Cómo funciona</a></li>
+          <li><a href="perfil-cuidador.html">Ser cuidador</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="woofly-footer__heading">Empresa</h3>
+        <ul class="woofly-footer__list">
+          <li><a href="#">Sobre nosotros</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Trabaja con nosotros</a></li>
+          <li><a href="#">Prensa</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="woofly-footer__heading">Soporte</h3>
+        <ul class="woofly-footer__list">
+          <li><a href="#">Ayuda</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li><a href="#">Confianza y seguridad</a></li>
+          <li><a href="#">Términos y privacidad</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="woofly-footer__bottom">
+      © 2024 WOOFLY. Todos los derechos reservados.
+    </div>
+  </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

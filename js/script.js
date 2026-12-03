@@ -461,159 +461,135 @@ if (w23Resumen && w23Info) {
    W27 - BUSCADOR DE CUIDADORES
 ================================= */
 
+/* =================================
+   W27 - BUSCADOR DE CUIDADORES
+   Conecta W27 + W28 + W29
+================================= */
+
 (() => {
-  const seccion = document.getElementById("w27");
+    const seccion = document.getElementById("w27");
 
-  if (!seccion) return;
+    if (!seccion) return;
 
-  // Datos de ejemplo de cuidadores
-  const cuidadores = [
-    {
-      id: "maria-quispe",
-      nombre: "María Quispe",
-      servicios: ["Paseo"],
-      zona: "Cochabamba",
-      precio: 60,
-      calificacion: 4.9,
-      resenas: 41,
-      dias: [1, 2, 3, 4, 5, 6]
-    },
-    {
-      id: "carlos-rojas",
-      nombre: "Carlos Rojas",
-      servicios: ["Cuidado", "Visita"],
-      zona: "Cochabamba",
-      precio: 120,
-      calificacion: 4.6,
-      resenas: 27,
-      dias: [0, 1, 2, 3, 4, 5, 6]
-    },
-    {
-      id: "lucia-fernandez",
-      nombre: "Lucía Fernández",
-      servicios: ["Paseo", "Visita"],
-      zona: "Cochabamba",
-      precio: 80,
-      calificacion: 4.8,
-      resenas: 35,
-      dias: [0, 5, 6]
-    },
-    {
-      id: "andrea-salvatierra",
-      nombre: "Andrea Salvatierra",
-      servicios: ["Cuidado"],
-      zona: "La Paz",
-      precio: 140,
-      calificacion: 4.5,
-      resenas: 18,
-      dias: [1, 2, 3, 4]
-    },
-    {
-      id: "diego-torres",
-      nombre: "Diego Torres",
-      servicios: ["Cuidado", "Visita"],
-      zona: "Santa Cruz",
-      precio: 150,
-      calificacion: 4.7,
-      resenas: 63,
-      dias: [0, 1, 2, 3, 4, 5, 6]
-    }
-  ];
+    const formulario = seccion.querySelector("#w27-form-filtros");
 
-  const formulario = seccion.querySelector("#w27-form-filtros");
-  const resultados = seccion.querySelector("#w27-resultados");
-  const contador = seccion.querySelector("#w27-contador");
+    const numero = document.getElementById("w28-numero");
+    const etiqueta = document.getElementById("w28-etiqueta");
 
-  formulario.addEventListener("submit", (evento) => {
-    evento.preventDefault();
-    buscarCuidadores();
-  });
+    const contador = document.getElementById("w27-contador");
 
-  function buscarCuidadores() {
-    const servicio = seccion.querySelector("#w27-servicio").value;
-    const fecha = seccion.querySelector("#w27-fecha").value;
-    const zona = seccion.querySelector("#w27-zona").value;
-    const precio = seccion.querySelector("#w27-precio").value;
+    const tituloW29 = document.querySelector(
+        ".w29-caregivers-list__title"
+    );
 
-    const encontrados = cuidadores.filter((cuidador) => {
+    const tarjetas = document.querySelectorAll(
+        ".w29-caregiver-card"
+    );
 
-      if (
-        servicio &&
-        !cuidador.servicios.includes(servicio)
-      ) return false;
+    if (!formulario || !tarjetas.length) return;
 
-      if (zona && cuidador.zona !== zona) return false;
-
-      if (precio) {
-        const [minimo, maximo] = precio.split("-").map(Number);
-
-        if (
-          cuidador.precio < minimo ||
-          cuidador.precio > maximo
-        ) return false;
-      }
-
-      if (fecha) {
-        const dia = new Date(fecha + "T00:00:00").getDay();
-
-        if (!cuidador.dias.includes(dia)) return false;
-      }
-
-      return true;
+    formulario.addEventListener("submit", (evento) => {
+        evento.preventDefault();
+        buscarCuidadores();
     });
 
-    mostrarResultados(encontrados);
-  }
+    function buscarCuidadores() {
 
-  function mostrarResultados(lista) {
-    if (lista.length === 0) {
-      resultados.innerHTML = "";
-      contador.textContent =
-        "No encontramos cuidadores con esos filtros. Prueba cambiando los criterios.";
-      return;
+        const servicio = document.getElementById("w27-servicio").value;
+        const fecha = document.getElementById("w27-fecha").value;
+        const zona = document.getElementById("w27-zona").value;
+        const precio = document.getElementById("w27-precio").value;
+
+        let cantidad = 0;
+
+        tarjetas.forEach((tarjeta) => {
+
+            // Leer información de cada cuidador
+            const servicios = tarjeta.dataset.servicios
+                ? tarjeta.dataset.servicios.split(",").map(s => s.trim())
+                : [];
+
+            const zonaCuidador = tarjeta.dataset.zona || "";
+
+            const precioCuidador = Number(
+                tarjeta.dataset.precio || 0
+            );
+
+            const dias = tarjeta.dataset.dias
+                ? tarjeta.dataset.dias.split(",").map(Number)
+                : [];
+
+            // Comprobar servicio
+            const coincideServicio =
+                !servicio || servicios.includes(servicio);
+
+            // Comprobar zona
+            const coincideZona =
+                !zona || zonaCuidador === zona;
+
+            // Comprobar precio
+            let coincidePrecio = true;
+
+            if (precio) {
+                const [minimo, maximo] = precio.split("-").map(Number);
+
+                coincidePrecio =
+                    precioCuidador >= minimo &&
+                    precioCuidador <= maximo;
+            }
+
+            // Comprobar fecha
+            let coincideFecha = true;
+
+            if (fecha) {
+                const dia = new Date(fecha + "T00:00:00").getDay();
+                coincideFecha = dias.includes(dia);
+            }
+
+            // Mostrar u ocultar tarjeta
+            const coincide =
+                coincideServicio &&
+                coincideZona &&
+                coincidePrecio &&
+                coincideFecha;
+
+            tarjeta.hidden = !coincide;
+
+            if (coincide) {
+                cantidad++;
+            }
+        });
+
+        // Actualizar W28
+        if (numero) {
+            numero.textContent = cantidad;
+        }
+
+        if (etiqueta) {
+            etiqueta.textContent = cantidad === 1
+                ? "cuidador encontrado"
+                : "cuidadores encontrados";
+        }
+
+        // Actualizar W29
+        if (tituloW29) {
+            tituloW29.textContent = cantidad === 1
+                ? "1 cuidador disponible"
+                : `${cantidad} cuidadores disponibles`;
+        }
+
+        // Actualizar contador
+        if (contador) {
+            contador.hidden = false;
+
+            contador.textContent = cantidad === 0
+                ? "No encontramos cuidadores con esos filtros. Prueba cambiando los criterios."
+                : `${cantidad} resultados encontrados`;
+        }
     }
 
-    contador.textContent = lista.length === 1
-      ? "1 cuidador encontrado"
-      : lista.length + " cuidadores encontrados";
-
-    resultados.innerHTML = lista.map((cuidador) => `
-      <article class="w27-tarjeta">
-
-        <div class="w27-avatar" aria-hidden="true">
-          ${cuidador.nombre.charAt(0)}
-        </div>
-
-        <h3>${cuidador.nombre}</h3>
-
-        <p class="w27-servicio">
-          ${cuidador.servicios.join(" · ")}
-        </p>
-
-        <p class="w27-zona">
-          ${cuidador.zona}, Bolivia
-        </p>
-
-        <p class="w27-calificacion">
-          <span>★</span>
-          <strong>${cuidador.calificacion}</strong>
-          <small>· ${cuidador.resenas} reseñas</small>
-        </p>
-
-        <p class="w27-precio">
-          Desde ${cuidador.precio} BS / día
-        </p>
-
-        <a class="w27-boton"
-           href="perfil.html?id=${cuidador.id}">
-          Ver perfil
-        </a>
-
-      </article>
-    `).join("");
-  }
-
 })();
+
 
 
 /* =========================================

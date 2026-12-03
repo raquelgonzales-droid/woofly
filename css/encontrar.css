@@ -257,16 +257,34 @@ body {
 
 /* Resultados */
 
+/* Resultados */
+
+#w27 .w27-resultados-contenedor {
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
 #w27 .w27-contador {
-  margin: 28px 4px 16px;
-  color: var(--w27-gris);
-  font-weight: 500;
+  margin: 20px 4px 12px;
+  padding: 0;
+  color: #1f3a6e;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
 }
 
 #w27 .w27-resultados {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+#w27 .w27-resultados:empty {
+  display: none;
 }
 
 #w27 .w27-tarjeta {
@@ -282,74 +300,11 @@ body {
   transform: translateY(-4px);
 }
 
-#w27 .w27-avatar {
-  width: 88px;
-  height: 88px;
-  border-radius: 50%;
-  margin: 0 auto 14px;
-  display: grid;
-  place-items: center;
-  background: var(--w27-turquesa);
-  color: var(--w27-blanco);
-  font-size: 2rem;
-  font-weight: 700;
-}
-
-#w27 .w27-tarjeta h3 {
-  font-size: 1.2rem;
-  margin-bottom: 6px;
-}
-
-#w27 .w27-servicio {
-  color: var(--w27-turquesa-oscuro);
-  font-weight: 500;
-  margin-bottom: 6px;
-}
-
-#w27 .w27-zona {
-  color: var(--w27-gris);
-  font-size: 0.95rem;
-  margin-bottom: 10px;
-}
-
-#w27 .w27-calificacion {
-  margin-bottom: 10px;
-}
-
-#w27 .w27-calificacion span {
-  color: var(--w27-naranja);
-}
-
-#w27 .w27-calificacion small {
-  color: var(--w27-gris);
-}
-
-#w27 .w27-precio {
-  color: var(--w27-naranja-oscuro);
-  font-weight: 700;
-  margin-bottom: 18px;
-}
-
-#w27 .w27-boton {
-  display: inline-block;
-  background: var(--w27-turquesa);
-  color: var(--w27-blanco);
-  text-decoration: none;
-  font-weight: 700;
-  padding: 11px 26px;
-  border-radius: 999px;
-  transition: background 0.2s ease;
-}
-
-#w27 .w27-boton:hover {
-  background: var(--w27-turquesa-oscuro);
-}
-
 /* Responsive */
 
 @media (max-width: 700px) {
   #w27 {
-    padding: 30px 16px 45px;
+    padding: 40px 20px 12px;
   }
 
   #w27 .w27-filtros {
@@ -714,6 +669,9 @@ body {
     display: none;
   }
 }
+.w29-caregiver-card[hidden] {
+    display: none !important;
+}
 /* =========================================
    W31-mapa de ubicacion
 ========================================= */
@@ -883,4 +841,9 @@ body {
     grid-template-columns: 1fr;
     gap: 28px;
   }
+}
+.encontrar-grid-resultados {
+  margin-top: 0;
+  padding-top: 0;
+  align-items: start;
 }
