@@ -143,7 +143,7 @@ body {
 
 #w45 {
     --w45-bg: #fbf7f0;
-    --w45-title: #22345f;
+    --w45-title: #1B3A6B;
     --w45-text: #5a6682;
     --w45-boton: #178f82;
     --w45-boton-hover: #117468;
@@ -184,7 +184,7 @@ body {
 #w45 .w45-texto h1 {
     margin: 0 0 20px;
     color: var(--w45-title);
-    font-weight: 800;
+    font-weight: 700;
     font-size: clamp(1.9rem, 4.2vw, 2.7rem);
     line-height: 1.2;
     letter-spacing: -0.01em;
