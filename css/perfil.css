@@ -1107,6 +1107,190 @@ body {
     }
 
 }
+
+/* =========================================
+   W22 + W23 - AJUSTE DE TAMAÑOS
+========================================= */
+
+/* Contenedor de ambas tarjetas */
+
+.perfil-w22-w23 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: start;
+    padding: 26px 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   W22 - MASCOTAS
+========================================= */
+
+.perfil-w22-w23 .mascotas-card {
+    padding: 28px 32px;
+    border-radius: 30px;
+    min-width: 0;
+    overflow: hidden;
+    gap: 14px;
+}
+
+.perfil-w22-w23 .mascotas-card__title {
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.perfil-w22-w23 .mascotas-card__list {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.perfil-w22-w23 .mascotas-card__tag {
+    flex: 0 0 auto;
+    padding: 8px 16px;
+    font-size: 16px;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+/* =========================================
+   W23 - DISPONIBILIDAD
+========================================= */
+
+.perfil-w22-w23 #w23 {
+    min-width: 0;
+}
+
+.perfil-w22-w23 #w23 .w23-disponibilidad {
+    padding: 28px 32px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.perfil-w22-w23 #w23 .w23-disponibilidad__titulo {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+/* Los siete días en una sola fila */
+
+.perfil-w22-w23 #w23 .w23-dias {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.perfil-w22-w23 #w23 .w23-dia {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 15px;
+    font-size: 17px;
+}
+
+/* Ocultar elementos que no aparecen en la referencia */
+
+.perfil-w22-w23 #w23 .w23-leyenda,
+.perfil-w22-w23 #w23 .w23-resumen {
+    display: none;
+}
+
+/* Texto de horario */
+
+.perfil-w22-w23 #w23 .w23-disponibilidad__info {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+    .perfil-w22-w23 {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+/* W22 - Carrusel horizontal de mascotas */
+
+.perfil-w22-w23 .mascotas-card__list {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 16px;
+
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 4px 0 10px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x proximity;
+
+    scrollbar-width: none;
+}
+
+.perfil-w22-w23 .mascotas-card__list::-webkit-scrollbar {
+    display: none;
+}
+
+.perfil-w22-w23 .mascotas-card__tag {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    scroll-snap-align: start;
+}
+
+/* =========================================
+   W23 - DÍAS CENTRADOS SIN DESBORDAMIENTO
+========================================= */
+
+/* W23 - Días compactos y centrados */
+
+.perfil-w22-w23 #w23 .w23-dias {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    gap: 8px;
+    margin: 0 auto 20px;
+    padding: 0 20px;
+}
+
+.perfil-w22-w23 #w23 .w23-dia {
+    flex: 0 0 38px;
+    width: 38px;
+    min-width: 38px;
+    height: 38px;
+
+    padding: 0;
+    border-radius: 13px;
+    font-size: 16px;
+}
+
+/* Evitar que la tarjeta tenga desbordamiento horizontal */
+
+.perfil-w22-w23 #w23 .w23-disponibilidad {
+    min-width: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 28px 32px;
+}
+
 /* =========================================
    W24 - SOLICITAR SERVICIO
 ========================================= */
@@ -1408,6 +1592,76 @@ body {
     padding: 24px 20px;
   }
 }
+/* =================================
+   W25 - RESEÑAS DE OTRAS FAMILIAS
+================================= */
+#w25.w25-tarjeta {
+    width: 100%;
+    margin: 0;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 28px 32px;
+    box-shadow: 0 8px 24px rgba(23, 45, 80, 0.06);
+}
+
+#w25.w25-tarjeta h2 {
+    color: #172d50;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 24px 0;
+}
+
+.w25-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.w25-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.w25-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.w25-contenido {
+    flex: 1;
+}
+
+.w25-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+.w25-cabecera h3 {
+    color: #172d50;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.w25-estrellas {
+    color: #f5a623;
+    font-size: 13px;
+    letter-spacing: 2px;
+    line-height: 1;
+}
+
+.w25-contenido p {
+    color: #68768c;
+    font-size: 13.5px;
+    line-height: 1.55;
+    margin: 0;
+}
 
 /* W17-Footer: Estilos del pie de página de Woofly */
 .woofly-footer {
@@ -1499,3 +1753,63 @@ body {
   }
 }
 
+/* =========================================
+   LAYOUT DEL PERFIL EN 2 COLUMNAS
+   Izquierda: W19 a W25  |  Derecha: W24
+========================================= */
+
+.perfil-layout {
+    max-width: 1168px;            /* 1120px de contenido + 24px de margen a cada lado */
+    margin: 0 auto;
+    padding: 0 24px 60px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 400px;
+    gap: 28px;
+    align-items: start;
+}
+
+/* Columna izquierda: tarjetas una debajo de otra */
+.perfil-contenido {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Columna derecha: el formulario acompaña al hacer scroll */
+.perfil-solicitud {
+    position: sticky;
+    top: 24px;
+}
+
+/* Ajustes para que W21, W22 y W23 encajen dentro de la columna */
+.perfil-contenido #w21 {
+    padding: 0;
+}
+
+.perfil-contenido #w21 .w21-card {
+    max-width: none;
+}
+
+.perfil-contenido .perfil-w22-w23 {
+    max-width: none;
+    padding: 0;
+    gap: 20px;
+}
+
+/* ---------- Tablet y móvil: una sola columna ---------- */
+@media (max-width: 960px) {
+    .perfil-layout {
+        grid-template-columns: 1fr;
+        padding: 0 16px 40px;
+    }
+
+    .perfil-solicitud {
+        position: static;
+    }
+
+    .perfil-solicitud #w24 {
+        max-width: none;
+    }
+}
