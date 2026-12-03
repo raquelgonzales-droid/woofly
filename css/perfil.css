@@ -333,6 +333,48 @@ body {
     font-size: 15px;
   }
 }
+/* =========================================
+   W19 - Presentación del cuidador
+========================================= */
+
+#w19 {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 38px 40px 46px;
+    background: #FFFFFF;
+    border-radius: 28px;
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Título */
+
+/* W19 - Presentación */
+
+#w19 .w19-presentacion__titulo {
+    margin: 0 0 18px;
+    color: #1B3A6B;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+#w19 .w19-presentacion__texto {
+    margin: 0;
+    color: #5A6B82;
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    #w19 .w19-presentacion__titulo {
+        font-size: 1.3rem;
+    }
+
+    #w19 .w19-presentacion__texto {
+        font-size: 1rem;
+    }
+}
 /* =================================
    TARJETA W20 - EXPERIENCIA
 ================================= */
@@ -346,10 +388,11 @@ body {
 }
 
 #w20.w20-tarjeta h2 {
-    color: #172d50;
-    font-size: 18px;
-    font-weight: 700;
-    margin: 0 0 18px 0;
+    color: #1B3A6B;
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 18px;
 }
 
 .w20-grid {
@@ -448,7 +491,7 @@ body {
 
 #w21 .w21-cabecera h1 {
     margin: 0;
-    font-size: clamp(1.4rem, 4vw, 2rem);
+    font-size: 1.5rem;
     color: var(--w21-title);
     font-weight: 800;
 }
