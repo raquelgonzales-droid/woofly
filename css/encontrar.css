@@ -141,6 +141,95 @@ body {
 }
 
 /* =========================================
+   W26 - Encabezado de búsqueda
+========================================= */
+
+.w26-encabezado {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 28px 4% 32px;
+    background: #FBF7F0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    text-align: left;
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+.w26-encabezado .w26-contenedor {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.w26-encabezado h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4.5vw, 2.75rem) !important;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #1B3A6B;
+}
+
+.w26-encabezado p {
+    margin: 0;
+    max-width: 1240px;
+    font-size: clamp(1rem, 1.6vw, 1.3rem) !important;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #5A6B82;
+}
+
+@media (max-width: 600px) {
+    .w26-encabezado {
+        padding: 40px 20px;
+    }
+}
+/* W26 - Encabezado alineado con W27 */
+
+.w26-encabezado {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 55px 20px 38px; /* arriba | lados | abajo */
+    background: #FBF7F0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+.w26-encabezado .w26-contenedor {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.w26-encabezado h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2rem, 4.5vw, 2.75rem) !important;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #1B3A6B;
+}
+
+.w26-encabezado p {
+    margin: 0;
+    max-width: 100%;
+    font-size: clamp(1rem, 1.6vw, 1.3rem) !important;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #5A6B82;
+}
+
+@media (max-width: 600px) {
+    .w26-encabezado {
+        padding: 28px 20px;
+    }
+}
+
+
+/* =========================================
    W27- filtros de busqueda
 ========================================= */
 
