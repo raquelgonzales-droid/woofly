@@ -160,9 +160,9 @@ body {
 
 #w40 .w40-encabezado__titulo {
   margin: 0 0 16px;
-  color: #172d50;
+  color: #1B3A6B;
   font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.18;
   letter-spacing: -0.02em;
   text-align: center;
