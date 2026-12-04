@@ -96,8 +96,34 @@
         </article>
 
 
-        <!-- FLECHA ENTRE W35 Y W36 -->
-        <div class="step-arrow" aria-hidden="true">
+       <!-- W35: Paso 01 (BUSCA) -->
+        <article class="step-card step-card--busca" id="w35" aria-labelledby="w35-titulo">
+            <div class="step-card__icon-box" aria-hidden="true">
+                <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#FFFFFF"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                </svg>
+            </div>
+
+            <span class="step-card__number">01</span>
+
+            <h3 id="w35-titulo" class="step-card__title">BUSCA</h3>
+
+            <p class="step-card__description">
+                Encuentra cuidadores y paseadores según tus necesidades.
+            </p>
+        </article>
+
+        <!-- Conector visual hacia el siguiente paso (W35 -> W36) -->
+        <div class="step-arrow step-arrow--w35" aria-hidden="true">
             <svg
                 width="28"
                 height="28"
@@ -107,10 +133,8 @@
                 stroke-width="2.5"
                 stroke-linecap="round"
                 stroke-linejoin="round">
-
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="13 6 19 12 13 18"></polyline>
-
             </svg>
         </div>
 
