@@ -936,3 +936,141 @@ body {
   padding-top: 0;
   align-items: start;
 }
+
+/* =========================================
+   W30 - TARJETA INDIVIDUAL DEL CUIDADOR
+   Refuerzo de jerarquía y legibilidad
+========================================= */
+
+.w30-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px 24px;
+  box-shadow: 0 10px 28px rgba(23, 45, 80, 0.08);
+  border: 1px solid rgba(23, 45, 80, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.w30-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(23, 45, 80, 0.12);
+}
+
+.w30-card .w29-caregiver-card__left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.w30-card .w29-caregiver-card__avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 16px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.w30-card .w29-caregiver-card__name {
+  margin: 0 0 4px;
+  color: #172d50;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.w30-card .w29-caregiver-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.w30-card .w29-caregiver-card__stars {
+  color: #f5a623;
+  font-weight: 700;
+}
+
+.w30-card__reviews {
+  color: #8c98a9;
+}
+
+.w30-card .w29-caregiver-card__services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.w30-card .w29-caregiver-card__badge {
+  background-color: #e6f7f5;
+  color: #2ec4b6;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.w30-card .w29-caregiver-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.82rem;
+}
+
+.w30-card .w29-caregiver-card__availability {
+  color: #2ec4b6;
+  font-weight: 600;
+}
+
+.w30-card__distance {
+  color: #8c98a9;
+}
+
+.w30-card .w29-caregiver-card__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.w30-card__price-box {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.w30-card .w29-caregiver-card__price-label {
+  color: #8c98a9;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.w30-card .w29-caregiver-card__price-amount {
+  color: #f5a623;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.w30-card .w29-caregiver-card__btn {
+  background-color: #2ec4b6;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  padding: 10px 26px;
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(46, 196, 182, 0.3);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.w30-card .w29-caregiver-card__btn:hover {
+  background-color: #25aba0;
+  transform: translateY(-1px);
+}
