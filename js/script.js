@@ -1,4 +1,41 @@
+/* =========================================
+   W16 - CTA: ELLOS LO NECESITAN
+   ========================================= */
+(function () {
+    "use strict";
 
+    const seccion = document.getElementById("w16");
+    if (!seccion) return;
+
+    // 1) Guarda desde dónde llegó el usuario a la búsqueda
+    const boton = seccion.querySelector(".w16-boton");
+    if (boton) {
+        boton.addEventListener("click", () => {
+            try {
+                sessionStorage.setItem("woofly-origen-cta", seccion.id);
+            } catch (error) {
+                /* El almacenamiento no está disponible: no pasa nada, el enlace igual funciona */
+            }
+        });
+    }
+
+    // 2) Animación de entrada al llegar a la sección
+    const reducirMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reducirMovimiento || !("IntersectionObserver" in window)) return;
+
+    seccion.classList.add("w16-cta--animar");
+
+    const observador = new IntersectionObserver((entradas, obs) => {
+        entradas.forEach((entrada) => {
+            if (entrada.isIntersecting) {
+                seccion.classList.add("w16-cta--visible");
+                obs.unobserve(seccion);
+            }
+        });
+    }, { threshold: 0.25 });
+
+    observador.observe(seccion);
+})();
 /* =========================================
    W21 - SERVICIOS OFRECIDOS
    Funcionalidades exclusivas de la sección 21

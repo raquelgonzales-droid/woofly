@@ -465,52 +465,159 @@ body {
     border-radius: 7px;
 }
 
-/* W16: BANNER AZUL */
-.w16-cta-banner {
-    background-color: #152b4d;
-    padding: 40px 24px;
-    color: #ffffff;
-}
+/* =========================================
+   W16 - CTA: ELLOS LO NECESITAN
+   ========================================= */
 
-.w16-cta-banner__container {
-    max-width: 1040px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 32px;
-    align-items: center;
-}
+.w16-cta {
+    --w16-fondo: #172d50;
+    --w16-titulo: #ffffff;
+    --w16-texto: #d6dfee;
+    --w16-acento: #f5a623;
+    --w16-acento-hover: #e09316;
+    --w16-boton-texto: #172d50;   /* oscuro = mejor contraste; usa #ffffff para el diseño original */
+    --w16-radio: 24px;
 
-.w16-cta-banner__title {
-    font-size: 26px;
-    font-weight: 800;
-    line-height: 1.2;
-    margin-bottom: 10px;
-}
-
-.w16-cta-banner__description {
-    font-size: 13px;
-    color: #c9d5e6;
-    margin-bottom: 16px;
-}
-
-.w16-cta-banner__btn {
-    display: inline-block;
-    text-decoration: none;
-    background-color: #f39c12;
-    color: #ffffff;
-    font-size: 12px;
-    font-weight: 700;
-    padding: 9px 18px;
-    border-radius: 7px;
-}
-
-.w16-cta-banner__img {
+    box-sizing: border-box;
     width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 14px;
+    padding: clamp(44px, 6vw, 56px) clamp(20px, 3vw, 24px);
+    background-color: var(--w16-fondo);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.w16-cta *,
+.w16-cta *::before,
+.w16-cta *::after {
+    box-sizing: border-box;
+}
+
+.w16-contenedor {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: clamp(32px, 5vw, 48px);
+    max-width: 1120px;
+    margin-inline: auto;
+}
+
+/* ---------- Texto ---------- */
+
+.w16-titulo {
+    margin: 0 0 14px;
+    color: var(--w16-titulo);
+    font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+    font-weight: 800;
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+.w16-descripcion {
+    max-width: 60ch;
+    margin: 0 0 28px;
+    color: var(--w16-texto);
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+/* ---------- Botón ---------- */
+
+.w16-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 32px;
+    border-radius: 999px;
+    background-color: var(--w16-acento);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    color: var(--w16-boton-texto);
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.w16-boton:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* ---------- Imagen ---------- */
+
+.w16-imagen {
+    display: flex;
+    justify-content: center;
+}
+
+.w16-imagen img {
     display: block;
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 42 / 25;
+    object-fit: cover;
+    border-radius: var(--w16-radio);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+    transition: transform 0.25s ease;
+}
+
+/* Efectos solo en dispositivos con mouse */
+@media (hover: hover) {
+    .w16-boton:hover {
+        background-color: var(--w16-acento-hover);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 26px rgba(0, 0, 0, 0.3);
+    }
+
+    .w16-imagen img:hover {
+        transform: translateY(-4px);
+    }
+}
+
+/* ---------- Animación de entrada (la activa el JavaScript) ---------- */
+
+.w16-cta--animar .w16-texto,
+.w16-cta--animar .w16-imagen {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.w16-cta--animar .w16-imagen {
+    transition-delay: 0.15s;
+}
+
+.w16-cta--visible .w16-texto,
+.w16-cta--visible .w16-imagen {
+    opacity: 1;
+    transform: none;
+}
+
+/* ---------- Tablet y celular ---------- */
+
+@media (max-width: 820px) {
+    .w16-contenedor {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .w16-descripcion {
+        margin-inline: auto;
+    }
+
+    .w16-imagen img {
+        max-width: 100%;
+        aspect-ratio: 16 / 10;
+    }
+}
+
+/* ---------- Accesibilidad: reducir movimiento ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .w16-cta *,
+    .w16-cta *::before,
+    .w16-cta *::after {
+        transition: none !important;
+    }
 }
 
 /* W17: FOOTER */
