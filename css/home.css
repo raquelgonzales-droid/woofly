@@ -801,3 +801,74 @@ body {
         grid-template-columns: 1fr;
     }
 }
+/* W56: BANNER DE SOPORTE "¿NECESITAS MÁS AYUDA?" */
+.w56-soporte {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 32px 76px;
+}
+
+.w56-soporte__card {
+    background-color: #152b4d;
+    border-radius: 20px;
+    padding: 40px 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    box-shadow: 0 12px 28px rgba(21, 43, 77, 0.14);
+}
+
+.w56-soporte__contenido {
+    max-width: 520px;
+}
+
+.w56-soporte__titulo {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.w56-soporte__descripcion {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #d5dfed;
+    margin-bottom: 22px;
+}
+
+.w56-soporte__btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #152b4d;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.w56-soporte__btn:hover {
+    background-color: #f4f6f9;
+    transform: translateY(-1px);
+}
+
+.w56-soporte__ilustracion svg {
+    width: 112px;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 720px) {
+    .w56-soporte__card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 24px;
+    }
+
+    .w56-soporte__ilustracion {
+        align-self: flex-end;
+    }
+}
