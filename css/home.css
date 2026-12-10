@@ -520,7 +520,7 @@ body {
     border-radius: 8px;
 }
 
-/* W16: BANNER AZUL */
+/* W16: BANNER AZUL (versión anterior) */
 .w16-cta-banner {
     background-color: #152b4d;
     padding: 58px 32px;
@@ -533,39 +533,6 @@ body {
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
     gap: 36px;
-/* =========================================
-   W16 - CTA: ELLOS LO NECESITAN
-   ========================================= */
-
-.w16-cta {
-    --w16-fondo: #172d50;
-    --w16-titulo: #ffffff;
-    --w16-texto: #d6dfee;
-    --w16-acento: #f5a623;
-    --w16-acento-hover: #e09316;
-    --w16-boton-texto: #172d50;   /* oscuro = mejor contraste; usa #ffffff para el diseño original */
-    --w16-radio: 24px;
-
-    box-sizing: border-box;
-    width: 100%;
-    padding: clamp(44px, 6vw, 56px) clamp(20px, 3vw, 24px);
-    background-color: var(--w16-fondo);
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-}
-
-.w16-cta *,
-.w16-cta *::before,
-.w16-cta *::after {
-    box-sizing: border-box;
-}
-
-.w16-contenedor {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-    align-items: center;
-    gap: clamp(32px, 5vw, 48px);
-    max-width: 1120px;
-    margin-inline: auto;
 }
 
 .w16-cta-banner__title {
@@ -590,6 +557,43 @@ body {
     font-weight: 700;
     padding: 10px 20px;
     border-radius: 8px;
+}
+
+/* =========================================
+   W16 - CTA: ELLOS LO NECESITAN
+   ========================================= */
+
+.w16-cta {
+    --w16-fondo: #172d50;
+    --w16-titulo: #ffffff;
+    --w16-texto: #d6dfee;
+    --w16-acento: #f5a623;
+    --w16-acento-hover: #e09316;
+    --w16-boton-texto: #172d50;
+    --w16-radio: 24px;
+
+    box-sizing: border-box;
+    width: 100%;
+    padding: clamp(44px, 6vw, 56px) clamp(20px, 3vw, 24px);
+    background-color: var(--w16-fondo);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.w16-cta *,
+.w16-cta *::before,
+.w16-cta *::after {
+    box-sizing: border-box;
+}
+
+.w16-contenedor {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: clamp(32px, 5vw, 48px);
+    max-width: 1120px;
+    margin-inline: auto;
+}
+
 /* ---------- Texto ---------- */
 
 .w16-titulo {
@@ -642,10 +646,6 @@ body {
 .w16-imagen img {
     display: block;
     width: 100%;
-    height: 225px;
-    object-fit: cover;
-    border-radius: 16px;
-    display: block;
     max-width: 420px;
     aspect-ratio: 42 / 25;
     object-fit: cover;
@@ -782,25 +782,204 @@ body {
     color: #9fb0c7;
 }
 
+/* =========================================
+   W53: TARJETA DE CATEGORÍA "MI CUENTA"
+   Colores tomados del diseño de Figma
+   ========================================= */
+
+.w53 {
+    --w53-card: #ffffff;
+    --w53-aqua: #39bdb3;
+    --w53-aqua-soft: #e5f6f4;
+    --w53-navy: #1b3a6b;
+    --w53-text: #6b7c96;
+    --w53-arrow-bg: #eaf0f7;
+
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 48px 32px 0;
+}
+
+/* Cuadrícula de 3 columnas: la tarjeta queda al costado (columna 1) */
+.w53__wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* ---------- Tarjeta ---------- */
+.w53-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    background: var(--w53-card);
+    border-radius: 24px;
+    padding: 36px 28px 32px;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+    border: 2px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.w53-card:hover,
+.w53-card:focus-visible {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16);
+    border-color: var(--w53-aqua);
+    outline: none;
+}
+
+.w53-card:active {
+    transform: translateY(-2px);
+}
+
+.w53-icon {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: var(--w53-aqua-soft);
+    display: grid;
+    place-items: center;
+}
+
+.w53-icon svg {
+    width: 40px;
+    height: 40px;
+    fill: var(--w53-aqua);
+}
+
+.w53-card h2 {
+    margin: 8px 0 0;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--w53-navy);
+}
+
+.w53-card p {
+    margin: 0;
+    max-width: 230px;
+    font-size: 1.05rem;
+    line-height: 1.45;
+    color: var(--w53-text);
+}
+
+.w53-arrow {
+    margin-top: 10px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--w53-arrow-bg);
+    color: var(--w53-navy);
+    display: grid;
+    place-items: center;
+    font-size: 1.4rem;
+    font-weight: 800;
+    transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+
+.w53-card:hover .w53-arrow,
+.w53-card:focus-visible .w53-arrow {
+    transform: translateX(5px);
+    background: var(--w53-navy);
+    color: #ffffff;
+}
+
+/* ---------- Información de cuenta ---------- */
+.w53-account {
+    display: none;
+    background: var(--w53-card);
+    border-radius: 24px;
+    padding: 32px 28px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+}
+
+.w53-account h2 {
+    margin: 0 0 6px;
+    color: var(--w53-navy);
+    font-size: 1.5rem;
+}
+
+.w53-account p {
+    margin: 0 0 20px;
+    color: var(--w53-text);
+}
+
+.w53-btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 13px 20px;
+    border: 0;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    background: var(--w53-navy);
+    color: #ffffff;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.w53-btn:hover {
+    background: var(--w53-aqua);
+}
+
+.w53-btn:active {
+    transform: scale(0.98);
+}
+
+.w53-btn:focus-visible {
+    outline: 3px solid var(--w53-aqua);
+    outline-offset: 2px;
+}
+
+.w53-btn--ghost {
+    background: var(--w53-arrow-bg);
+    color: var(--w53-navy);
+}
+
+.w53-btn--ghost:hover {
+    background: var(--w53-aqua-soft);
+}
+
+.w53-msg {
+    min-height: 1.4em;
+    margin: 12px 0 0 !important;
+    color: var(--w53-aqua) !important;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Cambio de vista (tarjeta ⇄ información de cuenta) */
+.w53.is-account .w53-card {
+    display: none;
+}
+
+.w53.is-account .w53-account {
+    display: block;
+}
+
+/* ---------- Responsive: en pantallas chicas va una debajo de otra ---------- */
 @media (max-width: 900px) {
-    .w2-hero-banner__container,
-    .beneficios-grid,
-    .servicios-fila-grid,
-    .w16-cta-banner__container,
-    .woofly-footer__container {
-        grid-template-columns: 1fr;
-    }
-
-    .cuidadores-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 560px) {
-    .cuidadores-grid {
+    .w53__wrap {
         grid-template-columns: 1fr;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .w53-card,
+    .w53-arrow,
+    .w53-btn {
+        transition: none !important;
+    }
+}
+
 /* W56: BANNER DE SOPORTE "¿NECESITAS MÁS AYUDA?" */
 .w56-soporte {
     max-width: 1140px;
@@ -861,6 +1040,21 @@ body {
     display: block;
 }
 
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .w2-hero-banner__container,
+    .beneficios-grid,
+    .servicios-fila-grid,
+    .w16-cta-banner__container,
+    .woofly-footer__container {
+        grid-template-columns: 1fr;
+    }
+
+    .cuidadores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 720px) {
     .w56-soporte__card {
         flex-direction: column;
@@ -870,5 +1064,19 @@ body {
 
     .w56-soporte__ilustracion {
         align-self: flex-end;
+    }
+}
+
+@media (max-width: 560px) {
+    .cuidadores-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .w53-card,
+    .w53-arrow,
+    .w53-btn {
+        transition: none ;
     }
 }
