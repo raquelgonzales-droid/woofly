@@ -1014,3 +1014,46 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+
+// Muestra la información de cuenta cuando la URL termina en #cuenta
+function route() {
+  document.body.classList.toggle("is-account", location.hash === "#cuenta");
+}
+window.addEventListener("hashchange", route);
+route();
+
+// Botones de la vista de cuenta (reemplaza el mensaje por tu navegación real)
+document.querySelectorAll("[data-msg]").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    document.getElementById("msg").textContent = btn.dataset.msg;
+  });
+});
+
+
+// W53: Tarjeta "Mi cuenta"
+(function () {
+    const seccion = document.getElementById("w53");
+    if (!seccion) return;
+
+    const tarjeta = seccion.querySelector(".w53-card");
+    const volver = document.getElementById("w53-volver");
+    const mensaje = document.getElementById("w53-msg");
+
+    tarjeta.addEventListener("click", function (e) {
+        e.preventDefault();
+        seccion.classList.add("is-account");
+    });
+
+    volver.addEventListener("click", function (e) {
+        e.preventDefault();
+        seccion.classList.remove("is-account");
+        mensaje.textContent = "";
+    });
+
+    seccion.querySelectorAll("[data-msg]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            mensaje.textContent = btn.dataset.msg;
+        });
+    });
+})();
