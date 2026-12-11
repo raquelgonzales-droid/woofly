@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -9,16 +8,12 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet"
     >
 
-    <!-- Estilos generales y estilos de los pasos -->
-
     <link rel="stylesheet" href="css/comofunciona.css">
-
 </head>
 
 <body>
@@ -28,16 +23,16 @@
         <nav class="navbar">
 
             <!-- LOGO -->
-            <div class="logo">
+            <a href="index.html" class="logo">
                 <img src="Img/logo-woofly.png" alt="Logo Woofly">
-            </div>
+            </a>
 
             <!-- MENÚ -->
-          <ul class="nav-links">
+            <ul class="nav-links">
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="encontrar.html">Encontrar cuidador</a></li>
                 <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="comofunciona.html">Cómo funciona</a></li>
+                <li><a href="comofunciona.html" class="active">Cómo funciona</a></li>
                 <li><a href="sercuidador.html">Ser cuidador</a></li>
                 <li><a href="#">Ayuda</a></li>
             </ul>
@@ -51,196 +46,179 @@
         </nav>
     </header>
 
-
     <main>
-  <!-- W34 -->      
-<section class="como-hero">
-  <h1 class="como-hero__title">¿Cómo funciona Woofly?</h1>
-  <p class="como-hero__text">Encontrar el cuidador perfecto para tu mascota es más fácil de lo que imaginas. En solo tres pasos tu mejor amigo estará en las mejores manos.</p>
-</section>
+        <!-- W34: ENCABEZADO -->
+        <section id="w34" class="como-hero">
+            <h1 class="como-hero__title">¿Cómo funciona Woofly?</h1>
+            <p class="como-hero__text">
+                Encontrar el cuidador perfecto para tu mascota es más fácil de lo que imaginas.
+                En solo tres pasos tu mejor amigo estará en las mejores manos.
+            </p>
+        </section>
 
-<!-- W35, W36 Y W37: PASOS DE FUNCIONAMIENTO -->
-<section class="steps-section" aria-label="Pasos de funcionamiento">
+        <!-- W35, W36 Y W37: PASOS DE FUNCIONAMIENTO -->
+        <section class="steps-section" aria-label="Pasos de funcionamiento">
+            <div class="steps-flow">
 
-    <div class="steps-flow">
+                <!-- W35: Paso 01 (BUSCA) -->
+                <article class="step-card step-card--busca" id="w35" aria-labelledby="w35-titulo">
+                    <div class="step-card__icon-box" aria-hidden="true">
+                        <svg
+                            width="32"
+                            height="32"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="#FFFFFF"
+                            stroke-width="2.2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                        </svg>
+                    </div>
 
-        
+                    <span class="step-card__number">01</span>
 
-       <!-- W35: Paso 01 (BUSCA) -->
-        <article class="step-card step-card--busca" id="w35" aria-labelledby="w35-titulo">
-            <div class="step-card__icon-box" aria-hidden="true">
-                <svg
-                    width="32"
-                    height="32"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="#FFFFFF"
-                    stroke-width="2.2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="7"></circle>
-                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
-                </svg>
+                    <h3 id="w35-titulo" class="step-card__title">BUSCA</h3>
+
+                    <p class="step-card__description">
+                        Encuentra cuidadores y paseadores según tus necesidades.
+                    </p>
+                </article>
+
+                <!-- FLECHA ENTRE W35 Y W36 -->
+                <div class="step-arrow" aria-hidden="true">
+                    <svg
+                        width="26"
+                        height="26"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="13 6 19 12 13 18"></polyline>
+                    </svg>
+                </div>
+
+                <!-- W36: Paso 02 (ELIGE) -->
+                <article class="step-card step-card--elige" id="w36" aria-labelledby="w36-titulo">
+                    <div class="step-card__icon-box" aria-hidden="true">
+                        <svg
+                            width="32"
+                            height="32"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="#FFFFFF"
+                            stroke-width="2.4"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <polyline points="3.5 6.5 5.5 8.5 9 4.5"></polyline>
+                            <line x1="12" y1="6.5" x2="20.5" y2="6.5"></line>
+
+                            <polyline points="3.5 12 5.5 14 9 10"></polyline>
+                            <line x1="12" y1="12" x2="20.5" y2="12"></line>
+
+                            <polyline points="3.5 17.5 5.5 19.5 9 15.5"></polyline>
+                            <line x1="12" y1="17.5" x2="20.5" y2="17.5"></line>
+                        </svg>
+                    </div>
+
+                    <span class="step-card__number">02</span>
+
+                    <h3 id="w36-titulo" class="step-card__title">ELIGE</h3>
+
+                    <p class="step-card__description">
+                        Revisa perfiles, servicios, disponibilidad y reseñas.
+                    </p>
+                </article>
+
+                <!-- FLECHA ENTRE W36 Y W37 -->
+                <div class="step-arrow" aria-hidden="true">
+                    <svg
+                        width="26"
+                        height="26"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="13 6 19 12 13 18"></polyline>
+                    </svg>
+                </div>
+
+                <!-- W37: Paso 03 (RESERVA) -->
+                <article class="step-card step-card--reserva" id="w37" aria-labelledby="w37-titulo">
+                    <div class="step-card__icon-box" aria-hidden="true">
+                        <svg
+                            width="32"
+                            height="32"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="#FFFFFF"
+                            stroke-width="2.3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="17" rx="3" ry="3"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="9.5" x2="21" y2="9.5"></line>
+                            <polyline points="9 14.5 11.2 16.7 15.5 12.5"></polyline>
+                        </svg>
+                    </div>
+
+                    <span class="step-card__number">03</span>
+
+                    <h3 id="w37-titulo" class="step-card__title">RESERVA</h3>
+
+                    <p class="step-card__description">
+                        Solicita el servicio y disfruta de la tranquilidad
+                        de saber que tu mascota está bien cuidada.
+                    </p>
+                </article>
+
             </div>
+        </section>
 
-            <span class="step-card__number">01</span>
+        <!-- W38: Seguridad: Tu mascota siempre en buenas manos -->
+        <section class="seguridad" id="seguridad" aria-labelledby="seguridad-titulo">
+            <div class="seguridad__contenedor">
 
-            <h3 id="w35-titulo" class="step-card__title">BUSCA</h3>
+                <img
+                    class="seguridad__imagen"
+                    src="Img/seguridad_comofunciona.jpg"
+                    alt="Mujer abrazando con cariño a su perro"
+                    loading="lazy"
+                >
 
-            <p class="step-card__description">
-                Encuentra cuidadores y paseadores según tus necesidades.
-            </p>
-        </article>
+                <div class="seguridad__contenido">
+                    <span class="seguridad__etiqueta">Tranquilidad total</span>
 
-        <!-- Conector visual hacia el siguiente paso (W35 -> W36) -->
-        <div class="step-arrow step-arrow--w35" aria-hidden="true">
-            <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-                stroke-linecap="round"
-                stroke-linejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="13 6 19 12 13 18"></polyline>
-            </svg>
-        </div>
+                    <h2 class="seguridad__titulo" id="seguridad-titulo">
+                        Tu mascota siempre en buenas manos
+                    </h2>
 
+                    <p class="seguridad__texto">
+                        Todos nuestros cuidadores pasan por un proceso de verificación.
+                        Recibe actualizaciones y fotos durante cada servicio, para que
+                        sepas que tu compañero está feliz y seguro en todo momento.
+                    </p>
 
-        <!-- W36: ELIGE -->
-        <article class="step-card step-card--elige" id="w36">
+                    <ul class="seguridad__lista">
+                        <li>Cuidadores verificados y con reseñas reales</li>
+                        <li>Reportes con fotos durante el servicio</li>
+                        <li>Soporte disponible cuando lo necesites</li>
+                    </ul>
+                </div>
 
-            <!-- Icono de lista -->
-            <div class="step-card__icon-box" aria-hidden="true">
-                <svg
-                    width="32"
-                    height="32"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="#FFFFFF"
-                    stroke-width="2.4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round">
-
-                    <polyline points="3.5 6.5 5.5 8.5 9 4.5"></polyline>
-                    <line x1="12" y1="6.5" x2="20.5" y2="6.5"></line>
-
-                    <polyline points="3.5 12 5.5 14 9 10"></polyline>
-                    <line x1="12" y1="12" x2="20.5" y2="12"></line>
-
-                    <polyline points="3.5 17.5 5.5 19.5 9 15.5"></polyline>
-                    <line x1="12" y1="17.5" x2="20.5" y2="17.5"></line>
-
-                </svg>
             </div>
-
-            <span class="step-card__number">02</span>
-
-            <h3 class="step-card__title">ELIGE</h3>
-
-            <p class="step-card__description">
-                Revisa perfiles, servicios, disponibilidad y reseñas.
-            </p>
-
-        </article>
-
-
-        <!-- FLECHA ENTRE W36 Y W37 -->
-        <div class="step-arrow" aria-hidden="true">
-            <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-                stroke-linecap="round"
-                stroke-linejoin="round">
-
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="13 6 19 12 13 18"></polyline>
-
-            </svg>
-        </div>
-
-
-        <!-- W37: RESERVA -->
-        <article class="step-card step-card--reserva" id="w37">
-
-            <!-- Icono de calendario -->
-            <div class="step-card__icon-box" aria-hidden="true">
-                <svg
-                    width="32"
-                    height="32"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="#FFFFFF"
-                    stroke-width="2.3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round">
-
-                    <rect x="3" y="4" width="18" height="17" rx="3" ry="3"></rect>
-                    <line x1="16" y1="2" x2="16" y2="6"></line>
-                    <line x1="8" y1="2" x2="8" y2="6"></line>
-                    <line x1="3" y1="9.5" x2="21" y2="9.5"></line>
-                    <polyline points="9 14.5 11.2 16.7 15.5 12.5"></polyline>
-
-                </svg>
-            </div>
-
-            <span class="step-card__number">03</span>
-
-            <h3 class="step-card__title">RESERVA</h3>
-
-            <p class="step-card__description">
-                Solicita el servicio y disfruta de la tranquilidad
-                de saber que tu mascota está bien cuidada.
-            </p>
-
-        </article>
-
-    </div>
-</section>
-
-
-<!-- W38 · Seguridad: Tu mascota siempre en buenas manos -->
-<section class="seguridad" id="seguridad" aria-labelledby="seguridad-titulo">
-    <div class="seguridad__contenedor">
-
-        <img class="seguridad__imagen"
-             src="Img/seguridad_comofunciona.jpg"
-             alt="Mujer abrazando con cariño a su perro"
-             loading="lazy">
-
-        <div class="seguridad__contenido">
-            <span class="seguridad__etiqueta">Tranquilidad total</span>
-
-            <h2 class="seguridad__titulo" id="seguridad-titulo">
-                Tu mascota siempre en buenas manos
-            </h2>
-
-            <p class="seguridad__texto">
-                Todos nuestros cuidadores pasan por un proceso de verificación.
-                Recibe actualizaciones y fotos durante cada servicio, para que
-                sepas que tu compañero está feliz y seguro en todo momento.
-            </p>
-
-            <ul class="seguridad__lista">
-                <li>Cuidadores verificados y con reseñas reales</li>
-                <li>Reportes con fotos durante el servicio</li>
-                <li>Soporte disponible cuando lo necesites</li>
-            </ul>
-        </div>
-
-    </div>
-</section>
-
+        </section>
 
         <!-- W39: LLAMADO A LA ACCIÓN -->
         <section id="w39" class="w39" aria-labelledby="w39-titulo">
-
             <div class="w39__contenedor">
 
                 <h2 class="w39__titulo" id="w39-titulo">
@@ -257,57 +235,63 @@
                 </a>
 
             </div>
-
         </section>
-
     </main>
-<!-- W17-Footer: Información adicional y enlaces importantes -->
-  <footer class="woofly-footer" aria-label="Pie de página de Woofly">
-    <div class="woofly-footer__container">
-      <div>
-        <div class="woofly-footer__brand">WOOFLY</div>
-        <p class="woofly-footer__tagline">Tu mascota, en buenas manos.</p>
-        <div class="woofly-footer__socials" aria-label="Redes sociales de Woofly">
-          <a href="#" class="woofly-footer__social-link">Instagram</a>
-          <a href="#" class="woofly-footer__social-link">Facebook</a>
-          <a href="#" class="woofly-footer__social-link">Twitter</a>
+
+    <!-- W17-Footer: Información adicional y enlaces importantes -->
+    <footer class="woofly-footer" aria-label="Pie de página de Woofly">
+        <div class="woofly-footer__container">
+            <div>
+                <div class="woofly-footer__brand">WOOFLY</div>
+                <p class="woofly-footer__tagline">Tu mascota, en buenas manos.</p>
+                <div class="woofly-footer__socials" aria-label="Redes sociales de Woofly">
+                    <a href="#" class="woofly-footer__social-link" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="woofly-footer__social-link" aria-label="Facebook">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" class="woofly-footer__social-link" aria-label="Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="woofly-footer__heading">Plataforma</h3>
+                <ul class="woofly-footer__list">
+                    <li><a href="encontrar.html">Encontrar cuidador</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="comofunciona.html">Cómo funciona</a></li>
+                    <li><a href="sercuidador.html">Ser cuidador</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="woofly-footer__heading">Empresa</h3>
+                <ul class="woofly-footer__list">
+                    <li><a href="#">Sobre nosotros</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Trabaja con nosotros</a></li>
+                    <li><a href="#">Prensa</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="woofly-footer__heading">Soporte</h3>
+                <ul class="woofly-footer__list">
+                    <li><a href="#">Ayuda</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Confianza y seguridad</a></li>
+                    <li><a href="#">Términos y privacidad</a></li>
+                </ul>
+            </div>
         </div>
-      </div>
 
-      <div>
-        <h3 class="woofly-footer__heading">Plataforma</h3>
-        <ul class="woofly-footer__list">
-          <li><a href="encontrar.html">Encontrar cuidador</a></li>
-          <li><a href="#">Servicios</a></li>
-          <li><a href="comofunciona.html">Cómo funciona</a></li>
-          <li><a href="perfil-cuidador.html">Ser cuidador</a></li>
-        </ul>
-      </div>
+        <div class="woofly-footer__bottom">
+            © 2024 WOOFLY. Todos los derechos reservados.
+        </div>
+    </footer>
 
-      <div>
-        <h3 class="woofly-footer__heading">Empresa</h3>
-        <ul class="woofly-footer__list">
-          <li><a href="#">Sobre nosotros</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Trabaja con nosotros</a></li>
-          <li><a href="#">Prensa</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h3 class="woofly-footer__heading">Soporte</h3>
-        <ul class="woofly-footer__list">
-          <li><a href="#">Ayuda</a></li>
-          <li><a href="#">Contacto</a></li>
-          <li><a href="#">Confianza y seguridad</a></li>
-          <li><a href="#">Términos y privacidad</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="woofly-footer__bottom">
-      © 2024 WOOFLY. Todos los derechos reservados.
-    </div>
-  </footer>
 </body>
 </html>
