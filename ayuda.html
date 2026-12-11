@@ -3,9 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ W52
+    <title>Ayuda - Woofly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/ayuda.css">
+
     <title>Ayuda — Woofly</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/home.css">
+ main
 </head>
 <body>
 
@@ -30,6 +37,47 @@
             </div>
         </nav>
     </header>
+
+ W52
+    <main>
+        <section class="ayuda-hero" aria-label="Centro de ayuda de Woofly">
+            <div class="ayuda-hero__contenedor">
+                <div class="ayuda-hero__texto">
+                    <h1 class="ayuda-hero__titulo">¿Cómo podemos ayudarte hoy?</h1>
+                    <p class="ayuda-hero__descripcion">
+                        Encuentra respuestas a las dudas más comunes o contáctanos si necesitas más ayuda.
+                    </p>
+
+                    <form class="ayuda-buscador" role="search" aria-label="Buscar preguntas frecuentes">
+                        <span class="ayuda-buscador__icono" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </span>
+                        <input
+                            type="search"
+                            class="ayuda-buscador__input"
+                            placeholder="Buscar preguntas..."
+                            aria-label="Buscar preguntas..."
+                        >
+                    </form>
+                </div>
+
+                <div class="ayuda-hero__visual">
+                    <svg class="ayuda-hero__acentos" width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                        <line x1="26" y1="8" x2="21" y2="22" stroke="#172d50" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="40" y1="14" x2="31" y2="28" stroke="#172d50" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="52" y1="28" x2="38" y2="34" stroke="#172d50" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+
+                    <div class="ayuda-hero__foto-marco">
+                        <img
+                            src="Img/perritotriste.jpg"
+                            alt="Cachorro recostado en el suelo"
+                            class="ayuda-hero__foto"
+                        >
+                    </div>
 
 <!-- W53: Tarjeta de categoría "Mi cuenta" -->
 <section id="w53" class="w53" aria-label="Categorías de ayuda">
@@ -81,10 +129,13 @@
                         <path d="M90 48L101 46" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
                         <path d="M88 59L97 64" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
                     </svg>
+ main
                 </div>
             </div>
         </section>
     </main>
+
+ W52
 
     <footer class="woofly-footer" aria-label="Pie de página de Woofly">
         <div class="woofly-footer__container">
@@ -135,5 +186,6 @@
     </footer>
 
     <script src="js/script.js"></script>
+ main
 </body>
 </html>
