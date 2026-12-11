@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayuda — Woofly</title>
+ <link rel="stylesheet" href="../css/ayuda.css" />
+</head>
+<body>
+  <!-- HEADER / MENÚ -->
+  <header class="wf-header">
+    <div class="wf-container wf-header__inner">
+      <a href="index.html" class="wf-logo" aria-label="Woofly inicio">
+        <span class="wf-logo__mark">🐾</span>
+        <span class="wf-logo__text">WOOFLY</span>
+      </a>
+
+      <nav class="wf-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="encontrar.html">Encontrar cuidador</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="comofunciona.html">Cómo funciona</a>
+        <a href="sercuidador.html">Ser cuidador</a>
+        <a href="ayuda.html" class="is-active">Ayuda</a>
+      </nav>
+
+      <div class="wf-auth">
+        <a href="perfil.html" class="wf-btn wf-btn--outline">Iniciar sesión</a>
+        <a href="perfil.html" class="wf-btn wf-btn--solid">Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wf-main">
+    <!-- W54: TARJETA DE CATEGORÍA DE SERVICIOS -->
+    <section class="wf-section" aria-label="Categoría de servicios (W54)">
+      <div class="wf-container wf-w54-wrap">
+        <a href="servicios.html" class="wf-cat-card">
+          <div class="wf-cat-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="32" height="32" fill="none">
+              <circle cx="15" cy="18" r="4.2" fill="#29b3a6" />
+              <circle cx="24" cy="13.5" r="4.5" fill="#29b3a6" />
+              <circle cx="33" cy="18" r="4.2" fill="#29b3a6" />
+              <path
+                d="M15.2 27.5c0-3.3 3.6-5.2 8.8-5.2s8.8 1.9 8.8 5.2c0 3.7-2.6 6.8-5.6 6.8-1.4 0-2.2-.8-3.2-.8s-1.8.8-3.2.8c-3 0-5.6-3.1-5.6-6.8Z"
+                fill="#29b3a6"
+              />
+            </svg>
+          </div>
+
+          <h1 class="wf-cat-card__title">Servicios</h1>
+
+          <p class="wf-cat-card__desc">
+            Conoce nuestros servicios<br />
+            y cómo funcionan.
+          </p>
+
+          <span class="wf-cat-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+              <path
+                d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"
+                stroke="#183868"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- W56: BANNER DE SOPORTE -->
+    <section class="wf-section" aria-label="Banner de soporte (W56)">
+      <div class="wf-container">
+        <div class="wf-support-banner">
+          <div class="wf-support-banner__content">
+            <h2>¿Necesitas más ayuda?</h2>
+            <p>Escríbenos y nuestro equipo te asistirá.</p>
+            <a href="mailto:soporte@woofly.com" class="wf-btn wf-btn--light">
+              Contactar soporte
+            </a>
+          </div>
+
+          <div class="wf-support-banner__art" aria-hidden="true">
+            <svg viewBox="0 0 110 110" width="96" height="96" fill="none">
+              <circle cx="33" cy="36" r="10" stroke="#ffffff" stroke-width="5.5" />
+              <circle cx="56" cy="25" r="11" stroke="#ffffff" stroke-width="5.5" />
+              <circle cx="79" cy="36" r="10" stroke="#ffffff" stroke-width="5.5" />
+              <path
+                d="M32 61c0-8.8 9.2-14.5 24-14.5s24 5.7 24 14.5c0 10.2-7.4 19-16 19-3.8 0-5.5-2.2-8-2.2s-4.2 2.2-8 2.2c-8.6 0-16-8.8-16-19Z"
+                stroke="#ffffff"
+                stroke-width="5.5"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
