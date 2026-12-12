@@ -411,3 +411,203 @@ body {
     padding: 22px 20px;
   }
 }
+
+/* =========================================
+  W59: "ELIGE CON CONFIANZA"
+   ========================================= */
+.confianza {
+    --c-card: #ffffff;
+    --c-aqua: #39bdb3;
+    --c-aqua-soft: #e5f6f4;
+    --c-navy: #1b3a6b;
+    --c-text: #7387a4;
+    --c-chip: #eaf0f7;
+
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 48px 32px;
+}
+
+.confianza__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.confianza-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--c-card);
+    border-radius: 24px;
+    padding: 28px 28px 30px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+    border: 2px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.confianza-card:hover,
+.confianza-card:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16);
+    border-color: var(--c-aqua);
+}
+
+.confianza-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--c-aqua-soft);
+    display: grid;
+    place-items: center;
+}
+
+.confianza-icon svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: var(--c-aqua);
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.confianza-card h2 {
+    margin-top: 8px;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--c-navy);
+}
+
+.confianza-card p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: var(--c-text);
+    max-width: 300px;
+}
+
+.confianza-link {
+    margin-top: auto;
+    padding-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--c-aqua);
+    text-decoration: none;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.confianza-link span {
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.confianza-link:hover span,
+.confianza-link:focus-visible span {
+    transform: translateX(6px);
+}
+
+.confianza-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.confianza-link:focus-visible {
+    outline: 3px solid var(--c-aqua);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+/* ---------- Panel de consejos ---------- */
+.confianza-tips {
+    display: none;
+    grid-column: 1 / -1;
+    background: var(--c-card);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+}
+
+.confianza-tips.abierto {
+    display: block;
+}
+
+.confianza-tips h3 {
+    font-size: 1.4rem;
+    color: var(--c-navy);
+    margin-bottom: 14px;
+}
+
+.confianza-tips ul {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.confianza-tips li {
+    display: flex;
+    gap: 12px;
+    color: var(--c-text);
+    line-height: 1.5;
+}
+
+.confianza-tips li::before {
+    content: "✓";
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--c-aqua-soft);
+    color: var(--c-aqua);
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+}
+
+.confianza-tips li strong {
+    color: var(--c-navy);
+}
+
+.confianza-cerrar {
+    background: var(--c-navy);
+    color: #ffffff;
+    border: 0;
+    border-radius: 999px;
+    padding: 11px 24px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.confianza-cerrar:hover {
+    background: var(--c-aqua);
+}
+
+.confianza-cerrar:focus-visible {
+    outline: 3px solid var(--c-aqua);
+    outline-offset: 3px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .confianza__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .confianza-card,
+    .confianza-link span,
+    .confianza-cerrar {
+        transition: none !important;
+    }
+}
