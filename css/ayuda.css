@@ -429,6 +429,77 @@ body {
     font-size: 14px;
   }
 }
+/* W63: CARD "CREAR TU CUENTA" */
+.wf-more-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(260px, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.wf-info-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  gap: 8px;
+  padding: 18px 22px;
+  min-height: 112px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(24, 56, 104, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wf-info-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(24, 56, 104, 0.07);
+}
+
+.wf-info-card__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wf-info-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background-color: #e3f4f1;
+  flex-shrink: 0;
+}
+
+.wf-info-card__title {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #183868;
+}
+
+.wf-info-card__desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #6d7785;
+}
+
+@media (max-width: 900px) {
+  .wf-more-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .wf-more-info-grid {
+    grid-template-columns: 1fr;
+  }
 
 @media (max-width: 560px) {
   .ayuda-hero {
@@ -852,7 +923,6 @@ body {
 
 /* =========================================
    W58 - SECCIÓN CONOCE MÁS SOBRE WOOFLY
-========================================= */
 .conoce-woofly {
     width: 100%;
     background-color: #faf6f0;
