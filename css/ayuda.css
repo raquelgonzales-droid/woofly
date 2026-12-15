@@ -655,3 +655,202 @@ body {
         transition: none !important;
     }
 }
+
+/* =========================================
+   W60:"PREPARA TU RESERVA"
+   ========================================= */
+.reserva {
+    --r-card: #ffffff;
+    --r-aqua: #39bdb3;
+    --r-aqua-soft: #e5f6f4;
+    --r-azul: #4b91d9;
+    --r-azul-soft: #eaf1fc;
+    --r-navy: #1b3a6b;
+    --r-text: #7387a4;
+
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 48px 32px;
+}
+
+/* Cuadrícula de 3 columnas: la tarjeta ocupa una; los paneles, toda la fila */
+.reserva__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.reserva-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--r-card);
+    border-radius: 24px;
+    padding: 28px 28px 30px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+    border: 2px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.reserva-card:hover,
+.reserva-card:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16);
+    border-color: var(--r-aqua);
+}
+
+.reserva-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--r-azul-soft);
+    display: grid;
+    place-items: center;
+}
+
+.reserva-icon svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: var(--r-azul);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.reserva-card h2 {
+    margin-top: 8px;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--r-navy);
+}
+
+.reserva-card p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: var(--r-text);
+    max-width: 300px;
+}
+
+.reserva-link {
+    margin-top: auto;
+    padding-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--r-aqua);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.reserva-link span {
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.reserva-link:hover span,
+.reserva-link:focus-visible span {
+    transform: translateX(6px);
+}
+
+.reserva-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.reserva-link:focus-visible {
+    outline: 3px solid var(--r-aqua);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+/* ---------- Panel de consejos ---------- */
+.reserva-tips {
+    display: none;
+    grid-column: 1 / -1;
+    background: var(--r-card);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+}
+
+.reserva-tips.abierto {
+    display: block;
+}
+
+.reserva-tips h3 {
+    font-size: 1.4rem;
+    color: var(--r-navy);
+    margin-bottom: 14px;
+}
+
+.reserva-tips ul {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.reserva-tips li {
+    display: flex;
+    gap: 12px;
+    color: var(--r-text);
+    line-height: 1.5;
+}
+
+.reserva-tips li::before {
+    content: "✓";
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--r-azul-soft);
+    color: var(--r-azul);
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+}
+
+.reserva-tips li strong {
+    color: var(--r-navy);
+}
+
+.reserva-cerrar {
+    background: var(--r-navy);
+    color: #ffffff;
+    border: 0;
+    border-radius: 999px;
+    padding: 11px 24px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.reserva-cerrar:hover {
+    background: var(--r-aqua);
+}
+
+.reserva-cerrar:focus-visible {
+    outline: 3px solid var(--r-aqua);
+    outline-offset: 3px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .reserva__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reserva-card,
+    .reserva-link span,
+    .reserva-cerrar {
+        transition: none !important;
+    }
+}
