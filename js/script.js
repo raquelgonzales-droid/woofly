@@ -1057,3 +1057,60 @@ document.querySelectorAll("[data-msg]").forEach(function (btn) {
         });
     });
 })();
+
+// W59: "Elige con confianza"
+(function () {
+    var abrir = document.getElementById("confianza-abrir");
+    var cerrar = document.getElementById("confianza-cerrar");
+    var panel = document.getElementById("confianza-tips");
+    if (!abrir || !cerrar || !panel) return;
+
+    function mostrar(visible) {
+        panel.classList.toggle("abierto", visible);
+        abrir.setAttribute("aria-expanded", visible);
+        if (visible) {
+            panel.focus();
+            panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        } else {
+            abrir.focus();
+        }
+    }
+
+    abrir.addEventListener("click", function (e) {
+        e.preventDefault();
+        mostrar(!panel.classList.contains("abierto"));
+    });
+
+    cerrar.addEventListener("click", function () {
+        mostrar(false);
+    });
+})();
+
+//  W60:"Prepara tu reserva"
+// Tarjeta "Prepara tu reserva"
+(function () {
+    var abrir = document.getElementById("reserva-abrir");
+    var cerrar = document.getElementById("reserva-cerrar");
+    var panel = document.getElementById("reserva-tips");
+    if (!abrir || !cerrar || !panel) return;
+
+    function mostrar(visible) {
+        panel.classList.toggle("abierto", visible);
+        abrir.setAttribute("aria-expanded", visible);
+        if (visible) {
+            panel.focus();
+            panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        } else {
+            abrir.focus();
+        }
+    }
+
+    abrir.addEventListener("click", function (e) {
+        e.preventDefault();
+        mostrar(!panel.classList.contains("abierto"));
+    });
+
+    cerrar.addEventListener("click", function () {
+        mostrar(false);
+    });
+})();
