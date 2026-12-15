@@ -4,37 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Woofly</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/home.css">
 </head>
-
 <body>
 
     <!-- W1: Menú de navegación -->
     <header id="w1" class="header">
         <nav class="navbar">
-
-            <!-- LOGO -->
-            <div class="logo">
+            <a href="index.html" class="logo">
                 <img src="Img/logo-woofly.png" alt="Logo Woofly">
-            </div>
+            </a>
 
-            <!-- MENÚ DE NAVEGACIÓN -->
             <ul class="nav-links">
-                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html" class="active">Inicio</a></li>
                 <li><a href="encontrar.html">Encontrar cuidador</a></li>
                 <li><a href="servicios.html">Servicios</a></li>
                 <li><a href="comofunciona.html">Cómo funciona</a></li>
                 <li><a href="sercuidador.html">Ser cuidador</a></li>
-                <li><a href="#">Ayuda</a></li>
+                <li><a href="ayuda.html">Ayuda</a></li>
             </ul>
 
-            <!-- BOTONES -->
             <div class="nav-buttons">
                 <a href="#" class="btn-login">Iniciar sesión</a>
                 <a href="#" class="btn-register">Registrarme</a>
             </div>
-
         </nav>
     </header>
 
@@ -42,9 +36,10 @@
 
         <!-- W2: Banner Principal -->
         <section class="w2-hero-banner" aria-label="Banner principal de Woofly">
-            <div class="w2-hero-banner__overlay">
+            <div class="w2-hero-banner__container">
                 <div class="w2-hero-banner__content">
-                    <h1 class="w2-hero-banner__title">LA MEJOR COMPAÑÍA PARA TU MASCOTA.</h1>
+                    <span class="w2-hero-banner__badge">Cuidado con amor y confianza</span>
+                    <h1 class="w2-hero-banner__title">Tu mascota, en buenas manos.</h1>
                     <p class="w2-hero-banner__description">
                         Encuentra cuidadores y paseadores de confianza para que tu mascota reciba el cuidado que necesita, incluso cuando tú no puedes estar.
                     </p>
@@ -52,6 +47,14 @@
                         <a href="encontrar.html" class="w2-hero-banner__btn w2-hero-banner__btn--primary">Encontrar cuidador</a>
                         <a href="sercuidador.html" class="w2-hero-banner__btn w2-hero-banner__btn--secondary">Quiero ser cuidador</a>
                     </div>
+                    <p class="w2-hero-banner__trust">
+                        <span class="w2-hero-banner__dot" aria-hidden="true">●</span>
+                        Cuidadores verificados · +12.000 mascotas felices
+                    </p>
+                </div>
+
+                <div class="w2-hero-banner__media">
+                    <img src="Img/sercuidadorencabezado.jpg" alt="Dos perros paseando con correa" class="w2-hero-banner__img">
                 </div>
             </div>
         </section>
@@ -61,29 +64,22 @@
             <div class="beneficios-grid">
 
                 <!-- W3: BENEFICIO CONFIANZA -->
-                <section id="w3">
-                    <article class="w3-tarjeta">
-                        <div class="w3-icono" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor"
-                                stroke-width="2"
-                                stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/>
-                                <path d="M8.5 12.2l2.5 2.5 4.5-5"/>
-                            </svg>
-                        </div>
-                        <h2>Confianza</h2>
-                        <p>Encuentra personas verificadas para cuidar y pasear a tu mascota.</p>
-                    </article>
-                </section>
+                <article id="w3" class="beneficio-card">
+                    <div class="beneficio-icono beneficio-icono--teal" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                        </svg>
+                    </div>
+                    <h3>CONFIANZA</h3>
+                    <p>Encuentra personas verificadas para cuidar y pasear a tu mascota.</p>
+                </article>
 
                 <!-- W4: BENEFICIO TRANQUILIDAD -->
-                <article id="w4" class="w4-tarjeta">
-                    <div class="w4-icono" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <article id="w4" class="beneficio-card">
+                    <div class="beneficio-icono beneficio-icono--blue" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                             <circle cx="12" cy="12" r="10" fill="#4A90E2"/>
-                            <path d="M12 7V12L15.5 13.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 7V12L15.5 13.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </div>
                     <h3>TRANQUILIDAD</h3>
@@ -91,9 +87,9 @@
                 </article>
 
                 <!-- W5: BENEFICIO BIENESTAR -->
-                <article id="w5" class="w5-tarjeta">
-                    <div class="w5-icono">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="#eb675e" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <article id="w5" class="beneficio-card">
+                    <div class="beneficio-icono beneficio-icono--red" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="#eb675e">
                             <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
                         </svg>
                     </div>
@@ -112,93 +108,37 @@
 
         <!-- FILA DE SERVICIOS: W7 + W8 + W9 -->
         <section class="servicios-fila-seccion">
-
             <div class="servicios-fila-grid">
 
                 <!-- W7: SERVICIO DE PASEO -->
-                <section id="w7" class="servicio-paseo">
-                    <div class="tarjeta-paseo">
-
-                        <img
-                            src="Img/perro-paseo.png"
-                            alt="Perro disfrutando de un paseo"
-                        >
-
-                        <div class="contenido-paseo">
-                            <h2>Paseo</h2>
-
-                            <p>
-                                Un paseo para mantenerlo activo y feliz.
-                            </p>
-
-                            <a href="#w11" class="btn-paseador">
-                                Buscar paseador
-                            </a>
-                        </div>
-
+                <article id="w7" class="servicio-card">
+                    <img src="Img/perro-paseo.png" alt="Perro disfrutando de un paseo" class="servicio-card__img servicio-card__img--paseo">
+                    <div class="servicio-card__body">
+                        <h2>Paseo</h2>
+                        <p>Un paseo para mantenerlo activo y feliz.</p>
+                        <a href="#w11" class="servicio-card__btn servicio-card__btn--teal">Buscar paseador</a>
                     </div>
-                </section>
+                </article>
 
                 <!-- W8: SERVICIO DE CUIDADO -->
-                <section id="w8" class="w8-seccion">
-                    <article class="w8-card">
-
-                        <!-- Imagen del servicio -->
-                        <div class="w8-card__imagen">
-                            <img
-                                src="Img/cuidado.jpg"
-                                alt="Cachorro mirando a la cámara, listo para ser cuidado"
-                                class="w8-card__img"
-                            >
-                        </div>
-
-                        <!-- Contenido de la tarjeta -->
-                        <div class="w8-card__contenido">
-                            <h2 class="w8-card__titulo">
-                                Cuidado
-                            </h2>
-
-                            <p class="w8-card__descripcion">
-                                Alguien de confianza cuando no puedes estar.
-                            </p>
-
-                            <a
-                                href="encontrar.html"
-                                class="w8-card__boton"
-                            >
-                                Buscar cuidador
-                            </a>
-                        </div>
-
-                    </article>
-                </section>
+                <article id="w8" class="servicio-card">
+                    <img src="Img/cuidado.jpg" alt="Cachorro mirando a la cámara, listo para ser cuidado" class="servicio-card__img">
+                    <div class="servicio-card__body">
+                        <h2>Cuidado</h2>
+                        <p>Alguien de confianza cuando no puedes estar.</p>
+                        <a href="encontrar.html" class="servicio-card__btn servicio-card__btn--blue">Buscar cuidador</a>
+                    </div>
+                </article>
 
                 <!-- W9: SERVICIO DE VISITA -->
-                <section id="w9">
-                    <article class="w9-tarjeta">
-
-                        <img
-                            src="Img/visita.jpg"
-                            alt="Una mano extendida saluda a un cachorro que mira hacia arriba"
-                        >
-
-                        <div class="w9-contenido">
-                            <h2>Visita</h2>
-
-                            <p>
-                                Atención y compañía en casa.
-                            </p>
-
-                            <a
-                                class="w9-boton"
-                                href="encontrar.html"
-                            >
-                                Buscar cuidador
-                            </a>
-                        </div>
-
-                    </article>
-                </section>
+                <article id="w9" class="servicio-card">
+                    <img src="Img/visita.jpg" alt="Una mano extendida saluda a un cachorro que mira hacia arriba" class="servicio-card__img">
+                    <div class="servicio-card__body">
+                        <h2>Visita</h2>
+                        <p>Atención y compañía en casa.</p>
+                        <a href="encontrar.html" class="servicio-card__btn servicio-card__btn--red">Buscar cuidador</a>
+                    </div>
+                </article>
 
             </div>
         </section>
@@ -206,15 +146,8 @@
         <!-- W10: ENCABEZADO PARA ENCONTRAR CUIDADORES -->
         <section id="w10" class="w10-encabezado">
             <div class="w10-encabezado__contenido">
-
-                <h1 class="w10-encabezado__titulo">
-                    Encuentra a la persona ideal
-                </h1>
-
-                <p class="w10-encabezado__subtitulo">
-                    Cuidadores cercanos, verificados y valorados por otras familias.
-                </p>
-
+                <h2 class="w10-encabezado__titulo">Encuentra a la persona ideal</h2>
+                <p class="w10-encabezado__subtitulo">Cuidadores cercanos, verificados y valorados por otras familias.</p>
             </div>
         </section>
 
@@ -227,7 +160,7 @@
             <button type="button" class="w11-pill" data-filtro="cerca">Cerca de mí</button>
         </section>
 
-        <!-- FILA DE CUIDADORES: W12 + W13 + W15 -->
+        <!-- FILA DE CUIDADORES: W12 + W13 + W14 + W15 -->
         <section class="cuidadores-seccion">
             <div class="cuidadores-grid">
 
@@ -237,13 +170,11 @@
                     <h3 class="cuidador-nombre">Lucía Fernández</h3>
                     <p class="cuidador-servicio">Paseos y cuidado</p>
                     <p class="cuidador-ubicacion">Cochabamba, Bolivia</p>
-
                     <div class="cuidador-calificacion">
                         <span class="cuidador-estrella" aria-hidden="true">★</span>
                         <span class="cuidador-puntaje">4.9</span>
                         <span class="cuidador-resenas">· 128 reseñas</span>
                     </div>
-
                     <p class="cuidador-precio">Desde 50 BS / paseo</p>
                     <a href="perfil.html" class="cuidador-btn">Ver perfil</a>
                 </article>
@@ -254,109 +185,114 @@
                     <h3 class="cuidador-nombre">Carlos Ramírez</h3>
                     <p class="cuidador-servicio">Cuidado en casa</p>
                     <p class="cuidador-ubicacion">La Paz, Bolivia</p>
-
                     <div class="cuidador-calificacion">
                         <span class="cuidador-estrella" aria-hidden="true">★</span>
                         <span class="cuidador-puntaje">4.8</span>
                         <span class="cuidador-resenas">· 96 reseñas</span>
                     </div>
-
                     <p class="cuidador-precio">Desde 80 BS / día</p>
                     <a href="perfil.html" class="cuidador-btn">Ver perfil</a>
                 </article>
 
-                
-                <!-- W14-->
-<article id="w14" class="cuidador-tarjeta">
-    <img src="Img/marta gomez.jpg" alt="Foto de perfil de Marta Gómez" class="cuidador-foto">
-    <h3 class="cuidador-nombre">Marta Gómez</h3>
-    <p class="cuidador-servicio">Paseos y visitas</p>
-    <p class="cuidador-ubicacion">Cochabamba, Bolivia</p>
-
-    <div class="cuidador-calificacion">
-        <span class="cuidador-estrella" aria-hidden="true">★</span>
-        <span class="cuidador-puntaje">5.0</span>
-        <span class="cuidador-resenas">· 74 reseñas</span>
-    </div>
-
-    <p class="cuidador-precio">Desde 30 BS / paseo</p>
-    <a href="perfil.html" class="cuidador-btn">Ver perfil</a>
-</article>
+                <!-- W14: PERFIL DE CUIDADOR 3 -->
+                <article id="w14" class="cuidador-tarjeta">
+                    <img src="Img/marta gomez.jpg" alt="Foto de perfil de Marta Gómez" class="cuidador-foto">
+                    <h3 class="cuidador-nombre">Marta Gómez</h3>
+                    <p class="cuidador-servicio">Paseos y visitas</p>
+                    <p class="cuidador-ubicacion">Cochabamba, Bolivia</p>
+                    <div class="cuidador-calificacion">
+                        <span class="cuidador-estrella" aria-hidden="true">★</span>
+                        <span class="cuidador-puntaje">5.0</span>
+                        <span class="cuidador-resenas">· 74 reseñas</span>
+                    </div>
+                    <p class="cuidador-precio">Desde 30 BS / paseo</p>
+                    <a href="perfil.html" class="cuidador-btn">Ver perfil</a>
+                </article>
 
                 <!-- W15: PERFIL DE CUIDADOR 4 -->
-                <section id="w15">
-                    <article class="w15-tarjeta">
-                        <img class="w15-foto" src="Img/diego-torres.jpg" alt="Foto de perfil de Diego Torres con su perro">
-                        <h3 class="w15-nombre">Diego Torres</h3>
-                        <p class="w15-servicio">Cuidado y visitas</p>
-                        <p class="w15-ciudad">Santa Cruz, Bolivia</p>
-
-                        <p class="w15-calificacion">
-                            <span class="w15-estrella">★</span>
-                            <strong>4.7</strong>
-                            <span class="w15-resenas">· 63 reseñas</span>
-                        </p>
-
-                        <p class="w15-precio">Desde 150 BS / día</p>
-                        <a class="w15-boton" href="Html/perfil.html?id=diego-torres">Ver perfil</a>
-                    </article>
-                </section>
+                <article id="w15" class="cuidador-tarjeta">
+                    <img src="Img/diego-torres.jpg" alt="Foto de perfil de Diego Torres con su perro" class="cuidador-foto">
+                    <h3 class="cuidador-nombre">Diego Torres</h3>
+                    <p class="cuidador-servicio">Cuidado y visitas</p>
+                    <p class="cuidador-ubicacion">Santa Cruz, Bolivia</p>
+                    <div class="cuidador-calificacion">
+                        <span class="cuidador-estrella" aria-hidden="true">★</span>
+                        <span class="cuidador-puntaje">4.7</span>
+                        <span class="cuidador-resenas">· 63 reseñas</span>
+                    </div>
+                    <p class="cuidador-precio">Desde 150 BS / día</p>
+                    <a href="perfil.html?id=diego-torres" class="cuidador-btn">Ver perfil</a>
+                </article>
 
             </div>
         </section>
 
+        <!-- W16: BANNER LLAMADO A LA ACCIÓN -->
+        <section class="w16-cta-banner" aria-label="Llamado a la acción">
+            <div class="w16-cta-banner__container">
+                <div class="w16-cta-banner__content">
+                    <h2 class="w16-cta-banner__title">Ellos te necesitan. Nosotros te ayudamos a encontrar a la persona indicada.</h2>
+                    <p class="w16-cta-banner__description">Miles de cuidadores de confianza listos para acompañar a tu mascota.</p>
+                    <a href="encontrar.html" class="w16-cta-banner__btn">Encontrar cuidador</a>
+                </div>
+                <div class="w16-cta-banner__media">
+                    <img src="Img/paseos.jpg" alt="Perro caminando con correa junto a su cuidador" class="w16-cta-banner__img">
+                </div>
+            </div>
+        </section>
+
     </main>
-    <!-- W17-Footer: Información adicional y enlaces importantes -->
-  <footer class="woofly-footer" aria-label="Pie de página de Woofly">
-    <div class="woofly-footer__container">
-      <div>
-        <div class="woofly-footer__brand">WOOFLY</div>
-        <p class="woofly-footer__tagline">Tu mascota, en buenas manos.</p>
-        <div class="woofly-footer__socials" aria-label="Redes sociales de Woofly">
-          <a href="#" class="woofly-footer__social-link">Instagram</a>
-          <a href="#" class="woofly-footer__social-link">Facebook</a>
-          <a href="#" class="woofly-footer__social-link">Twitter</a>
+
+    <!-- W17-Footer -->
+    <footer class="woofly-footer" aria-label="Pie de página de Woofly">
+        <div class="woofly-footer__container">
+            <div>
+                <div class="woofly-footer__brand">WOOFLY</div>
+                <p class="woofly-footer__tagline">Tu mascota, en buenas manos.</p>
+                <div class="woofly-footer__socials" aria-label="Redes sociales de Woofly">
+                    <a href="#" class="woofly-footer__social-link">Instagram</a>
+                    <a href="#" class="woofly-footer__social-link">Facebook</a>
+                    <a href="#" class="woofly-footer__social-link">Twitter</a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="woofly-footer__heading">Plataforma</h3>
+                <ul class="woofly-footer__list">
+                    <li><a href="encontrar.html">Encontrar cuidador</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="comofunciona.html">Cómo funciona</a></li>
+                    <li><a href="sercuidador.html">Ser cuidador</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="woofly-footer__heading">Empresa</h3>
+                <ul class="woofly-footer__list">
+                    <li><a href="#">Sobre nosotros</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Trabaja con nosotros</a></li>
+                    <li><a href="#">Prensa</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="woofly-footer__heading">Soporte</h3>
+                <ul class="woofly-footer__list">
+                    <li><a href="ayuda.html">Ayuda</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Confianza y seguridad</a></li>
+                    <li><a href="#">Términos y privacidad</a></li>
+                </ul>
+            </div>
         </div>
-      </div>
 
-      <div>
-        <h3 class="woofly-footer__heading">Plataforma</h3>
-        <ul class="woofly-footer__list">
-          <li><a href="encontrar.html">Encontrar cuidador</a></li>
-          <li><a href="#">Servicios</a></li>
-          <li><a href="comofunciona.html">Cómo funciona</a></li>
-          <li><a href="perfil-cuidador.html">Ser cuidador</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h3 class="woofly-footer__heading">Empresa</h3>
-        <ul class="woofly-footer__list">
-          <li><a href="#">Sobre nosotros</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Trabaja con nosotros</a></li>
-          <li><a href="#">Prensa</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h3 class="woofly-footer__heading">Soporte</h3>
-        <ul class="woofly-footer__list">
-          <li><a href="#">Ayuda</a></li>
-          <li><a href="#">Contacto</a></li>
-          <li><a href="#">Confianza y seguridad</a></li>
-          <li><a href="#">Términos y privacidad</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="woofly-footer__bottom">
-      © 2024 WOOFLY. Todos los derechos reservados.
-    </div>
-  </footer>
+        <div class="woofly-footer__bottom">
+            © 2024 WOOFLY. Todos los derechos reservados.
+        </div>
+    </footer>
 
     <script src="js/script.js"></script>
-
     <script>
         const filtrosW11 = document.querySelectorAll('#w11 .w11-pill');
 
@@ -367,6 +303,5 @@
             });
         });
     </script>
-
 </body>
 </html>
