@@ -223,6 +223,7 @@ body {
     padding: 28px 24px;
   }
 }
+
 .woofly-more-info-header {
   text-align: center;
   margin: 56px auto 32px;
@@ -259,7 +260,8 @@ body {
     font-size: 14px;
   }
 }
-/* W63: CARD "CREAR TU CUENTA" */
+
+/* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67) */
 .wf-more-info-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(260px, 1fr));
@@ -303,6 +305,10 @@ body {
   border-radius: 999px;
   background-color: #e3f4f1;
   flex-shrink: 0;
+}
+
+.wf-info-card__icon--reviews {
+  background-color: #e8eff8;
 }
 
 .wf-info-card__title {
