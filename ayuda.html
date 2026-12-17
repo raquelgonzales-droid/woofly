@@ -33,6 +33,7 @@
     </header>
 
     <main>
+        <!-- W52: Encabezado de Ayuda -->
         <section class="ayuda-hero" aria-label="Centro de ayuda de Woofly">
             <div class="ayuda-hero__contenedor">
                 <div class="ayuda-hero__texto">
@@ -75,8 +76,80 @@
             </div>
         </section>
 
+        <!-- FILA DE TARJETAS -->
+        <section id="w53" class="wf-ayuda-seccion" aria-label="Categorías de ayuda">
+            <div class="wf-ayuda-contenedor">
+                <div class="wf-fila-tarjetas">
+                    <!-- Tarjeta 1: Mi cuenta -->
+                    <a class="wf-tarjeta-caja" href="#cuenta" aria-label="Mi cuenta: gestiona tu perfil, fotos y preferencias">
+                        <span class="wf-tarjeta-caja__circulo wf-tarjeta-caja__circulo--verde" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                <circle cx="12" cy="8" r="4.5" fill="#29b3a6"/>
+                                <path d="M3.5 21c0-4.5 3.8-7 8.5-7s8.5 2.5 8.5 7z" fill="#29b3a6"/>
+                            </svg>
+                        </span>
+                        <h2 class="wf-tarjeta-caja__titulo">Mi cuenta</h2>
+                        <p class="wf-tarjeta-caja__texto">Gestiona tu perfil, fotos y preferencias.</p>
+                        <span class="wf-tarjeta-caja__flecha" aria-hidden="true">→</span>
+                    </a>
+
+                    <!-- Tarjeta 2: Cuida cada detalle / Durante el cuidado -->
+                    <article id="durante-el-cuidado" class="wf-tarjeta-caja" aria-label="Cuida cada detalle">
+                        <span class="wf-tarjeta-caja__circulo wf-tarjeta-caja__circulo--coral" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                <path
+                                    d="M12 3L5 6v6c0 5 3 8.5 7 9.5 4-1 7-4.5 7-9.5V6l-7-3Z"
+                                    stroke="#e87a64"
+                                    stroke-width="2"
+                                    stroke-linejoin="round"
+                                />
+                                <path
+                                    d="m9.2 12.2 1.9 1.9 3.8-3.8"
+                                    stroke="#e87a64"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                        </span>
+                        <h2 class="wf-tarjeta-caja__titulo">Cuida cada detalle</h2>
+                        <p class="wf-tarjeta-caja__texto">Mantén la comunicación y comparte indicaciones importantes.</p>
+                        <a href="#pagos-y-reservas" class="wf-tarjeta-caja__enlace-verde">
+                            <span>Durante el cuidado</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- Tarjeta 3: Pagos y reservas -->
+                    <a id="pagos-y-reservas" class="wf-tarjeta-caja" href="#w56" aria-label="Pagos y reservas: información sobre pagos, reservas y reembolsos">
+                        <span class="wf-tarjeta-caja__circulo wf-tarjeta-caja__circulo--verde" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                <rect x="3" y="6" width="18" height="12" rx="2.5" stroke="#29b3a6" stroke-width="2"/>
+                                <path d="M3 10.5h18" stroke="#29b3a6" stroke-width="2"/>
+                            </svg>
+                        </span>
+                        <h2 class="wf-tarjeta-caja__titulo">Pagos y reservas</h2>
+                        <p class="wf-tarjeta-caja__texto">Información sobre pagos, reservas y reembolsos.</p>
+                        <span class="wf-tarjeta-caja__flecha" aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <div class="w53__wrap">
+                    <div class="w53-account" aria-live="polite">
+                        <h2>Información de cuenta</h2>
+                        <p>Administra tu perfil, las fotos de tu mascota y tus preferencias.</p>
+                        <button class="w53-btn" data-msg="Abriendo editor de perfil…">Editar perfil</button>
+                        <button class="w53-btn" data-msg="Abriendo galería de fotos…">Subir fotos</button>
+                        <button class="w53-btn" data-msg="Abriendo preferencias…">Preferencias</button>
+                        <a class="w53-btn w53-btn--ghost" href="#" id="w53-volver">← Volver a ayuda</a>
+                        <p class="w53-msg" id="w53-msg"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- W53: Tarjeta de categoría "Mi cuenta" -->
-        <section id="w53" class="w53" aria-label="Categorías de ayuda">
+        <section id="w53-cuenta" class="w53" aria-label="Categorías de ayuda">
             <div class="w53__wrap">
 
                 <a class="w53-card" href="#cuenta" aria-label="Mi cuenta: gestiona tu perfil, fotos y preferencias">
@@ -97,40 +170,61 @@
                     <button class="w53-btn" data-msg="Abriendo editor de perfil…">Editar perfil</button>
                     <button class="w53-btn" data-msg="Abriendo galería de fotos…">Subir fotos</button>
                     <button class="w53-btn" data-msg="Abriendo preferencias…">Preferencias</button>
-                    <a class="w53-btn w53-btn--ghost" href="#" id="w53-volver">← Volver a ayuda</a>
-                    <p class="w53-msg" id="w53-msg"></p>
+                    <a class="w53-btn w53-btn--ghost" href="#" id="w53-volver-cuenta">← Volver a ayuda</a>
+                    <p class="w53-msg" id="w53-msg-cuenta"></p>
                 </div>
 
             </div>
         </section>
 
-        <!-- W68: Tarjeta Paseos -->
-        <section id="w68" class="wf-ayuda-seccion" aria-label="Servicio de paseos">
-            <div class="wf-ayuda-contenedor">
-                <div class="wf-fila-paseos">
-                    <a class="wf-paseo-card" href="servicios.html#paseos" aria-label="Paseos: encuentra acompañamiento para mantener activa a tu mascota">
-                        <div class="wf-paseo-card__top">
-                            <span class="wf-paseo-card__icono" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
-                                    <path
-                                        d="M6 19L11.5 13.5M11.5 13.5L7.5 5.5M11.5 13.5L18.5 17.5M11.5 13.5L18.5 8.5"
-                                        stroke="#29b3a6"
-                                        stroke-width="2.6"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    />
-                                </svg>
-                            </span>
-                            <h2 class="wf-paseo-card__titulo">Paseos</h2>
+        <!-- W58: SECCIÓN CONOCE MÁS SOBRE WOOFLY -->
+        <section id="w58" class="conoce-woofly" aria-labelledby="w58-titulo">
+            <div class="conoce-woofly__contenedor">
+                <h2 id="w58-titulo" class="conoce-woofly__titulo">
+                    Conoce más sobre Woofly
+                </h2>
+                <p class="conoce-woofly__subtitulo">
+                    Consejos para que la experiencia con tu mascota sea más fácil.
+                </p>
+            </div>
+        </section>
+
+        <!-- MÁS INFORMACIÓN SOBRE WOOFLY -->
+        <section class="mas-info-seccion" aria-label="Más información sobre Woofly">
+            <div class="mas-info-grid">
+                <!-- W65: CARD VERIFICACIÓN -->
+                <article id="w65" class="w65-card" aria-labelledby="w65-titulo">
+                    <div class="w65-card__header">
+                        <div class="w65-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/>
+                                <path d="M9 12.2l2.1 2.1 4-4.2"/>
+                            </svg>
                         </div>
-
-                        <p class="wf-paseo-card__desc">
-                            Encuentra acompañamiento para mantener activa a tu mascota.
-                        </p>
-                    </a>
-                </div>
+                        <h3 id="w65-titulo" class="w65-card__title">Verificación</h3>
+                    </div>
+                    <p class="w65-card__description">
+                        Consulta la información disponible para elegir con tranquilidad.
+                    </p>
+                </article>
             </div>
         </section>
+  <!-- W66: Card "Buscar cuidadores" -->
+
+<section class="info-grid" aria-label="Más información sobre Woofly">
+
+    <a class="info-card" href="encontrar.html">
+        <span class="info-card__icon">
+            <svg viewBox="0 0 36 36" aria-hidden="true">
+                <circle cx="13.5" cy="13.5" r="12"/>
+                <path d="M22.5 22.5L34 34"/>
+            </svg>
+        </span>
+        <h2>Buscar cuidadores</h2>
+        <p>Explora perfiles según el servicio que necesita tu mascota.</p>
+    </a>
+
+</section>
 
         <!-- W56: Banner de soporte "¿Necesitas más ayuda?" -->
         <section id="w56" class="w56-soporte" aria-label="¿Necesitas más ayuda?">
@@ -206,6 +300,5 @@
     </footer>
 
     <script src="js/script.js"></script>
-
 </body>
 </html>

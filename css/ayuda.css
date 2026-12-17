@@ -8,9 +8,11 @@
   --icon-circle: #eaf6f5;
   --arrow-circle: #edf2f7;
   --teal-accent: #29b3a6;
+  --coral-icon: #e87a64;
+  --coral-circle: #fdece8;
   --radius-card: 24px;
   --radius-banner: 22px;
-  --shadow-card: 0 10px 28px rgba(22, 55, 104, 0.04);
+  --shadow-card: 0 10px 28px rgba(22, 55, 104, 0.05);
 }
 
 *,
@@ -25,15 +27,16 @@ html {
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: var(--ink);
   background: var(--bg-cream);
   line-height: 1.5;
+  overflow-x: hidden;
 }
 
 .wf-container {
   width: 100%;
-  max-width: 1080px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -135,15 +138,24 @@ body {
   justify-content: center;
 }
 
+/* W54: TARJETA DE CATEGORÍA DE SERVICIOS */
+.wf-cat-card {
+  width: 100%;
+  max-width: 310px;
+}
+
 /* HERO Y BUSCADOR DE AYUDA */
 .ayuda-hero {
   width: 100%;
   background-color: #faf6f0;
-  padding: 48px 0 56px;
+  padding: 48px 24px 56px;
   overflow-x: clip;
 }
 
 .ayuda-hero__contenedor {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   align-items: center;
@@ -201,7 +213,7 @@ body {
   border: none;
   outline: none;
   background: transparent;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: 14.5px;
   color: #172d50;
 }
@@ -244,60 +256,76 @@ body {
   display: block;
 }
 
-/* FILA DE TARJETAS DE CATEGORÍA */
-.wf-cat-grid {
+/* TARJETA CUIDA CADA DETALLE / DURANTE EL CUIDADO */
+.wf-detail-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(280px, 360px);
+  justify-content: center;
   gap: 24px;
-  align-items: stretch;
 }
 
-.wf-cat-card {
+.wf-detail-card {
   width: 100%;
+  max-width: 310px;
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
-  padding: 32px 26px 28px;
-  text-align: center;
-  text-decoration: none;
-  color: inherit;
+  padding: 28px 26px;
   box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  align-items: flex-start;
+  text-align: left;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.wf-cat-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 14px 30px rgba(22, 55, 104, 0.07);
+.wf-detail-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(22, 55, 104, 0.08);
+  border-color: rgba(41, 179, 166, 0.25);
 }
 
-.wf-cat-card__icon {
-  width: 68px;
-  height: 68px;
+.wf-detail-card__icon {
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
-  background: var(--icon-circle);
+  background: var(--coral-circle);
   display: grid;
   place-items: center;
   margin-bottom: 18px;
   flex-shrink: 0;
 }
 
-.wf-cat-card__title {
+.wf-detail-card__title {
   margin: 0 0 10px;
-  font-size: 1.35rem;
+  font-size: 1.32rem;
   font-weight: 700;
+  line-height: 1.25;
   color: var(--navy);
-  line-height: 1.2;
 }
 
-.wf-cat-card__desc {
+.wf-detail-card__desc {
   margin: 0 0 22px;
   font-size: 0.95rem;
+  line-height: 1.5;
   color: var(--muted);
-  line-height: 1.45;
   flex: 1;
+}
+
+.wf-detail-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--teal-accent);
+  text-decoration: none;
+  transition: gap 0.18s ease, color 0.18s ease;
+}
+
+.wf-detail-card__link:hover {
+  gap: 10px;
+  color: #1f968a;
 }
 
 .wf-cat-card__arrow {
@@ -397,46 +425,20 @@ body {
 
 .wf-info-box h2 {
   margin: 0 0 8px;
-  font-size: 1.25rem;
+  font-size: 1.3rem;
+  font-weight: 700;
   color: var(--navy);
 }
 
 .wf-info-box p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.95rem;
-}
-
-/* BANNER DE SOPORTE */
-.wf-support-banner {
-  background: var(--navy);
-  color: #ffffff;
-  border-radius: var(--radius-banner);
-  padding: 36px 40px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  margin-top: 24px;
-}
-
-.wf-support-banner h2 {
-  margin: 0 0 8px;
-  font-size: 1.7rem;
-}
-
-.wf-support-banner p {
-  margin: 0 0 20px;
-  color: rgba(255, 255, 255, 0.84);
-  font-size: 0.95rem;
+  font-size: 0.96rem;
+  line-height: 1.55;
 }
 
 /* RESPONSIVE */
 @media (max-width: 900px) {
-  .wf-nav {
-    display: none;
-  }
-
   .ayuda-hero__contenedor {
     grid-template-columns: 1fr;
     gap: 36px;
@@ -455,20 +457,129 @@ body {
     left: min(445px, 92%);
   }
 
-  .wf-cat-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .wf-detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.woofly-more-info-header {
+  text-align: center;
+  margin: 56px auto 32px;
+  max-width: 780px;
+  padding: 0 16px;
+}
+
+.woofly-more-info-header__title {
+  margin: 0 0 10px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #182C53;
+}
+
+.woofly-more-info-header__subtitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #7D8798;
+}
+
+@media (max-width: 768px) {
+  .woofly-more-info-header {
+    margin: 40px auto 24px;
   }
 
-  .wf-support-banner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 28px 24px;
+  .woofly-more-info-header__title {
+    font-size: 24px;
+  }
+
+  .woofly-more-info-header__subtitle {
+    font-size: 14px;
+  }
+}
+
+/* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67) */
+/* W63: CARD "CREAR TU CUENTA" */
+.wf-more-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(260px, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.wf-info-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  gap: 8px;
+  padding: 18px 22px;
+  min-height: 112px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(24, 56, 104, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wf-info-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(24, 56, 104, 0.07);
+}
+
+.wf-info-card__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wf-info-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background-color: #e3f4f1;
+  flex-shrink: 0;
+}
+
+.wf-info-card__icon--reviews {
+  background-color: #e8eff8;
+}
+
+.wf-info-card__title {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #183868;
+}
+
+.wf-info-card__desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #6d7785;
+}
+
+@media (max-width: 900px) {
+  .wf-more-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .wf-more-info-grid {
+    grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 560px) {
   .ayuda-hero {
-    padding: 32px 0 44px;
+    padding: 32px 16px 44px;
   }
 
   .ayuda-buscador {
@@ -479,8 +590,9 @@ body {
     border-radius: 20px;
   }
 
-  .wf-cat-grid {
-    grid-template-columns: 1fr;
+  .wf-detail-card {
+    padding: 24px 20px;
+    border-radius: 20px;
   }
 
   .wf-paseo-card {
@@ -498,5 +610,755 @@ body {
 
   .wf-info-box {
     padding: 22px 20px;
+    border-radius: 20px;
   }
+}
+
+/* =========================================
+  W59: "ELIGE CON CONFIANZA"
+   ========================================= */
+.confianza {
+    --c-card: #ffffff;
+    --c-aqua: #39bdb3;
+    --c-aqua-soft: #e5f6f4;
+    --c-navy: #1b3a6b;
+    --c-text: #7387a4;
+    --c-chip: #eaf0f7;
+
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 48px 32px;
+}
+
+.confianza__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.confianza-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--c-card);
+    border-radius: 24px;
+    padding: 28px 28px 30px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+    border: 2px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.confianza-card:hover,
+.confianza-card:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16);
+    border-color: var(--c-aqua);
+}
+
+.confianza-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--c-aqua-soft);
+    display: grid;
+    place-items: center;
+}
+
+.confianza-icon svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: var(--c-aqua);
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.confianza-card h2 {
+    margin-top: 8px;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--c-navy);
+}
+
+.confianza-card p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: var(--c-text);
+    max-width: 300px;
+}
+
+.confianza-link {
+    margin-top: auto;
+    padding-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--c-aqua);
+    text-decoration: none;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.confianza-link span {
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.confianza-link:hover span,
+.confianza-link:focus-visible span {
+    transform: translateX(6px);
+}
+
+.confianza-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.confianza-link:focus-visible {
+    outline: 3px solid var(--c-aqua);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+/* ---------- Panel de consejos ---------- */
+.confianza-tips {
+    display: none;
+    grid-column: 1 / -1;
+    background: var(--c-card);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+}
+
+.confianza-tips.abierto {
+    display: block;
+}
+
+.confianza-tips h3 {
+    font-size: 1.4rem;
+    color: var(--c-navy);
+    margin-bottom: 14px;
+}
+
+.confianza-tips ul {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.confianza-tips li {
+    display: flex;
+    gap: 12px;
+    color: var(--c-text);
+    line-height: 1.5;
+}
+
+.confianza-tips li::before {
+    content: "✓";
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--c-aqua-soft);
+    color: var(--c-aqua);
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+}
+
+.confianza-tips li strong {
+    color: var(--c-navy);
+}
+
+.confianza-cerrar {
+    background: var(--c-navy);
+    color: #ffffff;
+    border: 0;
+    border-radius: 999px;
+    padding: 11px 24px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.confianza-cerrar:hover {
+    background: var(--c-aqua);
+}
+
+.confianza-cerrar:focus-visible {
+    outline: 3px solid var(--c-aqua);
+    outline-offset: 3px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .confianza__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .confianza-card,
+    .confianza-link span,
+    .confianza-cerrar {
+        transition: none !important;
+    }
+}
+
+/* =========================================
+   W60:"PREPARA TU RESERVA"
+   ========================================= */
+.reserva {
+    --r-card: #ffffff;
+    --r-aqua: #39bdb3;
+    --r-aqua-soft: #e5f6f4;
+    --r-azul: #4b91d9;
+    --r-azul-soft: #eaf1fc;
+    --r-navy: #1b3a6b;
+    --r-text: #7387a4;
+
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 48px 32px;
+}
+
+.reserva__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.reserva-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--r-card);
+    border-radius: 24px;
+    padding: 28px 28px 30px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+    border: 2px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.reserva-card:hover,
+.reserva-card:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16);
+    border-color: var(--r-aqua);
+}
+
+.reserva-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--r-azul-soft);
+    display: grid;
+    place-items: center;
+}
+
+.reserva-icon svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: var(--r-azul);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.reserva-card h2 {
+    margin-top: 8px;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--r-navy);
+}
+
+.reserva-card p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: var(--r-text);
+    max-width: 300px;
+}
+
+.reserva-link {
+    margin-top: auto;
+    padding-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--r-aqua);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.reserva-link span {
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.reserva-link:hover span,
+.reserva-link:focus-visible span {
+    transform: translateX(6px);
+}
+
+.reserva-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.reserva-link:focus-visible {
+    outline: 3px solid var(--r-aqua);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+/* ---------- Panel de consejos ---------- */
+.reserva-tips {
+    display: none;
+    grid-column: 1 / -1;
+    background: var(--r-card);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 2px 12px rgba(27, 58, 107, 0.06);
+}
+
+.reserva-tips.abierto {
+    display: block;
+}
+
+.reserva-tips h3 {
+    font-size: 1.4rem;
+    color: var(--r-navy);
+    margin-bottom: 14px;
+}
+
+.reserva-tips ul {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.reserva-tips li {
+    display: flex;
+    gap: 12px;
+    color: var(--r-text);
+    line-height: 1.5;
+}
+
+.reserva-tips li::before {
+    content: "✓";
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--r-azul-soft);
+    color: var(--r-azul);
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+}
+
+.reserva-tips li strong {
+    color: var(--r-navy);
+}
+
+.reserva-cerrar {
+    background: var(--r-navy);
+    color: #ffffff;
+    border: 0;
+    border-radius: 999px;
+    padding: 11px 24px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.reserva-cerrar:hover {
+    background: var(--r-aqua);
+}
+
+.reserva-cerrar:focus-visible {
+    outline: 3px solid var(--r-aqua);
+    outline-offset: 3px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .reserva__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reserva-card,
+    .reserva-link span,
+    .reserva-cerrar {
+        transition: none !important;
+    }
+}
+
+/* =========================================
+   W58 - SECCIÓN CONOCE MÁS SOBRE WOOFLY
+========================================= */
+.conoce-woofly {
+    width: 100%;
+    background-color: #faf6f0;
+    padding: 56px 24px 32px;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.conoce-woofly__contenedor {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.conoce-woofly__titulo {
+    margin: 0;
+    font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #1b3a6b;
+}
+
+.conoce-woofly__subtitulo {
+    margin: 0;
+    max-width: 720px;
+    font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+    font-weight: 400;
+    line-height: 1.5;
+    color: #5a6b82;
+}
+
+@media (max-width: 600px) {
+    .conoce-woofly {
+        padding: 40px 16px 24px;
+    }
+}
+
+/* =========================================
+   FILA DE TARJETAS DE CATEGORÍAS (AYUDA)
+========================================= */
+.wf-ayuda-seccion {
+    width: 100%;
+    padding: 24px 0 40px;
+    background: #fbf6ee;
+}
+
+.wf-ayuda-contenedor {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.wf-fila-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.wf-tarjeta-caja {
+    background: #ffffff;
+    border: 1px solid #f1ece4;
+    border-radius: 24px;
+    padding: 28px 24px;
+    box-shadow: 0 10px 28px rgba(22, 55, 104, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    color: #172033;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.wf-tarjeta-caja:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(22, 55, 104, 0.08);
+}
+
+.wf-tarjeta-caja__circulo {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    flex-shrink: 0;
+}
+
+.wf-tarjeta-caja__circulo--verde {
+    background: #eaf6f5;
+}
+
+.wf-tarjeta-caja__circulo--coral {
+    background: #fdece8;
+}
+
+.wf-tarjeta-caja__titulo {
+    margin: 0 0 10px;
+    font-size: 21px;
+    font-weight: 700;
+    color: #163768;
+    text-decoration: none;
+}
+
+.wf-tarjeta-caja__texto {
+    margin: 0 0 22px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #727c8c;
+    flex: 1;
+    text-decoration: none;
+}
+
+.wf-tarjeta-caja__flecha {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #edf2f7;
+    color: #163768;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.wf-tarjeta-caja__enlace-verde {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #29b3a6;
+    text-decoration: none;
+}
+
+.wf-tarjeta-caja__enlace-verde:hover {
+    gap: 10px;
+}
+
+@media (max-width: 900px) {
+    .wf-fila-tarjetas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .wf-fila-tarjetas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   W65 - CARD "VERIFICACIÓN"
+========================================= */
+.mas-info-grid {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 32px 48px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.w65-card {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #f1ece4;
+    border-radius: 20px;
+    padding: 22px 24px;
+    box-shadow: 0 4px 16px rgba(22, 55, 104, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-family: 'Inter', Arial, sans-serif;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.w65-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(22, 55, 104, 0.08);
+}
+
+.w65-card__header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.w65-card__icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #fdecea;
+    color: #eb675e;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.w65-card__icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.w65-card__title {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #1b3a6b;
+}
+
+.w65-card__description {
+    margin: 0;
+    font-size: 0.92rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #5a6b82;
+}
+
+@media (max-width: 900px) {
+    .mas-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 0 24px 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .mas-info-grid {
+        grid-template-columns: 1fr;
+        padding: 0 16px 32px;
+    }
+
+    .w65-card {
+        padding: 20px;
+    }
+}
+
+
+/* =========================================
+   W66: Card "Buscar cuidadores"
+   ========================================= */
+
+   .info-grid {
+    --i-card: #ffffff;
+    --i-aqua: #39bdb3;
+    --i-azul: #4b91d9;
+    --i-azul-soft: #eaf1fc;
+    --i-navy: #1b3a6b;
+    --i-text: #7387a4;
+
+    width: 100%;
+    max-width: 1341px;
+    margin: 0 auto;
+    padding: 48px 24px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+.info-card {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    column-gap: 18px;
+    align-content: start;
+    background: var(--i-card);
+    border-radius: 28px;
+    padding: 18px 24px 30px 23px;
+    color: inherit;
+    text-decoration: none;
+    box-shadow: 0 0 0 2px transparent;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.info-card:hover,
+.info-card:focus-visible {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16), 0 0 0 2px var(--i-aqua);
+    outline: none;
+}
+
+.info-card:active {
+    transform: translateY(-2px);
+}
+
+.info-card__icon {
+    grid-row: 1;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--i-azul-soft);
+    display: grid;
+    place-items: center;
+}
+
+.info-card__icon svg {
+    width: 36px;
+    height: 36px;
+    fill: none;
+    stroke: var(--i-azul);
+    stroke-width: 3.5;
+    stroke-linecap: round;
+}
+
+.info-card h2 {
+    grid-row: 1;
+    align-self: start;
+    margin: 4px 0 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+    letter-spacing: -0.025em;
+    color: var(--i-navy);
+}
+
+.info-card p {
+    grid-column: 1 / -1;
+    max-width: 300px;
+    margin: -1px 0 0 9px;
+    font-size: 18px;
+    line-height: 28px;
+    color: var(--i-text);
+}
+
+@media (max-width: 900px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card p {
+        max-width: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .info-card {
+        transition: none;
+    }
 }
