@@ -423,6 +423,7 @@ body {
   }
 }
 
+/* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67 + W71) */
 /* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67) */
 /* W63: CARD "CREAR TU CUENTA" */
 .wf-more-info-grid {
@@ -471,6 +472,10 @@ body {
 }
 
 .wf-info-card__icon--reviews {
+  background-color: #e8eff8;
+}
+
+.wf-info-card__icon--schedule {
   background-color: #e8eff8;
 }
 
