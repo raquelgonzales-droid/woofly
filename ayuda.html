@@ -3,16 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
- W52
-    <title>Ayuda - Woofly</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/home.css">
-    <link rel="stylesheet" href="css/ayuda.css">
-
     <title>Ayuda — Woofly</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/home.css">
- main
+    <link rel="stylesheet" href="css/ayuda.css">
 </head>
 <body>
 
@@ -38,7 +32,6 @@
         </nav>
     </header>
 
- W52
     <main>
         <section class="ayuda-hero" aria-label="Centro de ayuda de Woofly">
             <div class="ayuda-hero__contenedor">
@@ -78,37 +71,67 @@
                             class="ayuda-hero__foto"
                         >
                     </div>
+                </div>
+            </div>
+        </section>
 
-<!-- W53: Tarjeta de categoría "Mi cuenta" -->
-<section id="w53" class="w53" aria-label="Categorías de ayuda">
-    <div class="w53__wrap">
+        <!-- W53: Tarjeta de categoría "Mi cuenta" -->
+        <section id="w53" class="w53" aria-label="Categorías de ayuda">
+            <div class="w53__wrap">
 
-        <a class="w53-card" href="#cuenta" aria-label="Mi cuenta: gestiona tu perfil, fotos y preferencias">
-            <span class="w53-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="12" cy="8" r="4.5"/>
-                    <path d="M3.5 21c0-4.5 3.8-7 8.5-7s8.5 2.5 8.5 7z"/>
-                </svg>
-            </span>
-            <h2>Mi cuenta</h2>
-            <p>Gestiona tu perfil, fotos y preferencias.</p>
-            <span class="w53-arrow" aria-hidden="true">→</span>
-        </a>
+                <a class="w53-card" href="#cuenta" aria-label="Mi cuenta: gestiona tu perfil, fotos y preferencias">
+                    <span class="w53-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="8" r="4.5"/>
+                            <path d="M3.5 21c0-4.5 3.8-7 8.5-7s8.5 2.5 8.5 7z"/>
+                        </svg>
+                    </span>
+                    <h2>Mi cuenta</h2>
+                    <p>Gestiona tu perfil, fotos y preferencias.</p>
+                    <span class="w53-arrow" aria-hidden="true">→</span>
+                </a>
 
-        <div class="w53-account" aria-live="polite">
-            <h2>Información de cuenta</h2>
-            <p>Administra tu perfil, las fotos de tu mascota y tus preferencias.</p>
-            <button class="w53-btn" data-msg="Abriendo editor de perfil…">Editar perfil</button>
-            <button class="w53-btn" data-msg="Abriendo galería de fotos…">Subir fotos</button>
-            <button class="w53-btn" data-msg="Abriendo preferencias…">Preferencias</button>
-            <a class="w53-btn w53-btn--ghost" href="#" id="w53-volver">← Volver a ayuda</a>
-            <p class="w53-msg" id="w53-msg"></p>
-        </div>
+                <div class="w53-account" aria-live="polite">
+                    <h2>Información de cuenta</h2>
+                    <p>Administra tu perfil, las fotos de tu mascota y tus preferencias.</p>
+                    <button class="w53-btn" data-msg="Abriendo editor de perfil…">Editar perfil</button>
+                    <button class="w53-btn" data-msg="Abriendo galería de fotos…">Subir fotos</button>
+                    <button class="w53-btn" data-msg="Abriendo preferencias…">Preferencias</button>
+                    <a class="w53-btn w53-btn--ghost" href="#" id="w53-volver">← Volver a ayuda</a>
+                    <p class="w53-msg" id="w53-msg"></p>
+                </div>
 
-    </div>
-</section>
-    
-    <main>
+            </div>
+        </section>
+
+        <!-- W68: Tarjeta Paseos -->
+        <section id="w68" class="wf-ayuda-seccion" aria-label="Servicio de paseos">
+            <div class="wf-ayuda-contenedor">
+                <div class="wf-fila-paseos">
+                    <a class="wf-paseo-card" href="servicios.html#paseos" aria-label="Paseos: encuentra acompañamiento para mantener activa a tu mascota">
+                        <div class="wf-paseo-card__top">
+                            <span class="wf-paseo-card__icono" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                    <path
+                                        d="M6 19L11.5 13.5M11.5 13.5L7.5 5.5M11.5 13.5L18.5 17.5M11.5 13.5L18.5 8.5"
+                                        stroke="#29b3a6"
+                                        stroke-width="2.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </span>
+                            <h2 class="wf-paseo-card__titulo">Paseos</h2>
+                        </div>
+
+                        <p class="wf-paseo-card__desc">
+                            Encuentra acompañamiento para mantener activa a tu mascota.
+                        </p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <!-- W56: Banner de soporte "¿Necesitas más ayuda?" -->
         <section id="w56" class="w56-soporte" aria-label="¿Necesitas más ayuda?">
             <div class="w56-soporte__card">
@@ -129,13 +152,10 @@
                         <path d="M90 48L101 46" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
                         <path d="M88 59L97 64" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
                     </svg>
- main
                 </div>
             </div>
         </section>
     </main>
-
- W52
 
     <footer class="woofly-footer" aria-label="Pie de página de Woofly">
         <div class="woofly-footer__container">
@@ -186,6 +206,6 @@
     </footer>
 
     <script src="js/script.js"></script>
- main
+
 </body>
 </html>
