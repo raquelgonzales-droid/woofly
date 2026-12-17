@@ -261,7 +261,7 @@ body {
   }
 }
 
-/* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67) */
+/* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67 + W71) */
 .wf-more-info-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(260px, 1fr));
@@ -308,6 +308,10 @@ body {
 }
 
 .wf-info-card__icon--reviews {
+  background-color: #e8eff8;
+}
+
+.wf-info-card__icon--schedule {
   background-color: #e8eff8;
 }
 
