@@ -338,6 +338,82 @@ body {
   flex-shrink: 0;
 }
 
+/* =================================
+   W68: TARJETA PASEOS
+================================= */
+.wf-ayuda-seccion {
+  width: 100%;
+  padding: 16px 0 24px;
+}
+
+.wf-ayuda-contenedor {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.wf-fila-paseos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.wf-paseo-card {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 26px 28px;
+  box-shadow: var(--shadow-card);
+  text-decoration: none;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.wf-paseo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(22, 55, 104, 0.08);
+  border-color: rgba(41, 179, 166, 0.25);
+}
+
+.wf-paseo-card__top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.wf-paseo-card__icono {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--icon-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wf-paseo-card__titulo {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--navy);
+}
+
+.wf-paseo-card__desc {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #6b778d;
+  max-width: 440px;
+}
+
 /* BLOQUE INFORMATIVO DE PAGOS Y RESERVAS */
 .wf-info-box {
   background: var(--bg-surface);
@@ -522,6 +598,19 @@ body {
   .wf-detail-card {
     padding: 24px 20px;
     border-radius: 20px;
+  }
+
+  .wf-paseo-card {
+    padding: 22px 20px;
+    border-radius: 20px;
+  }
+
+  .wf-paseo-card__titulo {
+    font-size: 22px;
+  }
+
+  .wf-paseo-card__desc {
+    font-size: 15px;
   }
 
   .wf-info-box {
