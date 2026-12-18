@@ -341,3 +341,7 @@ body {
     grid-template-columns: 1fr;
   }
 }
+/* W75: CARD "CANCELACIONES" */
+.wf-info-card__icon--cancel {
+  background-color: #fdecea;
+}
