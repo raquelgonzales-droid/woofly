@@ -581,6 +581,9 @@ body {
     grid-template-columns: 1fr;
   }
 }
+/* W75: CARD "CANCELACIONES" */
+.wf-info-card__icon--cancel {
+  background-color: #fdecea;
 
 @media (max-width: 560px) {
   .ayuda-hero {
@@ -1019,7 +1022,6 @@ body {
 
 /* =========================================
    W58 - SECCIÓN CONOCE MÁS SOBRE WOOFLY
-========================================= */
 .conoce-woofly {
     width: 100%;
     background-color: #faf6f0;
@@ -1062,7 +1064,6 @@ body {
 
 /* =========================================
    FILA DE TARJETAS DE CATEGORÍAS (AYUDA)
-========================================= */
 .wf-ayuda-seccion {
     width: 100%;
     padding: 24px 0 40px;
@@ -1179,7 +1180,6 @@ body {
 
 /* =========================================
    W65 - CARD "VERIFICACIÓN"
-========================================= */
 .mas-info-grid {
     max-width: 1140px;
     margin: 0 auto;
