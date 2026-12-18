@@ -424,8 +424,6 @@ body {
 }
 
 /* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67 + W71) */
-/* CARDS "MÁS INFORMACIÓN SOBRE WOOFLY" (W63 + W67) */
-/* W63: CARD "CREAR TU CUENTA" */
 .wf-more-info-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(260px, 1fr));
@@ -731,7 +729,7 @@ body {
 }
 
 /* =========================================
-   W60:"PREPARA TU RESERVA"
+   W60: "PREPARA TU RESERVA"
    ========================================= */
 .reserva {
     --r-card: #ffffff;
@@ -1089,9 +1087,11 @@ body {
 }
 
 /* =========================================
-   W65 - CARD "VERIFICACIÓN"
+   CUADRÍCULA "MÁS INFORMACIÓN SOBRE WOOFLY"
+   (W65, W66, W69, W70, W73)
 ========================================= */
-.mas-info-grid {
+.mas-info-grid,
+.info-grid {
     max-width: 1140px;
     margin: 0 auto;
     padding: 0 32px 48px;
@@ -1101,309 +1101,10 @@ body {
     align-items: stretch;
 }
 
-.w65-card {
-    width: 100%;
-    background-color: #ffffff;
-    border: 1px solid #f1ece4;
-    border-radius: 20px;
-    padding: 22px 24px;
-    box-shadow: 0 4px 16px rgba(22, 55, 104, 0.04);
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    font-family: 'Inter', Arial, sans-serif;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.w65-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px rgba(22, 55, 104, 0.08);
-}
-
-.w65-card__header {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.w65-card__icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background-color: #fdecea;
-    color: #eb675e;
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-}
-
-.w65-card__icon svg {
-    width: 22px;
-    height: 22px;
-}
-
-.w65-card__title {
-    margin: 0;
-    font-size: 1.15rem;
-    font-weight: 800;
-    line-height: 1.25;
-    color: #1b3a6b;
-}
-
-.w65-card__description {
-    margin: 0;
-    font-size: 0.92rem;
-    font-weight: 400;
-    line-height: 1.5;
-    color: #5a6b82;
-}
-
-@media (max-width: 900px) {
-    .mas-info-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        padding: 0 24px 40px;
-    }
-}
-
-@media (max-width: 600px) {
-    .mas-info-grid {
-        grid-template-columns: 1fr;
-        padding: 0 16px 32px;
-    }
-
-    .w65-card {
-        padding: 20px;
-    }
-}
-
-
-/* =========================================
-   W66: Card "Buscar cuidadores"
-   ========================================= */
-
-   .info-grid {
-    --i-card: #ffffff;
-    --i-aqua: #39bdb3;
-    --i-azul: #4b91d9;
-    --i-azul-soft: #eaf1fc;
-    --i-navy: #1b3a6b;
-    --i-text: #7387a4;
-
-    width: 100%;
-    max-width: 1341px;
-    margin: 0 auto;
-    padding: 48px 24px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    align-items: stretch;
-}
-
-.info-card {
-    display: grid;
-    grid-template-columns: 64px 1fr;
-    column-gap: 18px;
-    align-content: start;
-    background: var(--i-card);
-    border-radius: 28px;
-    padding: 18px 24px 30px 23px;
-    color: inherit;
-    text-decoration: none;
-    box-shadow: 0 0 0 2px transparent;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.info-card:hover,
-.info-card:focus-visible {
-    transform: translateY(-6px);
-    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16), 0 0 0 2px var(--i-aqua);
-    outline: none;
-}
-
-.info-card:active {
-    transform: translateY(-2px);
-}
-
-.info-card__icon {
-    grid-row: 1;
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    background: var(--i-azul-soft);
-    display: grid;
-    place-items: center;
-}
-
-.info-card__icon svg {
-    width: 36px;
-    height: 36px;
-    fill: none;
-    stroke: var(--i-azul);
-    stroke-width: 3.5;
-    stroke-linecap: round;
-}
-
-.info-card h2 {
-    grid-row: 1;
-    align-self: start;
-    margin: 4px 0 0;
-    font-size: 24px;
-    font-weight: 700;
-    line-height: 29px;
-    letter-spacing: -0.025em;
-    color: var(--i-navy);
-}
-
-.info-card p {
-    grid-column: 1 / -1;
-    max-width: 300px;
-    margin: -1px 0 0 9px;
-    font-size: 18px;
-    line-height: 28px;
-    color: var(--i-text);
-}
-
-@media (max-width: 900px) {
-    .info-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .info-card p {
-        max-width: none;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .info-card {
-        transition: none;
-    }
-}
-
-/* =========================================
-   <!-- W70 Tarjeta "Visitas" -->
-   ========================================= */
-.info-grid {
-    --i-card: #ffffff;
-    --i-aqua: #39bdb3;
-    --i-azul: #4b91d9;
-    --i-azul-soft: #eaf1fc;
-    --i-navy: #1b3a6b;
-    --i-text: #7387a4;
-
-    width: 100%;
-    max-width: 1341px;
-    margin: 0 auto;
-    padding: 48px 24px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    align-items: stretch;
-}
-
-.info-card {
-    display: grid;
-    grid-template-columns: 64px 1fr;
-    column-gap: 18px;
-    align-content: start;
-    background: var(--i-card);
-    border-radius: 28px;
-    padding: 18px 24px 30px 23px;
-    color: inherit;
-    text-decoration: none;
-    box-shadow: 0 0 0 2px transparent;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.info-card:hover,
-.info-card:focus-visible {
-    transform: translateY(-6px);
-    box-shadow: 0 14px 30px rgba(27, 58, 107, 0.16), 0 0 0 2px var(--i-aqua);
-    outline: none;
-}
-
-.info-card:active {
-    transform: translateY(-2px);
-}
-
-.info-card__icon {
-    grid-row: 1;
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    background: var(--i-azul-soft);
-    display: grid;
-    place-items: center;
-}
-
-.info-card__icon svg {
-    width: 36px;
-    height: 36px;
-    fill: none;
-    stroke: var(--i-azul);
-    stroke-width: 3.5;
-    stroke-linecap: round;
-}
-
-.info-card h2 {
-    grid-row: 1;
-    align-self: start;
-    margin: 4px 0 0;
-    font-size: 24px;
-    font-weight: 700;
-    line-height: 29px;
-    letter-spacing: -0.025em;
-    color: var(--i-navy);
-}
-
-.info-card p {
-    grid-column: 1 / -1;
-    max-width: 300px;
-    margin: -1px 0 0 9px;
-    font-size: 18px;
-    line-height: 28px;
-    color: var(--i-text);
-}
-
-/* Variante: ícono de corazón (Visitas) */
-.info-card__icon--rojo {
-    background: #fff0ed;
-}
-
-.info-card__icon--rojo svg {
-    width: 38px;
-    height: 37px;
-    fill: #f16d62;
-    stroke: none;
-}
-
-/* Posición: columna del medio */
-.info-card--centro {
-    grid-column: 2;
-}
-
-/* ---------- Responsive ---------- */
-@media (max-width: 900px) {
-    .info-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .info-card--centro {
-        grid-column: auto;
-    }
-
-    .info-card p {
-        max-width: none;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .info-card {
-        transition: none;
-    }
-}
-/* =========================================
-   W73 - CARD "GESTIONA TUS RESERVAS"
-========================================= */
+/* Base unificada para todas las cards */
+.w65-card,
+.info-card,
+.w69-card,
 .w73-card {
     width: 100%;
     background-color: #ffffff;
@@ -1414,37 +1115,89 @@ body {
     display: flex;
     flex-direction: column;
     gap: 12px;
+    text-decoration: none;
+    color: inherit;
     font-family: 'Inter', Arial, sans-serif;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
+.w65-card:hover,
+.info-card:hover,
+.w69-card:hover,
 .w73-card:hover {
     transform: translateY(-3px);
     box-shadow: 0 10px 24px rgba(22, 55, 104, 0.08);
 }
 
+/* Encabezado (ícono + título) */
+.w65-card__header,
+.w69-card__header,
 .w73-card__header {
     display: flex;
     align-items: center;
     gap: 14px;
 }
 
+/* Íconos circulares */
+.w65-card__icon,
+.info-card__icon,
+.w69-card__icon,
 .w73-card__icon {
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background-color: #eaf6f5;
-    color: #29b3a6;
     display: grid;
     place-items: center;
     flex-shrink: 0;
 }
 
+.w65-card__icon svg,
+.info-card__icon svg,
+.w69-card__icon svg,
 .w73-card__icon svg {
     width: 22px;
     height: 22px;
 }
 
+/* Colores de íconos por card */
+.w65-card__icon {
+    background-color: #fdecea;
+    color: #eb675e;
+}
+
+.info-card__icon {
+    background-color: #eaf1fc;
+    color: #4b91d9;
+}
+
+.info-card__icon svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.info-card__icon--rojo {
+    background-color: #fff0ed;
+    color: #f16d62;
+}
+
+.info-card__icon--rojo svg {
+    fill: #f16d62;
+    stroke: none;
+}
+
+.w69-card__icon,
+.w73-card__icon {
+    background-color: #eaf6f5;
+    color: #29b3a6;
+}
+
+/* Títulos */
+.w65-card__title,
+.info-card h2,
+.w69-card__title,
 .w73-card__title {
     margin: 0;
     font-size: 1.15rem;
@@ -1453,6 +1206,10 @@ body {
     color: #1b3a6b;
 }
 
+/* Descripciones */
+.w65-card__description,
+.info-card p,
+.w69-card__description,
 .w73-card__description {
     margin: 0;
     font-size: 0.92rem;
@@ -1461,8 +1218,35 @@ body {
     color: #5a6b82;
 }
 
+/* Responsive cuadrícula */
+@media (max-width: 900px) {
+    .mas-info-grid,
+    .info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 0 24px 40px;
+    }
+}
+
 @media (max-width: 600px) {
+    .mas-info-grid,
+    .info-grid {
+        grid-template-columns: 1fr;
+        padding: 0 16px 32px;
+    }
+
+    .w65-card,
+    .info-card,
+    .w69-card,
     .w73-card {
         padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .w65-card,
+    .info-card,
+    .w69-card,
+    .w73-card {
+        transition: none;
     }
 }
